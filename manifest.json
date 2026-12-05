@@ -1,0 +1,901 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-05T11:26:07.827Z",
+  "repository": "https://github.com/kyoresuas/ru-direct",
+  "tiers": {
+    "ru-lite": {
+      "id": "ru-lite",
+      "title": "Lite",
+      "description": "Банки, платежи, госуслуги и российские соцсети. Не более 500 подсетей, подходит любому клиенту",
+      "limit": 500,
+      "ipv4": 360,
+      "ipv6": 25,
+      "domains": 481,
+      "services": 29,
+      "categories": 4,
+      "diff": {
+        "added": 4,
+        "removed": 6,
+        "addedSample": [
+          "151.236.83.0/24",
+          "151.236.102.0/24",
+          "151.236.106.0/24",
+          "151.236.115.0/24"
+        ],
+        "removedSample": [
+          "78.159.249.0/24",
+          "91.238.111.0/24",
+          "151.236.84.0/24",
+          "151.236.117.0/24",
+          "185.31.113.0/24",
+          "185.31.114.0/24"
+        ]
+      },
+      "files": [
+        {
+          "name": "ru-lite.amnezia.json",
+          "format": "amnezia",
+          "group": "amnezia",
+          "size": 14161,
+          "sha256": "e8ad1a54e6b53650ee127a00857742f42f959edd50a460b8e3040807e23a85fe"
+        },
+        {
+          "name": "ru-lite.amnezia-domains.json",
+          "format": "amneziaDomains",
+          "group": "amnezia",
+          "size": 57022,
+          "sha256": "b4c6028d3a7b1d4bba97c45200bfed9c8411d07dc78d6ecd05f7060344ffe8dd"
+        },
+        {
+          "name": "ru-lite.wireguard.txt",
+          "format": "wireguard",
+          "group": "wireguard",
+          "size": 7134,
+          "sha256": "75c3c28ad0a5713b088f4371e5141ba26751481dcc6e7fc9357b69930ed1bad1"
+        },
+        {
+          "name": "ru-lite.wireguard-inverted.txt",
+          "format": "wireguardInverted",
+          "group": "wireguard",
+          "size": 59605,
+          "sha256": "19c55b4d6583b9d9b7b090e73f134e0fbbb3218f5a9cd4658dbd385359263d00"
+        },
+        {
+          "name": "ru-lite.singbox.srs",
+          "format": "singboxSrs",
+          "group": "singbox",
+          "size": 5905,
+          "sha256": "14f892042f57a0a04810532ebda502fa7bf19b41b5fcff7ec19b51fe34a8291c"
+        },
+        {
+          "name": "ru-lite.singbox.json",
+          "format": "singboxJson",
+          "group": "singbox",
+          "size": 23584,
+          "sha256": "ef9878ee5802d159a09ad90fae84ab769234760ffefbfdb3b22f53e2c0488d5c"
+        },
+        {
+          "name": "ru-lite.v2rayn.json",
+          "format": "v2rayn",
+          "group": "xray",
+          "size": 25236,
+          "sha256": "e8d3aeb70abb7361ea29b59aebb8286d4205037ec226224551704c913cc8386a"
+        },
+        {
+          "name": "ru-lite.happ.json",
+          "format": "happ",
+          "group": "xray",
+          "size": 20550,
+          "sha256": "483cdcdb3046898447399a2b7f4201f38b136532a2b9d3afa92607dac0277135"
+        },
+        {
+          "name": "ru-lite.mihomo.mrs",
+          "format": "mihomoMrs",
+          "group": "clash",
+          "size": 2248,
+          "sha256": "9a7e7414773802991a552c1a5715fe2e37fbc478c3a273ba9704a41e05ebc86b"
+        },
+        {
+          "name": "ru-lite.mihomo.yaml",
+          "format": "mihomoYaml",
+          "group": "clash",
+          "size": 8823,
+          "sha256": "12e0f4dcf7362bd191010cb2fc7e7a3bbd363d85abac5aab1abaf8c287b35281"
+        },
+        {
+          "name": "ru-lite.clash.yaml",
+          "format": "clashClassical",
+          "group": "clash",
+          "size": 31683,
+          "sha256": "115848e441528212b4f5de4a53890cd3315456ca959f40fb6d216215d52159a5"
+        },
+        {
+          "name": "ru-lite.surge.list",
+          "format": "surge",
+          "group": "surge",
+          "size": 28188,
+          "sha256": "aeeaf382c7108c8f3c4e84c399d14e674351f78bdc2ad0662202084e2f165f66"
+        },
+        {
+          "name": "ru-lite.quantumultx.list",
+          "format": "quantumultx",
+          "group": "quantumultx",
+          "size": 30785,
+          "sha256": "76596512d57b91b0b5ff30fb87674bc83dfd76f947c3424b4cff3fbd30a52656"
+        },
+        {
+          "name": "ru-lite.mikrotik.rsc",
+          "format": "mikrotik",
+          "group": "mikrotik",
+          "size": 15166,
+          "sha256": "e9c2b01077a97f2142520a0483be2e183434eda8c2f771d82bf8c404bd583032"
+        },
+        {
+          "name": "ru-lite.mikrotik-ipv6.rsc",
+          "format": "mikrotikIpv6",
+          "group": "mikrotik",
+          "size": 1347,
+          "sha256": "06444c7da75e1699dd27247feb5ca69954854511d9a1d48b29d27ad99d92373e"
+        },
+        {
+          "name": "ru-lite.keenetic.bat",
+          "format": "keeneticBat",
+          "group": "keenetic",
+          "size": 18692,
+          "sha256": "1dd7a0785917b726d335c3c65c4ed545ace39253c7317a9753613f591db17296"
+        },
+        {
+          "name": "ru-lite.keenetic-cli.txt",
+          "format": "keeneticCli",
+          "group": "keenetic",
+          "size": 12677,
+          "sha256": "3a57518c010857f92fcac32cb74cfe32c3185ccc6b8ff8d49e000a254098ad75"
+        },
+        {
+          "name": "ru-lite.openwrt.nft",
+          "format": "openwrtNft",
+          "group": "openwrt",
+          "size": 7264,
+          "sha256": "133ee4757290cbc94417633ab9d467484744a606933daa51e08f0fb3a248b3f4"
+        },
+        {
+          "name": "ru-lite.dnsmasq.conf",
+          "format": "dnsmasq",
+          "group": "openwrt",
+          "size": 20853,
+          "sha256": "f27cbb5cad99dbd32c7edbec44b0457fb9ef211b57ab1c07af214d0bd90a5d90"
+        },
+        {
+          "name": "ru-lite.windows.bat",
+          "format": "windowsBat",
+          "group": "desktop",
+          "size": 21149,
+          "sha256": "bae45172815e4ae67878f981ac8ed34ad971c8ff0e2509bcfc4289c40e3d650f"
+        },
+        {
+          "name": "ru-lite.linux.sh",
+          "format": "linuxSh",
+          "group": "desktop",
+          "size": 13642,
+          "sha256": "47081b6c03328b340fd296e464b7e26e195aa7c1f39d1f4caf8c86bbabc560a9"
+        },
+        {
+          "name": "ru-lite.macos.sh",
+          "format": "macosSh",
+          "group": "desktop",
+          "size": 20320,
+          "sha256": "a51ff0027b5295aa7c1d09ca7948677546894bac52efd6204992af2c4e9fb6c4"
+        },
+        {
+          "name": "ru-lite.ipv4.txt",
+          "format": "ipv4",
+          "group": "text",
+          "size": 5880,
+          "sha256": "6e85b11f9bc285d02d66d17b4c1254bb992be6b0f453a16d17aa511f4a5d9f81"
+        },
+        {
+          "name": "ru-lite.ipv6.txt",
+          "format": "ipv6",
+          "group": "text",
+          "size": 429,
+          "sha256": "72afda2b37bad8d4eb5c70c93abc17e9c4abf1eedc529c1c1e105fb48df4c94e"
+        },
+        {
+          "name": "ru-lite.domains.txt",
+          "format": "domains",
+          "group": "text",
+          "size": 7629,
+          "sha256": "eceda73f1fd5acfdecb37b16f675e6ca57efd5f5e546cce13f725047c2df0c0d"
+        }
+      ]
+    },
+    "ru-standard": {
+      "id": "ru-standard",
+      "title": "Standard",
+      "description": "Lite плюс маркетплейсы, Яндекс, Авито, 2ГИС, операторы, стриминги, доставка и ритейл. Не более 2000 подсетей",
+      "limit": 2000,
+      "ipv4": 638,
+      "ipv6": 74,
+      "domains": 1683,
+      "services": 90,
+      "categories": 15,
+      "diff": {
+        "added": 16,
+        "removed": 12,
+        "addedSample": [
+          "31.186.134.105/32",
+          "45.141.102.99/32",
+          "87.249.44.53/32",
+          "89.109.251.22/32",
+          "89.179.240.219/32",
+          "92.241.18.6/32",
+          "93.95.100.85/32",
+          "95.165.169.188/32",
+          "151.236.65.0/24",
+          "151.236.83.0/24",
+          "151.236.89.0/24",
+          "151.236.102.0/24",
+          "151.236.106.0/24",
+          "151.236.112.0/24",
+          "151.236.115.0/24",
+          "213.108.170.26/32"
+        ],
+        "removedSample": [
+          "46.235.190.0/24",
+          "78.159.249.0/24",
+          "87.103.245.205/32",
+          "90.188.6.85/32",
+          "91.206.16.3/32",
+          "91.238.111.0/24",
+          "92.241.18.100/32",
+          "151.236.68.0/24",
+          "151.236.84.0/24",
+          "185.31.114.0/24",
+          "185.104.248.112/32",
+          "217.170.87.229/32"
+        ]
+      },
+      "files": [
+        {
+          "name": "ru-standard.amnezia.json",
+          "format": "amnezia",
+          "group": "amnezia",
+          "size": 25118,
+          "sha256": "8f7a4e33645e30b7932b9f75dba0e65807b891d7287fd8f252be6a6ac9229977"
+        },
+        {
+          "name": "ru-standard.amnezia-domains.json",
+          "format": "amneziaDomains",
+          "group": "amnezia",
+          "size": 180022,
+          "sha256": "2f041a267cd79eb5d5222ec4a0e86ae2d79d3db94968a26f3fe2eafe60cf7d78"
+        },
+        {
+          "name": "ru-standard.wireguard.txt",
+          "format": "wireguard",
+          "group": "wireguard",
+          "size": 13077,
+          "sha256": "2dabcbab02f01b5b8a0cd5eceacf1e58dde17613d6f07681158b6d774aebdd9c"
+        },
+        {
+          "name": "ru-standard.wireguard-inverted.txt",
+          "format": "wireguardInverted",
+          "group": "wireguard",
+          "size": 106367,
+          "sha256": "63c7e111dc32c36f3c6991a81f987a6754b9835b56c8a1d9f23745f2751d290a"
+        },
+        {
+          "name": "ru-standard.singbox.srs",
+          "format": "singboxSrs",
+          "group": "singbox",
+          "size": 16729,
+          "sha256": "bd913554e00fc65e29d4d0c64310c9817a55ae2e22d0bc936d63a85de0b40a1d"
+        },
+        {
+          "name": "ru-standard.singbox.json",
+          "format": "singboxJson",
+          "group": "singbox",
+          "size": 68103,
+          "sha256": "bf00865a7a7388f488108135d38b0f1a33f1a3eea5653e573c6be4298fea1a88"
+        },
+        {
+          "name": "ru-standard.v2rayn.json",
+          "format": "v2rayn",
+          "group": "xray",
+          "size": 75115,
+          "sha256": "17392c4a99c1799780257febf89691d079196644826377f1bf17e3c587e9d4c4"
+        },
+        {
+          "name": "ru-standard.happ.json",
+          "format": "happ",
+          "group": "xray",
+          "size": 58957,
+          "sha256": "eb303cea4f8dd6b2e7bd076991ef0d620c24ae8129ea60bd7bd52b0c262b87d2"
+        },
+        {
+          "name": "ru-standard.mihomo.mrs",
+          "format": "mihomoMrs",
+          "group": "clash",
+          "size": 3881,
+          "sha256": "acb2409bf7e1418c443cf051fd9afd7f69169363756fda6952fea9e075bcfbf9"
+        },
+        {
+          "name": "ru-standard.mihomo.yaml",
+          "format": "mihomoYaml",
+          "group": "clash",
+          "size": 16317,
+          "sha256": "f4af8407d63058e554dc01f7d0a04e16a18045646f4f90ebada5d886cbd50816"
+        },
+        {
+          "name": "ru-standard.clash.yaml",
+          "format": "clashClassical",
+          "group": "clash",
+          "size": 88593,
+          "sha256": "4a77ddeb618f35e804cea3a3dbef10730dfd1a2a1cb66223d84d1d4ec000e582"
+        },
+        {
+          "name": "ru-standard.surge.list",
+          "format": "surge",
+          "group": "surge",
+          "size": 78982,
+          "sha256": "0c6e6cbb7670e3e039ba5b5e22a1da7a37b7d4bd1567b37161a8d128898c75cc"
+        },
+        {
+          "name": "ru-standard.quantumultx.list",
+          "format": "quantumultx",
+          "group": "quantumultx",
+          "size": 89339,
+          "sha256": "9a8970741da548a5246674ab5e5dba8378a2f844d70358f2adf8c4965c5bb94f"
+        },
+        {
+          "name": "ru-standard.mikrotik.rsc",
+          "format": "mikrotik",
+          "group": "mikrotik",
+          "size": 29243,
+          "sha256": "d19cd536d331b07fc89b315c77eba7a344f33b40c836572a9e80a65a0013fc82"
+        },
+        {
+          "name": "ru-standard.mikrotik-ipv6.rsc",
+          "format": "mikrotikIpv6",
+          "group": "mikrotik",
+          "size": 3845,
+          "sha256": "738e585adcb71b5ef82f47e487392c8ee81d1eb41b5ac6fe55e3fe5bf8451a61"
+        },
+        {
+          "name": "ru-standard.keenetic.bat",
+          "format": "keeneticBat",
+          "group": "keenetic",
+          "size": 33315,
+          "sha256": "df9fdc59d6a5acbd381ebeb67d4d711b61ec5f7670d63da8fdbf6a149393ed07"
+        },
+        {
+          "name": "ru-standard.keenetic-cli.txt",
+          "format": "keeneticCli",
+          "group": "keenetic",
+          "size": 22248,
+          "sha256": "43f6ac3df8070a064272099a86be7ec6176876ff8e0bfc467c6d5a664296efdf"
+        },
+        {
+          "name": "ru-standard.openwrt.nft",
+          "format": "openwrtNft",
+          "group": "openwrt",
+          "size": 13195,
+          "sha256": "247455f87bbb01720cada06ec8396bf50c7d6151013ce0d30c808a32adf4663b"
+        },
+        {
+          "name": "ru-standard.dnsmasq.conf",
+          "format": "dnsmasq",
+          "group": "openwrt",
+          "size": 82219,
+          "sha256": "73f7a91d11e7620b2aef5ba133ea94271c6754c4e4d9f710ee5872fc8daa70a4"
+        },
+        {
+          "name": "ru-standard.windows.bat",
+          "format": "windowsBat",
+          "group": "desktop",
+          "size": 37452,
+          "sha256": "69323b0ab410e4e83719333b7e1c3c40069b1f29dd513d3e6e4bbb5b3480f3f6"
+        },
+        {
+          "name": "ru-standard.linux.sh",
+          "format": "linuxSh",
+          "group": "desktop",
+          "size": 25113,
+          "sha256": "314df182b96eba0d07a9f1c2b240040ce8ae9837b4b06e54e1d01606a0b22397"
+        },
+        {
+          "name": "ru-standard.macos.sh",
+          "format": "macosSh",
+          "group": "desktop",
+          "size": 37693,
+          "sha256": "c073517021f665f30419bc9cae62ee3cd9063b36b0b3fedd10ff11d3cf81e8c8"
+        },
+        {
+          "name": "ru-standard.ipv4.txt",
+          "format": "ipv4",
+          "group": "text",
+          "size": 10443,
+          "sha256": "d3481aad85ca5b222eb96ed1d06c3987991a8bb37ef049b67d1387a42982df29"
+        },
+        {
+          "name": "ru-standard.ipv6.txt",
+          "format": "ipv6",
+          "group": "text",
+          "size": 1394,
+          "sha256": "4561bda31546d8ae685bed86edad3dd133fe0d23926db50188306be4ff7ce669"
+        },
+        {
+          "name": "ru-standard.domains.txt",
+          "format": "domains",
+          "group": "text",
+          "size": 29801,
+          "sha256": "1240c1df7d98d28429383d670589ccb9e57e31a044cd12246eaeffc029861953"
+        }
+      ]
+    },
+    "ru-full": {
+      "id": "ru-full",
+      "title": "Full",
+      "description": "Standard плюс вся российская зона по данным ipdeny. Тысячи подсетей, только для клиентов, которые стабильно держат большие таблицы маршрутов",
+      "limit": null,
+      "ipv4": 8711,
+      "ipv6": 2167,
+      "domains": 1683,
+      "services": 90,
+      "categories": 15,
+      "diff": {
+        "added": 2,
+        "removed": 1,
+        "addedSample": [
+          "45.141.102.99/32",
+          "109.69.176.0/21"
+        ],
+        "removedSample": [
+          "185.104.248.112/32"
+        ]
+      },
+      "files": [
+        {
+          "name": "ru-full.amnezia.json",
+          "format": "amnezia",
+          "group": "amnezia",
+          "size": 336494,
+          "sha256": "4427a16a368787ba15baa4fde84599c5edbd9602509a7bb18806b36f9c915250"
+        },
+        {
+          "name": "ru-full.amnezia-domains.json",
+          "format": "amneziaDomains",
+          "group": "amnezia",
+          "size": 491398,
+          "sha256": "83c5ec3832e60c5202ecb638d1515347c46cda3fbcd2887783789d6c6124afc0"
+        },
+        {
+          "name": "ru-full.wireguard.txt",
+          "format": "wireguard",
+          "group": "wireguard",
+          "size": 183373,
+          "sha256": "0346f58f50c89fce12f901df2db9d2422b72cbfaba713a474c275a95680ba36a"
+        },
+        {
+          "name": "ru-full.wireguard-inverted.txt",
+          "format": "wireguardInverted",
+          "group": "wireguard",
+          "size": 588461,
+          "sha256": "e7870868c57bde48cce2a586550819305d4b3e473039c9717b8996e2f897adc3"
+        },
+        {
+          "name": "ru-full.singbox.srs",
+          "format": "singboxSrs",
+          "group": "singbox",
+          "size": 63367,
+          "sha256": "308159ed7f560113458487f2c7462eae86cc77dfbcfcc1f7dc80d377e7414799"
+        },
+        {
+          "name": "ru-full.singbox.json",
+          "format": "singboxJson",
+          "group": "singbox",
+          "size": 337627,
+          "sha256": "b1ac8d95be2b7d87171c1eb86e2f1bc9d4c8ab86a41baa48d8e0d3f92ae7796b"
+        },
+        {
+          "name": "ru-full.v2rayn.json",
+          "format": "v2rayn",
+          "group": "xray",
+          "size": 324303,
+          "sha256": "5235de29457dfc68d8a6c62f4e308c910c731887bb34104cd4e06e001da13d86"
+        },
+        {
+          "name": "ru-full.happ.json",
+          "format": "happ",
+          "group": "xray",
+          "size": 287813,
+          "sha256": "c56ce4b5957ade464cbf5db8d47563408e7336a4911822aefb6003fc77a8fb7a"
+        },
+        {
+          "name": "ru-full.mihomo.mrs",
+          "format": "mihomoMrs",
+          "group": "clash",
+          "size": 58063,
+          "sha256": "1faf5c1da5bd054eec306fd48d908714faf40dfec8a1373fdce588795b271e79"
+        },
+        {
+          "name": "ru-full.mihomo.yaml",
+          "format": "mihomoYaml",
+          "group": "clash",
+          "size": 235007,
+          "sha256": "5cf2b20f7b9a3df266bebab42deeca7c3e9ae5cb1a73f33356adb240a7b7db73"
+        },
+        {
+          "name": "ru-full.clash.yaml",
+          "format": "clashClassical",
+          "group": "clash",
+          "size": 482198,
+          "sha256": "2545cd3f8a90b922d25bd881c7bda743daa171dfc23c129017b7f3b0c2fea7cd"
+        },
+        {
+          "name": "ru-full.surge.list",
+          "format": "surge",
+          "group": "surge",
+          "size": 431923,
+          "sha256": "f583a09134125d2a44c0970c587a8f3a14f7f5fbb090ff446c9f62b64bd60592"
+        },
+        {
+          "name": "ru-full.quantumultx.list",
+          "format": "quantumultx",
+          "group": "quantumultx",
+          "size": 421948,
+          "sha256": "aadb894558cf02505d82df0e47919f858df4bef1beaa72eb7c0151f86a896bfa"
+        },
+        {
+          "name": "ru-full.mikrotik.rsc",
+          "format": "mikrotik",
+          "group": "mikrotik",
+          "size": 354201,
+          "sha256": "3fdba113966b3f180a148de6fd49be42a97347e9719a87f4a7b0197074ae0da8"
+        },
+        {
+          "name": "ru-full.mikrotik-ipv6.rsc",
+          "format": "mikrotikIpv6",
+          "group": "mikrotik",
+          "size": 87863,
+          "sha256": "d140a87616a130d38d2df8cf82d3cdfa7bb37def76f54aa92750496643fc22ff"
+        },
+        {
+          "name": "ru-full.keenetic.bat",
+          "format": "keeneticBat",
+          "group": "keenetic",
+          "size": 440743,
+          "sha256": "dad72a44dfbfd9447a6b39ab01b4948b7690a00925130380f1349b7f74a4509b"
+        },
+        {
+          "name": "ru-full.keenetic-cli.txt",
+          "format": "keeneticCli",
+          "group": "keenetic",
+          "size": 293255,
+          "sha256": "fb779c8ef86c092d4fa995e806ccf09009c237997ea93c9e75dcd5a2784a52a6"
+        },
+        {
+          "name": "ru-full.openwrt.nft",
+          "format": "openwrtNft",
+          "group": "openwrt",
+          "size": 181659,
+          "sha256": "6be263ce7556b0aaabc17affd7206ec3aab9a98e01f2f0d5f1b56079593697a6"
+        },
+        {
+          "name": "ru-full.dnsmasq.conf",
+          "format": "dnsmasq",
+          "group": "openwrt",
+          "size": 75479,
+          "sha256": "899153894ca32710904c7887d20e60f9cbd7da7be7c451db9932ecf897f30003"
+        },
+        {
+          "name": "ru-full.windows.bat",
+          "format": "windowsBat",
+          "group": "desktop",
+          "size": 493306,
+          "sha256": "5cbc6611e97a84c8e11f8ef727c0eae706f0cbae0b73c68f2bf247c2a9b13cc8"
+        },
+        {
+          "name": "ru-full.linux.sh",
+          "format": "linuxSh",
+          "group": "desktop",
+          "size": 367884,
+          "sha256": "b855a1a32f25767054bd58f4cc0578a24e825b8f5d4d789bf9a850fbb9dbdc24"
+        },
+        {
+          "name": "ru-full.macos.sh",
+          "format": "macosSh",
+          "group": "desktop",
+          "size": 567937,
+          "sha256": "0489080ac900964b184991a1868b0a500600a0e946495a72daf25fc37b80e6f4"
+        },
+        {
+          "name": "ru-full.ipv4.txt",
+          "format": "ipv4",
+          "group": "text",
+          "size": 136140,
+          "sha256": "15bbcf347bf84dc06caae4de7baee11db2f0aa16e1b9baec36e9dbd52b7c1e5a"
+        },
+        {
+          "name": "ru-full.ipv6.txt",
+          "format": "ipv6",
+          "group": "text",
+          "size": 33395,
+          "sha256": "f2d70214f10d71f10a697e9ca81dd1aae0beca6ddce21a8f54d73371254f4406"
+        },
+        {
+          "name": "ru-full.domains.txt",
+          "format": "domains",
+          "group": "text",
+          "size": 29801,
+          "sha256": "1240c1df7d98d28429383d670589ccb9e57e31a044cd12246eaeffc029861953"
+        }
+      ]
+    }
+  },
+  "shared": [
+    {
+      "name": "geoip.dat",
+      "format": "geoip",
+      "group": "xray",
+      "size": 146993,
+      "sha256": "783a3e3158311a5fc6bce275a73432177a923687846dbbb3a833d67db2fd137d"
+    },
+    {
+      "name": "geosite.dat",
+      "format": "geosite",
+      "group": "xray",
+      "size": 86508,
+      "sha256": "3d5d2eb8c121e00eaa00ced9f5a7b0e98187513fe807a9d2430710cf00776f51"
+    }
+  ],
+  "formats": [
+    {
+      "id": "amnezia",
+      "group": "amnezia",
+      "title": "AmneziaVPN",
+      "description": "Список подсетей для site-based split tunneling. Импорт: Настройки подключения, Split Tunneling, Import",
+      "ipv6": false,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "amneziaDomains",
+      "group": "amnezia",
+      "title": "AmneziaVPN с доменами",
+      "description": "Те же подсети плюс домены с адресами. Десктопный клиент 5.x ре-резолвит домены при каждом подключении",
+      "ipv6": false,
+      "domains": true,
+      "shared": false
+    },
+    {
+      "id": "wireguard",
+      "group": "wireguard",
+      "title": "AllowedIPs",
+      "description": "Строка AllowedIPs с российскими подсетями: через туннель идут только они",
+      "ipv6": true,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "wireguardInverted",
+      "group": "wireguard",
+      "title": "AllowedIPs инвертированный",
+      "description": "Весь интернет минус российские подсети: через туннель идёт всё, кроме России",
+      "ipv6": true,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "singboxSrs",
+      "group": "singbox",
+      "title": "sing-box rule-set",
+      "description": "Бинарный rule-set для sing-box, Hiddify, NekoBox, Karing, Throne, Podkop",
+      "ipv6": true,
+      "domains": true,
+      "shared": false
+    },
+    {
+      "id": "singboxJson",
+      "group": "singbox",
+      "title": "sing-box source",
+      "description": "Исходный JSON rule-set версии 1 с ip_cidr и domain_suffix",
+      "ipv6": true,
+      "domains": true,
+      "shared": false
+    },
+    {
+      "id": "geoip",
+      "group": "xray",
+      "title": "geoip.dat",
+      "description": "Файл для Xray, v2rayN, v2rayNG, Happ, Streisand с тегами ru-lite, ru-standard, ru-full",
+      "ipv6": true,
+      "domains": false,
+      "shared": true
+    },
+    {
+      "id": "geosite",
+      "group": "xray",
+      "title": "geosite.dat",
+      "description": "Домены для Xray с тегами ru-lite и ru-standard",
+      "ipv6": false,
+      "domains": true,
+      "shared": true
+    },
+    {
+      "id": "v2rayn",
+      "group": "xray",
+      "title": "v2rayN правила",
+      "description": "Набор правил маршрутизации для импорта в v2rayN и v2rayNG из буфера обмена",
+      "ipv6": true,
+      "domains": true,
+      "shared": false
+    },
+    {
+      "id": "happ",
+      "group": "xray",
+      "title": "Happ routing",
+      "description": "Профиль маршрутизации Happ с DirectIp и DirectSites",
+      "ipv6": true,
+      "domains": true,
+      "shared": false
+    },
+    {
+      "id": "mihomoMrs",
+      "group": "clash",
+      "title": "Mihomo .mrs",
+      "description": "Бинарный rule-provider с behavior ipcidr для Mihomo, Clash Verge, FlClash",
+      "ipv6": true,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "mihomoYaml",
+      "group": "clash",
+      "title": "Clash ipcidr",
+      "description": "YAML rule-provider с behavior ipcidr, понимает любой Clash",
+      "ipv6": true,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "clashClassical",
+      "group": "clash",
+      "title": "Clash classical",
+      "description": "YAML rule-provider с behavior classical: IP-CIDR, IP-CIDR6 и DOMAIN-SUFFIX",
+      "ipv6": true,
+      "domains": true,
+      "shared": false
+    },
+    {
+      "id": "surge",
+      "group": "surge",
+      "title": "Surge / Shadowrocket / Loon",
+      "description": "Текстовый rule-set: IP-CIDR, IP-CIDR6, DOMAIN-SUFFIX",
+      "ipv6": true,
+      "domains": true,
+      "shared": false
+    },
+    {
+      "id": "quantumultx",
+      "group": "quantumultx",
+      "title": "Quantumult X",
+      "description": "Фильтр для filter_remote с политикой direct",
+      "ipv6": true,
+      "domains": true,
+      "shared": false
+    },
+    {
+      "id": "mikrotik",
+      "group": "mikrotik",
+      "title": "MikroTik IPv4",
+      "description": "Скрипт .rsc с address-list для RouterOS",
+      "ipv6": false,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "mikrotikIpv6",
+      "group": "mikrotik",
+      "title": "MikroTik IPv6",
+      "description": "Скрипт .rsc с ipv6 address-list для RouterOS",
+      "ipv6": true,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "keeneticBat",
+      "group": "keenetic",
+      "title": "Keenetic маршруты",
+      "description": "Файл .bat для импорта в раздел Маршрутизация, интерфейс выбирается при загрузке",
+      "ipv6": false,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "keeneticCli",
+      "group": "keenetic",
+      "title": "Keenetic CLI",
+      "description": "Команды ip route для консоли KeeneticOS",
+      "ipv6": false,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "openwrtNft",
+      "group": "openwrt",
+      "title": "OpenWrt nftables",
+      "description": "Набор элементов для nft set в fw4",
+      "ipv6": true,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "dnsmasq",
+      "group": "openwrt",
+      "title": "dnsmasq nftset",
+      "description": "Строки nftset для доменной маршрутизации в dnsmasq-full",
+      "ipv6": false,
+      "domains": true,
+      "shared": false
+    },
+    {
+      "id": "windowsBat",
+      "group": "desktop",
+      "title": "Windows route",
+      "description": "Скрипт route add для запуска от администратора",
+      "ipv6": false,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "linuxSh",
+      "group": "desktop",
+      "title": "Linux ip route",
+      "description": "Скрипт с ip -batch для Linux",
+      "ipv6": true,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "macosSh",
+      "group": "desktop",
+      "title": "macOS route",
+      "description": "Скрипт route add для macOS",
+      "ipv6": true,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "ipv4",
+      "group": "text",
+      "title": "IPv4 CIDR",
+      "description": "Подсети IPv4 по строке, универсальный формат",
+      "ipv6": false,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "ipv6",
+      "group": "text",
+      "title": "IPv6 CIDR",
+      "description": "Подсети IPv6 по строке",
+      "ipv6": true,
+      "domains": false,
+      "shared": false
+    },
+    {
+      "id": "domains",
+      "group": "text",
+      "title": "Домены",
+      "description": "Домены по строке для DNS-маршрутизации",
+      "ipv6": false,
+      "domains": true,
+      "shared": false
+    }
+  ],
+  "guard": {
+    "subtracted4": 0,
+    "subtracted6": 0
+  }
+}
