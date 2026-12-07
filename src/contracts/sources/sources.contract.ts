@@ -8,6 +8,10 @@ export const SourcesContract = {
   // Страна, чьё адресное пространство образует полный список
   COUNTRY: "RU",
 
+  // Дополнение Full для пропусков в агрегированных списках; страна проверяется по RIPE WHOIS.
+  // ROSTPAY LTD, AS204846: https://apps.db.ripe.net/db-web-ui/query?searchtext=188.130.153.0%2F24
+  FULL_ZONE_IPV4_SUPPLEMENTS: ["188.130.153.0/24"],
+
   // RIPE Stat: официальные данные RIR, основной источник
   RIPE: {
     NETWORK_INFO: "https://stat.ripe.net/data/network-info/data.json",

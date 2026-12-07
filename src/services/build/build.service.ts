@@ -294,6 +294,15 @@ export class BuildService {
       if (tier === Tier.FULL) {
         ipv4.push(...zone.ipv4);
         ipv6.push(...zone.ipv6);
+        for (const cidr of SourcesContract.FULL_ZONE_IPV4_SUPPLEMENTS) {
+          try {
+            if (await this.isRussian(zoneIndex, cidr)) ipv4.push(cidr);
+          } catch (err) {
+            appLogger.warn(
+              `RIPE WHOIS: пропущено дополнение ${cidr}: ${(err as Error).message}`,
+            );
+          }
+        }
       }
 
       const finalized = this.finalizeTier(tier, ipv4, ipv6, removals);
