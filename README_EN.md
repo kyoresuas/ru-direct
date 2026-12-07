@@ -144,7 +144,7 @@ Yes, the license is MIT. File names and URLs stay stable.
 
 ## How it is built
 
-- **Full zone**: prefixes registered to Russia according to [RIPE Stat](https://stat.ripe.net/), with ipdeny as a fallback.
+- **Full zone**: prefixes registered to Russia according to [RIPE Stat](https://stat.ripe.net/), with ipdeny as a fallback. Missing prefixes may be supplemented after a RIPE WHOIS country check; supplements remain subject to guard and exclusions and apply only to Full.
 - **Services**: each service's own autonomous systems verified through RIPE, plus domains extracted from [RuStore](https://www.rustore.ru/) apps and websites. App packages and versions are recorded in the config.
 - **Precision**: prefixes from service-owned ASNs are filtered by country. Domain addresses outside these networks are added as exact IPs or a node prefix from a Russian CDN.
 - **Guard**: Cloudflare, AWS, Fastly, Google and static anycast prefixes are subtracted from IP lists in every tier. Domain rules and client-side DNS can produce different results.

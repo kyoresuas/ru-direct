@@ -176,6 +176,44 @@ describe("BuildService", () => {
     expect(result.tiers[Tier.LITE].ipv4).toEqual(["46.42.188.0/24"]);
   });
 
+  it("дополняет только Full российскими префиксами и сохраняет исключения", async () => {
+    const prefix = "188.130.153.0/24";
+    const deps = {
+      dns,
+      ripe,
+      guard,
+      zones,
+      cdnAsns: [],
+      exclude: [],
+      categories: [],
+    };
+    const result = await new BuildService(deps).build();
+
+    expect(result.tiers[Tier.LITE].ipv4).not.toContain(prefix);
+    expect(result.tiers[Tier.STANDARD].ipv4).not.toContain(prefix);
+    expect(result.tiers[Tier.FULL].ipv4).toContain(prefix);
+
+    const rejected = await new BuildService({
+      ...deps,
+      ripe: {
+        getPrefixCountries: async () => ["US"],
+      } as unknown as RipeService,
+    }).build();
+    expect(rejected.tiers[Tier.FULL].ipv4).not.toContain(prefix);
+
+    const excluded = await new BuildService({
+      ...deps,
+      exclude: [{ cidr: prefix, comment: "тест" }],
+    }).build();
+    expect(excluded.tiers[Tier.FULL].ipv4).not.toContain(prefix);
+
+    const guarded = await new BuildService({
+      ...deps,
+      guard: { loadCidrs: async () => [prefix] } as unknown as GuardService,
+    }).build();
+    expect(guarded.tiers[Tier.FULL].ipv4).not.toContain(prefix);
+  });
+
   it("падает при превышении лимита уровня", async () => {
     const many: IServiceCategory[] = [
       {
