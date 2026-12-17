@@ -62,6 +62,12 @@ export class ConfigService {
     if (!guard)
       throw new Error(`Не удалось прочитать ${PathsContract.GUARD_FILE}`);
 
+    for (const cidr of guard.cidrs ?? []) {
+      if (typeof cidr !== "string" || !isValidCidr(cidr)) {
+        throw new Error(`Невалидная подсеть в guard.json: ${cidr}`);
+      }
+    }
+
     return {
       sources: guard.sources ?? [],
       cidrs: guard.cidrs ?? [],

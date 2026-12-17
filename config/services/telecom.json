@@ -8,7 +8,6 @@
       "domains": [
         "api.a.mts.ru",
         "api.bonds.mts.ru",
-        "api.memory.mts.ru",
         "api.mt.mts.ru",
         "api.mts.ru",
         "api.mtsdengi.ru",
@@ -18,16 +17,15 @@
         "b2b.mts.ru",
         "calls2cc-ws.mts.ru",
         "cashback.mts.ru",
+        "cashback.ssl.mts.ru",
         "cloud.mts.ru",
         "cm.a.mts.ru",
         "cms.developers.mts.ru",
         "content.goodok.mts.ru",
-        "devices.ssl.mts.ru",
         "dialer.mts.ru",
         "dom.ssl.mts.ru",
         "domofon.mts.ru",
         "e-burg.mts.ru",
-        "eds.htv-lab.mts.ru",
         "family-api.mts.ru",
         "freecom-app.mts.ru",
         "geocenter.mts.ru",
@@ -62,6 +60,7 @@
         "mts.ru",
         "mtsdengi.ru",
         "mtsmoney.mts.ru",
+        "music.mts.ru",
         "myconnect-acs.mts.ru",
         "mymts.geocenter.mts.ru",
         "online-chat.mts.ru",
@@ -86,6 +85,7 @@
         "stroki.mts.ru",
         "support.mts.ru",
         "tvoyfintech.online-chat.mts.ru",
+        "united-auth.ssl.mts.ru",
         "ve-bff.mts.ru",
         "ve-public-prod.mts.ru",
         "ve-public.mts.ru",
@@ -96,8 +96,8 @@
       "apps": [
         {
           "package": "ru.mts.mymts",
-          "version": "6.77",
-          "auditedAt": "2026-10-15"
+          "version": "6.81",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -113,6 +113,7 @@
         "balance.beeline.ru",
         "beeline.ru",
         "beelinenow.ru",
+        "chat.beeline.ru",
         "contract.beeline.ru",
         "dl-pl.beeline.ru",
         "dl-t.beeline.ru",
@@ -147,8 +148,8 @@
       "apps": [
         {
           "package": "ru.beeline.services",
-          "version": "5.49.0",
-          "auditedAt": "2026-10-15"
+          "version": "5.53.1",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -176,8 +177,8 @@
       "apps": [
         {
           "package": "ru.megafon.mlk",
-          "version": "4.69.0",
-          "auditedAt": "2026-09-25"
+          "version": "4.71.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -194,6 +195,7 @@
         "ai-tools.t2.ru",
         "api.t2.ru",
         "apps.t2.ru",
+        "brand-shop.t2.ru",
         "disk.t2.ru",
         "esim.t2.ru",
         "f.t2.ru",
@@ -230,8 +232,8 @@
       "apps": [
         {
           "package": "ru.tele2.mytele2",
-          "version": "6.51.0_rustore",
-          "auditedAt": "2026-10-15"
+          "version": "6.55.0_rustore",
+          "auditedAt": "2026-12-17"
         }
       ]
     },

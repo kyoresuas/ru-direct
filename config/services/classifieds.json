@@ -20,19 +20,12 @@
         "api.avito.ru",
         "app-quic.avito.ru",
         "app.avito.ru",
-        "app.k.avito.ru",
         "avito.ru",
         "avito.st",
-        "caravan.k.avito.ru",
-        "cf.avito.ru",
-        "docs.k.avito.ru",
-        "fake.avito.ru",
         "files.avito.ru",
         "k.avito.ru",
         "link.avito.ru",
-        "links.k.avito.ru",
         "m.avito.ru",
-        "m.k.avito.ru",
         "p.avito.ru",
         "sntr.avito.ru",
         "socket-fallback.avito.ru",
@@ -46,8 +39,8 @@
       "apps": [
         {
           "package": "com.avito.android",
-          "version": "235.1",
-          "auditedAt": "2026-10-15"
+          "version": "239.1",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -55,9 +48,6 @@
       "name": "Циан",
       "tier": "standard",
       "domains": [
-        "advertising-best-offer.fin.cian.ru",
-        "api-ote-mobile.fin.cian.ru",
-        "api-public.fin.cian.ru",
         "api.cian.ru",
         "cdn-p.cian.site",
         "cdn.cian.site",
@@ -88,8 +78,8 @@
       "apps": [
         {
           "package": "ru.cian.main",
-          "version": "2.448.0",
-          "auditedAt": "2026-10-15"
+          "version": "2.457.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -117,13 +107,15 @@
         "m.hh.ru",
         "rating.hh.ru",
         "safety.hh.ru",
+        "setka.hh.ru",
+        "webcall-front.hh.ru",
         "www.hh.ru"
       ],
       "apps": [
         {
           "package": "ru.hh.android",
-          "version": "26.36",
-          "auditedAt": "2026-09-25"
+          "version": "26.48",
+          "auditedAt": "2026-12-17"
         }
       ]
     }

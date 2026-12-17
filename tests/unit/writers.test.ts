@@ -1,4 +1,5 @@
 import { it, expect, describe } from "vitest";
+import { spawnSync } from "node:child_process";
 import { FormatsContract } from "@/contracts/formats";
 import { FormatId, IFormatInput } from "@/types/formats";
 import { FORMAT_WRITERS } from "@/services/formats/writers";
@@ -13,8 +14,8 @@ const input: IFormatInput = {
   ipv6: ["2a02:6b8::/32"],
   domains: ["ozon.ru", "sberbank.ru"],
   domainIps: new Map([
-    ["ozon.ru", ["185.73.193.68", "2a02:6b8::1"]],
-    ["sberbank.ru", []],
+    ["ozon.ru", ["10.0.0.63", "5.61.16.1", "2a02:6b8::1", "87.250.250.1"]],
+    ["sberbank.ru", ["104.21.95.212"]],
   ]),
   generatedAt: "2026-09-25T00:00:00.000Z",
 };
@@ -22,10 +23,10 @@ const input: IFormatInput = {
 /**
  * Получить текст формата
  */
-const render = (id: FormatId): string => {
+const render = (id: FormatId, data = input): string => {
   const format = FormatsContract.find((f) => f.id === id)!;
   const writer = FORMAT_WRITERS[id]!;
-  const output = writer(input, format.file("ru-lite"));
+  const output = writer(data, format.file(data.tier));
 
   return output.content.toString();
 };
@@ -51,7 +52,7 @@ describe("генераторы форматов", () => {
     ]);
   });
 
-  it("AmneziaVPN с доменами: только IPv4 в ips и первый адрес в ip", () => {
+  it("AmneziaVPN сохраняет домены и только IPv4 из подсетей уровня", () => {
     const data = JSON.parse(render(FormatId.AMNEZIA_DOMAINS)) as Array<{
       hostname: string;
       ips?: string[];
@@ -60,8 +61,8 @@ describe("генераторы форматов", () => {
 
     expect(data[2]).toEqual({
       hostname: "ozon.ru",
-      ips: ["185.73.193.68"],
-      ip: "185.73.193.68",
+      ips: ["5.61.16.1", "87.250.250.1"],
+      ip: "5.61.16.1",
     });
     expect(data[3]).toEqual({ hostname: "sberbank.ru", ips: [], ip: "" });
   });
@@ -153,18 +154,61 @@ describe("генераторы форматов", () => {
     );
   });
 
-  it("v2rayN и Happ: домены с префиксом и без", () => {
-    const v2rayn = JSON.parse(render(FormatId.V2RAYN)) as Array<{
-      domain: string[];
-      ip: string[];
-    }>;
+  it.skipIf(process.platform === "win32")(
+    "Linux и macOS продолжают загрузку после ошибки IPv4 и возвращают её код",
+    () => {
+      for (const id of [FormatId.LINUX_SH, FormatId.MACOS_SH]) {
+        const script = [
+          'ip() { while read -r line; do echo "$line" >&2; done; [ "$1" = "-6" ]; }',
+          'route() { echo "$*" >&2; [ "$4" != "5.61.16.0/21" ]; }',
+          render(id),
+        ].join("\n");
+
+        for (const ipv6 of [[], ["fe80::1"]]) {
+          const result = spawnSync(
+            "/bin/sh",
+            ["-c", script, "sh", "192.0.2.1", ...ipv6],
+            { env: { PATH: "/dev/null" }, encoding: "utf8" },
+          );
+
+          expect(result.status).toBe(1);
+          expect(result.stderr).toContain("87.250.250.0/24");
+          expect(result.stderr.includes("2a02:6b8::/32")).toBe(ipv6.length > 0);
+        }
+      }
+    },
+  );
+
+  it("v2rayN направляет домены и подсети напрямую по отдельным правилам", () => {
+    const rules = JSON.parse(render(FormatId.V2RAYN));
+
+    expect(rules).toEqual([
+      {
+        remarks: expect.any(String),
+        outboundTag: "direct",
+        enabled: true,
+        domain: ["domain:ozon.ru", "domain:sberbank.ru"],
+      },
+      {
+        remarks: expect.any(String),
+        outboundTag: "direct",
+        enabled: true,
+        ip: [...input.ipv4, ...input.ipv6],
+      },
+    ]);
+    const ips = render(FormatId.V2RAYN, { ...input, domains: [] });
+    const domains = render(FormatId.V2RAYN, { ...input, ipv4: [], ipv6: [] });
+
+    expect(JSON.parse(ips)).toEqual([rules[1]]);
+    expect(JSON.parse(domains)).toEqual([rules[0]]);
+  });
+
+  it("Happ получает домены без префикса и подсети обоих семейств", () => {
     const happ = JSON.parse(render(FormatId.HAPP)) as {
       DirectSites: string[];
       DirectIp: string[];
     };
 
-    expect(v2rayn[0]!.domain).toEqual(["domain:ozon.ru", "domain:sberbank.ru"]);
-    expect(v2rayn[0]!.ip).toHaveLength(3);
     expect(happ.DirectSites).toEqual(["ozon.ru", "sberbank.ru"]);
     expect(happ.DirectIp).toHaveLength(3);
   });

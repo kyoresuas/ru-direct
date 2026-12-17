@@ -1,6 +1,6 @@
 {
   "title": "Стриминги и ТВ",
-  "description": "Иви, Okko, Wink, KION, START, PREMIER и Витрина ТВ",
+  "description": "Иви, Okko, Wink, KION, START, PREMIER, Витрина ТВ и Волна.ТОП",
   "services": [
     {
       "name": "Иви",
@@ -18,12 +18,12 @@
         "c.ivi.ru",
         "gates.ivi.ru",
         "groot.ivi.ru",
+        "help.ivi.ru",
         "ivi.ru",
         "l.ivi.ru",
         "l1.ivi.ru",
         "logger.ivi.ru",
         "o.ivi.ru",
-        "redmine.ivi.ru",
         "region.dfs.ivi.ru",
         "rocket.ivi.ru",
         "special.ivi.ru",
@@ -34,8 +34,8 @@
       "apps": [
         {
           "package": "ru.ivi.client",
-          "version": "26.8.1",
-          "auditedAt": "2026-09-25"
+          "version": "26.12.2mob",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -52,25 +52,13 @@
       "domains": [
         "androidtv.okkoapi.tv",
         "api.okko.tv",
-        "api.okkopretv.ru",
         "auth.okko.tv",
-        "auth.okkopretv.ru",
         "clients-static.okko.tv",
         "eden.okko.tv",
-        "eden.okkopretv.ru",
+        "merch.okko.tv",
         "okko.tv",
         "okkoapi.tv",
-        "okkopretv.ru",
         "player.okko.tv",
-        "pre-api-embed.okko.tv",
-        "pre-auth.okko.tv",
-        "pre-clients-static.okko.tv",
-        "pre-player-static.okko.tv",
-        "pre-sberbank.okko.tv",
-        "pre-sport-updates.okkoapi.tv",
-        "pre-stat.okko.tv",
-        "pre-stat2.okko.tv",
-        "pre-static.okko.tv",
         "sberbank.okko.tv",
         "smartbox.okko.tv",
         "sport-updates.okkoapi.tv",
@@ -79,14 +67,13 @@
         "static.okko.tv",
         "terms.okko.tv",
         "ws.okko.tv",
-        "ws.okkopretv.ru",
         "www.okko.tv"
       ],
       "apps": [
         {
           "package": "ru.more.play",
-          "version": "8.188.1",
-          "auditedAt": "2026-10-15"
+          "version": "8.197.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -97,7 +84,6 @@
         "api-ai-agent.wink.ru",
         "images.iptv.rt.ru",
         "itv.svc.iptv.rt.ru",
-        "music-events.wink.ru",
         "pp.svc.iptv.rt.ru",
         "qaapp-prod.svc.iptv.rt.ru",
         "wink.rt.ru",
@@ -107,8 +93,8 @@
       "apps": [
         {
           "package": "ru.rt.video.app.mobile",
-          "version": "1.91.1",
-          "auditedAt": "2026-09-25"
+          "version": "1.97.4",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -130,6 +116,7 @@
         "services.kion.ru",
         "static.kion.ru",
         "top.kion.ru",
+        "tvpaysys.mts.ru",
         "udms.kion.ru",
         "unsub.kion.ru",
         "waterbase.kion.ru",
@@ -138,8 +125,8 @@
       "apps": [
         {
           "package": "ru.mts.mtstv",
-          "version": "3.1.168.8",
-          "auditedAt": "2026-10-15"
+          "version": "3.1.172.3",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -171,9 +158,54 @@
         }
       ],
       "domains": [
-        "api-stand.mediavitrina.ru",
         "mediavitrina.ru",
         "stat-analytics.mediavitrina.ru"
+      ]
+    },
+    {
+      "name": "Волна.ТОП",
+      "tier": "standard",
+      "notes": "Онлайн-радио AMG Radio. Адреса эфира взяты из плейлистов станций Волна.ТОП",
+      "domains": [
+        "cafe.amgradio.ru",
+        "chilla.amgradio.ru",
+        "classic.amgradio.ru",
+        "deep.amgradio.ru",
+        "deti.amgradio.ru",
+        "djin.amgradio.ru",
+        "fresh.amgradio.ru",
+        "funk.amgradio.ru",
+        "hfm.amgradio.ru",
+        "hls.amgradio.ru",
+        "hls.volna.top",
+        "hr.amgradio.ru",
+        "i.amgradio.ru",
+        "latino.amgradio.ru",
+        "litefm.amgradio.ru",
+        "makkirus.amgradio.ru",
+        "mechta.amgradio.ru",
+        "mega.amgradio.ru",
+        "megadance.amgradio.ru",
+        "msk15.amgradio.ru",
+        "murka.amgradio.ru",
+        "musicbox.amgradio.ru",
+        "rbs.amgradio.ru",
+        "retro.amgradio.ru",
+        "rmx.amgradio.ru",
+        "rock.amgradio.ru",
+        "rodpesni.amgradio.ru",
+        "rufm.amgradio.ru",
+        "rusongs.amgradio.ru",
+        "rusvecherki.amgradio.ru",
+        "ruwave.amgradio.ru",
+        "shtorm.amgradio.ru",
+        "skazka.amgradio.ru",
+        "srv.volna.top",
+        "stalingrad.amgradio.ru",
+        "umnoe.amgradio.ru",
+        "volna.top",
+        "white.volna.top",
+        "zvuki.amgradio.ru"
       ]
     }
   ]

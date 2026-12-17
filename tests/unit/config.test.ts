@@ -1,10 +1,13 @@
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { Tier } from "@/types/shared";
+import { RipeService } from "@/services/ripe";
+import { CacheService } from "@/services/cache";
+import { GuardService } from "@/services/guard";
 import { ConfigService } from "@/services/config";
 import { IServiceCategory } from "@/types/config";
-import { rmSync, mkdtempSync, writeFileSync } from "node:fs";
-import { it, expect, describe, afterEach, beforeEach } from "vitest";
+import { it, vi, expect, describe, afterEach, beforeEach } from "vitest";
+import { rmSync, utimesSync, mkdtempSync, writeFileSync } from "node:fs";
 
 let dir: string;
 
@@ -99,5 +102,87 @@ describe("ConfigService", () => {
     cat.services[0]!.domains = ["xn--b1aew.xn--p1ai"];
 
     expect(new ConfigService(dir).validate([cat])).toEqual([]);
+  });
+});
+
+describe("GuardService", () => {
+  it("проверяет запрет ASN даже при пропуске RIPE", async () => {
+    const cache = new CacheService(dir);
+    const config = new ConfigService().loadGuard();
+    const ripe = new RipeService(cache);
+    const guard = new GuardService(config, ripe, cache);
+    const cat = category();
+
+    ripe.getAsnOverview = async () => {
+      throw new Error("Запрос к RIPE");
+    };
+    cat.services[0]!.asns!.push({
+      asn: 13335,
+      name: "Cloudflare",
+      holder: "Cloudflare",
+    });
+
+    const errors = await guard.verifyAsns([cat], true);
+
+    expect(errors).toEqual([expect.stringContaining("AS13335")]);
+  });
+
+  it("при ошибке источника требует целый список в кэше", async () => {
+    const cache = new CacheService(dir);
+    const config = new ConfigService().loadGuard();
+
+    config.sources = [
+      { name: "test", format: "text", url: "data:text/plain,10.0.0.0/8%0Abad" },
+    ];
+    config.cidrs = [];
+
+    const guard = new GuardService(config, new RipeService(cache), cache);
+
+    await expect(guard.loadCidrs()).rejects.toThrow("Guard test");
+    cache.set("guard", "test", ["9.9.9.0/24", "bad"]);
+    await expect(guard.loadCidrs()).rejects.toThrow("Guard test");
+    cache.set("guard", "test", ["9.9.9.0/24"]);
+    utimesSync(join(dir, "guard/test.json"), 0, 0);
+    await expect(guard.loadCidrs()).resolves.toEqual(["9.9.9.0/24"]);
+  });
+});
+
+describe("RipeService", () => {
+  it("оставляет анонсы, видимые на конец периода RIPE", async () => {
+    const cache = new CacheService(dir);
+    const ripe = new RipeService(cache);
+    const old = { endtime: "2026-12-08T16:00:00" };
+    const current = { endtime: "2026-12-16T16:00:00" };
+    const data = {
+      query_endtime: current.endtime,
+      prefixes: [
+        { prefix: "188.72.104.0/24", timelines: [old] },
+        { prefix: "188.72.105.0/24", timelines: [old, current] },
+        { prefix: "2a02:6b8::/32", timelines: [current] },
+      ],
+    };
+    const request = vi
+      .spyOn(globalThis, "fetch")
+      .mockResolvedValueOnce(
+        Response.json({
+          data: { ...data, prefixes: [{ prefix: "188.72.104.0/24" }] },
+        }),
+      )
+      .mockResolvedValueOnce(Response.json({ data }));
+
+    try {
+      await expect(ripe.getAnnouncedPrefixes(215013)).rejects.toThrow(
+        "неполные данные",
+      );
+
+      const result = await ripe.getAnnouncedPrefixes(215013);
+
+      expect(result.ipv4).toEqual(["188.72.105.0/24"]);
+      expect(result.ipv6).toEqual(["2a02:6b8::/32"]);
+      expect(await ripe.getAnnouncedPrefixes(215013)).toEqual(result);
+      expect(request).toHaveBeenCalledTimes(2);
+    } finally {
+      request.mockRestore();
+    }
   });
 });

@@ -24,16 +24,12 @@ export const runVerify = async (offline: boolean): Promise<string[]> => {
     `Категорий: ${categories.length}, сервисов: ${services}, доменов: ${domains}`,
   );
 
-  config.loadGuard();
+  const guardConfig = config.loadGuard();
   config.loadExclude();
 
-  if (errors.length === 0 && !appConfig.OFFLINE) {
+  if (errors.length === 0) {
     const cache = new CacheService();
-    const guard = new GuardService(
-      config.loadGuard(),
-      new RipeService(cache),
-      cache,
-    );
+    const guard = new GuardService(guardConfig, new RipeService(cache), cache);
 
     errors.push(...(await guard.verifyAsns(categories)));
   }

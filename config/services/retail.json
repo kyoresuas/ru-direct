@@ -24,11 +24,13 @@
         "gp.x5.ru",
         "gw-cmdm.x5.ru",
         "gw-fb5.x5.ru",
+        "gw-fl5.x5.ru",
         "gw-tsx.x5.ru",
         "homepage.5ka.ru",
         "id.x5.ru",
         "kaf-gate.x5.ru",
         "key.x5.ru",
+        "my.perekrestok.ru",
         "mystery-shopper.x5.ru",
         "o.5ka.ru",
         "observability.x5.ru",
@@ -44,13 +46,13 @@
       "apps": [
         {
           "package": "ru.pyaterochka.app.browser",
-          "version": "3.43.0",
-          "auditedAt": "2026-09-25"
+          "version": "4.5.0",
+          "auditedAt": "2026-12-17"
         },
         {
           "package": "ru.perekrestok.app",
-          "version": "3.98.0",
-          "auditedAt": "2026-09-25"
+          "version": "4.4.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -89,8 +91,8 @@
       "apps": [
         {
           "package": "ru.tander.magnit",
-          "version": "8.124.0",
-          "auditedAt": "2026-10-15"
+          "version": "8.134.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -115,14 +117,15 @@
         "img.vkusvill.ru",
         "mobile-longpoll.vkusvill.ru",
         "mobile.vkusvill.ru",
+        "russia.vkusvill.ru",
         "vkusvill.ru",
         "www.vkusvill.ru"
       ],
       "apps": [
         {
           "package": "ru.vkusvill",
-          "version": "26.18.3",
-          "auditedAt": "2026-10-15"
+          "version": "26.22.15",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -173,10 +176,14 @@
       "tier": "standard",
       "domains": [
         "api.mvideo.ru",
+        "cms.mvideo.ru",
         "eldorado.ru",
+        "img.mvideo.ru",
+        "mapi.eldorado.ru",
         "mapp-appl.mvideo.ru",
         "mapp-appl2.mvideo.ru",
         "mapp-bff-aggregator.mvideo.ru",
+        "maps.mvideo.ru",
         "mvideo.ru",
         "static.mvideo.ru",
         "www.eldorado.ru",
@@ -185,8 +192,8 @@
       "apps": [
         {
           "package": "ru.filit.mvideo.b2c",
-          "version": "3.134.0-alt",
-          "auditedAt": "2026-10-15"
+          "version": "3.138.0-alt",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -197,17 +204,22 @@
       "domains": [
         "api.detmir.ru",
         "bonus.detmir.ru",
+        "dema-bonus.detmir.ru",
         "detmir.ru",
+        "feedback.detmir.ru",
         "gift.detmir.ru",
         "growthbook-api.detmir.ru",
+        "mokka.detmir.ru",
+        "promo.detmir.ru",
+        "sp-main.detmir.ru",
         "ws.detmir.ru",
         "www.detmir.ru"
       ],
       "apps": [
         {
           "package": "ru.detmir.dmbonus",
-          "version": "26.3.0",
-          "auditedAt": "2026-11-01"
+          "version": "27.7.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -221,6 +233,7 @@
         "m.sportmaster.ru",
         "mp4x-api.sportmaster.ru",
         "sportmaster.ru",
+        "sportsassistant.sportmaster.ru",
         "static.sportmaster.ru",
         "www.sportmaster.ru"
       ],
@@ -228,7 +241,7 @@
         {
           "package": "ru.sportmaster.app",
           "version": "4.103.0-global",
-          "auditedAt": "2026-11-01"
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -242,13 +255,14 @@
         "api.goldapple.ru",
         "cards.goldapple.ru",
         "goldapple.ru",
-        "identity.goldapple.ru"
+        "identity.goldapple.ru",
+        "live.goldapple.ru"
       ],
       "apps": [
         {
           "package": "goldapple.ru.goldapple.customers",
-          "version": "6.19.1",
-          "auditedAt": "2026-11-01"
+          "version": "6.22.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -260,13 +274,14 @@
         "api.apteka.ru",
         "apteka.ru",
         "archive.apteka.ru",
+        "images.apteka.ru",
         "notifier.katren.ru"
       ],
       "apps": [
         {
           "package": "ru.apteka",
-          "version": "4.1.15RG",
-          "auditedAt": "2026-11-01"
+          "version": "4.1.17RG",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -284,8 +299,8 @@
       "apps": [
         {
           "package": "ru.getpharma.eapteka",
-          "version": "26.10.30",
-          "auditedAt": "2026-11-01"
+          "version": "26.11.40",
+          "auditedAt": "2026-12-17"
         }
       ]
     }

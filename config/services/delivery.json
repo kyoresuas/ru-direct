@@ -25,8 +25,8 @@
       "apps": [
         {
           "package": "ru.sbcs.store",
-          "version": "4.17.0",
-          "auditedAt": "2026-09-25"
+          "version": "4.28.1",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -48,8 +48,8 @@
       "apps": [
         {
           "package": "ru.instamart",
-          "version": "17.6.47",
-          "auditedAt": "2026-10-15"
+          "version": "18.1.84 (37954859)",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -59,8 +59,11 @@
       "domains": [
         "api.cdek.ru",
         "cdek.ru",
+        "club.cdek.ru",
         "lk.cdek.ru",
         "mobileapp-cdn.cdek.ru",
+        "my.cdek.ru",
+        "passport.cdek.ru",
         "public-static.cdek.ru",
         "sso.cdek.ru",
         "www.cdek.ru"
@@ -68,8 +71,8 @@
       "apps": [
         {
           "package": "com.logistic.sdek",
-          "version": "5.16.0",
-          "auditedAt": "2026-10-15"
+          "version": "5.17.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -79,15 +82,17 @@
       "notes": "Статический разбор APK из RuStore, SHA-256 52e439cca49a2c1682599eeec27cf47a8f13d072d3562d66cc9f95370677b679",
       "domains": [
         "dodopizza.ru",
+        "esapi.dodois.io",
         "mapi.dodois.io",
         "mapi.dodois.ru",
+        "media.dodois.io",
         "pay.dodois.io"
       ],
       "apps": [
         {
           "package": "ru.dodopizza.app",
-          "version": "26.21.1",
-          "auditedAt": "2026-11-01"
+          "version": "26.24.1",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -105,8 +110,8 @@
       "apps": [
         {
           "package": "ru.burgerking",
-          "version": "11.11.0.r",
-          "auditedAt": "2026-11-01"
+          "version": "11.14.1.r",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -122,8 +127,8 @@
       "apps": [
         {
           "package": "com.apegroup.mcdonaldsrussia",
-          "version": "15.0.0",
-          "auditedAt": "2026-11-01"
+          "version": "15.1.1",
+          "auditedAt": "2026-12-17"
         }
       ]
     }

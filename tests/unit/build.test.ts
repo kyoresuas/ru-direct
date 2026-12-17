@@ -25,6 +25,7 @@ const dns = {
 } as unknown as DnsService;
 
 const ripe = {
+  getNetworkInfo: async () => ({ prefix: "188.130.153.0/24", asns: [204846] }),
   getAnnouncedPrefixes: async (asn: number) => ({
     asn,
     ipv4: ["185.73.192.0/22", "100.43.64.0/19"],
@@ -61,7 +62,10 @@ const categories: IServiceCategory[] = [
         tier: Tier.STANDARD,
         domains: ["ozon.ru", "foreign.example", "dead.example"],
         asns: [{ asn: 44386, name: "Ozon", holder: "OZON" }],
-        cidrs: [{ cidr: "10.0.0.0/8", reason: "bogon для проверки очистки" }],
+        cidrs: [
+          { cidr: "10.0.0.0/8", reason: "bogon для проверки очистки" },
+          { cidr: "100.43.64.0/24", reason: "сеть за пределами страны" },
+        ],
       },
     ],
   },
@@ -100,6 +104,7 @@ describe("BuildService", () => {
     expect(standard.ipv6).toEqual(["2a02:6b8::/32"]);
     expect(standard.services).toBe(2);
     expect(standard.categories).toBe(2);
+    expect(standard.domainIps.get("foreign.example")).toEqual([]);
 
     // Full: зона страны без bogon и без исключённой подсети
     expect(full.ipv4).toContain("5.61.17.0/24");
@@ -134,6 +139,7 @@ describe("BuildService", () => {
     expect(ozon.ipv6).toEqual(["2a02:6b8:8000::/33"]);
     expect(bank.ipv4).toEqual([]);
     expect(bank.ipv6).toEqual([]);
+    expect(bank.domainIps.get("bank.example")).toEqual([]);
   });
 
   it("адрес в сети CDN попадает подсетью ноды, а не /32", async () => {
@@ -146,6 +152,7 @@ describe("BuildService", () => {
         })),
     } as unknown as DnsService;
     const cdnRipe = {
+      getNetworkInfo: ripe.getNetworkInfo,
       getAnnouncedPrefixes: async (asn: number) => ({
         asn,
         ipv4: ["46.42.184.0/21", "46.42.188.0/24"],
@@ -175,6 +182,73 @@ describe("BuildService", () => {
 
     expect(result.tiers[Tier.LITE].ipv4).toEqual(["46.42.188.0/24"]);
   });
+
+  it("вычитает и частичные пересечения с зарезервированными сетями", async () => {
+    const result = await new BuildService({
+      dns,
+      ripe,
+      guard,
+      zones: {
+        loadCountryZone: async () => ({
+          name: "test",
+          ipv4: ["10.0.0.0/7"],
+          ipv6: ["2001:db8::/31"],
+        }),
+      } as unknown as ZonesService,
+      cdnAsns: [],
+      exclude: [],
+      categories: [],
+    }).build();
+
+    expect(result.tiers[Tier.FULL].ipv4).toContain("11.0.0.0/8");
+    expect(result.tiers[Tier.FULL].ipv6).toEqual(["2001:db9::/32"]);
+  });
+
+  it("дополняет только Full и вычитает guard и исключения из дополнений", async () => {
+    const result = await new BuildService({
+      dns,
+      ripe,
+      guard: {
+        loadCidrs: async () => ["188.130.153.0/26"],
+      } as unknown as GuardService,
+      zones,
+      cdnAsns: [],
+      exclude: [{ cidr: "188.130.153.128/25", comment: "тест" }],
+      categories: [],
+    }).build();
+
+    expect(result.tiers[Tier.LITE].ipv4).toEqual([]);
+    expect(result.tiers[Tier.STANDARD].ipv4).toEqual([]);
+    expect(
+      result.tiers[Tier.FULL].ipv4.filter((cidr) => cidr.startsWith("188.130.")),
+    ).toEqual(["188.130.153.64/26"]);
+  });
+
+  it.each([
+    ["CZ", "188.130.153.0/24", [204846]],
+    ["RU", "188.130.128.0/18", [204846]],
+    ["RU", "188.130.153.0/24", [12345]],
+    ["RU", "188.130.153.0/24", [204846, 12345]],
+    ["RU", null, []],
+  ])(
+    "пропускает неподтверждённое дополнение %s %s %j",
+    async (country, prefix, asns) => {
+      const result = await new BuildService({
+        dns,
+        ripe: {
+          getPrefixCountries: async () => [country],
+          getNetworkInfo: async () => ({ prefix, asns }),
+        } as unknown as RipeService,
+        guard,
+        zones,
+        cdnAsns: [],
+        exclude: [],
+        categories: [],
+      }).build();
+
+      expect(result.tiers[Tier.FULL].ipv4).not.toContain("188.130.153.0/24");
+    },
+  );
 
   it("падает при превышении лимита уровня", async () => {
     const many: IServiceCategory[] = [

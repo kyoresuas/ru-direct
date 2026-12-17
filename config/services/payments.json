@@ -35,6 +35,7 @@
       "domains": [
         "nspk.ru",
         "privetmir.ru",
+        "qr.bilet.nspk.ru",
         "qr.nspk.ru",
         "sbp.nspk.ru",
         "sub.nspk.ru",
@@ -46,7 +47,7 @@
         {
           "package": "ru.nspk.sbpay",
           "version": "2.1.20",
-          "auditedAt": "2026-10-15"
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -78,7 +79,6 @@
       "tier": "lite",
       "notes": "Шлюзы Плати QR и SafePay, встречаются в приложениях Сбера, Ozon и WB",
       "domains": [
-        "ift.platiecom.ru",
         "platiecom.ru",
         "platiqr.ru",
         "safepayonline.ru",

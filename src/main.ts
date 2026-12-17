@@ -1,5 +1,6 @@
 import { parseArgs } from "node:util";
 import { appLogger } from "@/config/logger";
+import appConfig from "@/constants/appConfig";
 import { runCheck, runTools, runUpdate, runVerify } from "@/commands";
 
 // Справка по командам
@@ -56,6 +57,7 @@ const bootstrap = async (): Promise<void> => {
 
     case "check": {
       if (!target) throw new Error("Укажите IP-адрес или домен");
+      if (values.offline) appConfig.OFFLINE = true;
 
       const found = await runCheck(target);
 

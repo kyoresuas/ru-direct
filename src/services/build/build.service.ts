@@ -1,11 +1,10 @@
 import {
-  isBogon,
   subtract,
-  aggregate,
   CidrIndex,
   parseCidr,
   bigIntToIp,
   nodePrefix,
+  BOGON_CIDRS,
   splitByFamily,
   countIntersecting,
 } from "@/helpers/cidr";
@@ -23,6 +22,7 @@ import appConfig from "@/constants/appConfig";
 import { RipeService } from "@/services/ripe";
 import { GuardService } from "@/services/guard";
 import { ZonesService } from "@/services/zones";
+import { TimeContract } from "@/contracts/time";
 import { Tier, IpFamily } from "@/types/shared";
 import { formatNumber } from "@/utils/primitive";
 import { BuildContract } from "@/contracts/build";
@@ -84,6 +84,41 @@ export class BuildService {
   }
 
   /**
+   * Проверить страну и действующий анонс дополнений к полной зоне
+   */
+  private async loadFullSupplements(zoneIndex: CidrIndex): Promise<string[]> {
+    const confirmed: string[] = [];
+
+    for (const { cidr, asn } of SourcesContract.FULL_ZONE_SUPPLEMENTS) {
+      if (this.insideZone(zoneIndex, cidr)) continue;
+
+      try {
+        const ip = cidr.split("/")[0]!;
+        const [countries, info] = await Promise.all([
+          this.ripe.getPrefixCountries(cidr, TimeContract.DAY),
+          this.ripe.getNetworkInfo(ip, TimeContract.DAY),
+        ]);
+
+        if (
+          countries.length === 1 &&
+          countries[0] === SourcesContract.COUNTRY &&
+          info.prefix === cidr &&
+          info.asns.length === 1 &&
+          info.asns[0] === asn
+        ) {
+          confirmed.push(cidr);
+        } else {
+          appLogger.warn(`Full: RIPE не подтвердил ${cidr} для AS${asn}`);
+        }
+      } catch (err) {
+        appLogger.warn(`Full: пропущен ${cidr}, ${(err as Error).message}`);
+      }
+    }
+
+    return confirmed;
+  }
+
+  /**
    * Префиксы собственных ASN сервиса, отфильтрованные по стране
    */
   private async loadAsnPrefixes(
@@ -133,6 +168,7 @@ export class BuildService {
     category: IServiceCategory,
     service: IService,
     zoneIndex: CidrIndex,
+    blocked: CidrIndex,
     cdnPrefixes: readonly string[],
   ): Promise<IServiceRoutes> {
     const asnPrefixes = await this.loadAsnPrefixes(service, zoneIndex);
@@ -153,9 +189,11 @@ export class BuildService {
         continue;
       }
 
-      domainIps.set(item.domain, ips);
+      const allowed = ips.filter((ip) => !blocked.has(ip));
 
-      for (const ip of ips) {
+      domainIps.set(item.domain, allowed);
+
+      for (const ip of allowed) {
         if (ownIndex.has(ip)) continue;
 
         const parsed = parseCidr(ip)!;
@@ -185,7 +223,10 @@ export class BuildService {
       );
     }
 
-    for (const entry of service.cidrs ?? []) cidrs.add(entry.cidr);
+    for (const { cidr } of service.cidrs ?? []) {
+      if (await this.isRussian(zoneIndex, cidr)) cidrs.add(cidr);
+      else appLogger.warn(`${service.name}: не подтверждена страна для ${cidr}`);
+    }
 
     if (silent > 0) {
       const names = resolved
@@ -228,8 +269,8 @@ export class BuildService {
     subtracted4: number;
     subtracted6: number;
   } {
-    const clean4 = aggregate(ipv4.filter((cidr) => !isBogon(cidr)));
-    const clean6 = aggregate(ipv6.filter((cidr) => !isBogon(cidr)));
+    const clean4 = subtract(ipv4, BOGON_CIDRS);
+    const clean6 = subtract(ipv6, BOGON_CIDRS);
     const result4 = subtract(clean4, removals);
     const result6 = subtract(clean6, removals);
     const limit = TiersContract[tier].limit;
@@ -261,6 +302,7 @@ export class BuildService {
 
     const guardCidrs = await this.guard.loadCidrs();
     const removals = [...guardCidrs, ...this.exclude.map((e) => e.cidr)];
+    const blocked = new CidrIndex([...removals, ...BOGON_CIDRS]);
     const cdnPrefixes = await this.loadCdnPrefixes();
 
     appLogger.info(
@@ -274,7 +316,7 @@ export class BuildService {
     for (const category of this.categories) {
       for (const service of category.services) {
         tasks.push(() =>
-          this.resolveService(category, service, zoneIndex, cdnPrefixes),
+          this.resolveService(category, service, zoneIndex, blocked, cdnPrefixes),
         );
       }
     }
@@ -292,8 +334,12 @@ export class BuildService {
       const ipv6 = selected.flatMap((r) => r.ipv6);
 
       if (tier === Tier.FULL) {
-        ipv4.push(...zone.ipv4);
-        ipv6.push(...zone.ipv6);
+        const additions = splitByFamily(
+          await this.loadFullSupplements(zoneIndex),
+        );
+
+        ipv4.push(...zone.ipv4, ...additions.ipv4);
+        ipv6.push(...zone.ipv6, ...additions.ipv6);
       }
 
       const finalized = this.finalizeTier(tier, ipv4, ipv6, removals);

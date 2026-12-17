@@ -51,6 +51,7 @@
         "jit.o3.ru",
         "jit.ozon.ru",
         "leasing.ozon.ru",
+        "m.ozon.ru",
         "meet.finance.ozon.ru",
         "mmedia.ozone.ru",
         "n.finance.ozon.ru",
@@ -91,8 +92,8 @@
       "apps": [
         {
           "package": "ru.ozon.app.android",
-          "version": "19.35.0",
-          "auditedAt": "2026-09-25"
+          "version": "19.47.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -198,6 +199,12 @@
         "basket-63.wbbasket.ru",
         "basket-64.wbbasket.ru",
         "basket-65.wbbasket.ru",
+        "basket-66.wbbasket.ru",
+        "basket-67.wbbasket.ru",
+        "basket-68.wbbasket.ru",
+        "basket-69.wbbasket.ru",
+        "basket-70.wbbasket.ru",
+        "basket-71.wbbasket.ru",
         "basket-rec.wildberries.ru",
         "bnpl-gateway.wildberries.ru",
         "card.wb.ru",
@@ -205,13 +212,18 @@
         "catalog.wb.ru",
         "cdn.wbbasket.ru",
         "chat.wb.ru",
+        "chat.wildberries.ru",
         "content-01.wbbasket.ru",
         "content-02.wbbasket.ru",
         "content-03.wbbasket.ru",
         "content-04.wbbasket.ru",
         "content-05.wbbasket.ru",
         "data-checker.wildberries.ru",
+        "delivery-code.wildberries.ru",
+        "deliveryprice.wildberries.ru",
         "f6-fp.wildberries.ru",
+        "favs-storage-api.wildberries.ru",
+        "feedback-api.wildberries.ru",
         "feedbacks1.wb.ru",
         "feedbacks2.wb.ru",
         "finance.wb.ru",
@@ -222,7 +234,10 @@
         "marketing-info.wildberries.ru",
         "napi.wildberries.ru",
         "online.wb-bank.ru",
+        "orders-collector.wildberries.ru",
         "recom.wb.ru",
+        "resale-api.wildberries.ru",
+        "returns.wildberries.ru",
         "ru-basket-api.wildberries.ru",
         "sapi.wildberries.ru",
         "search.wb.ru",
@@ -260,8 +275,8 @@
       "apps": [
         {
           "package": "com.wildberries.ru",
-          "version": "7.8.4001-rustore",
-          "auditedAt": "2026-10-15"
+          "version": "7.9.3001-rustore",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -292,8 +307,8 @@
       "apps": [
         {
           "package": "com.lamoda.lite",
-          "version": "5.46.0",
-          "auditedAt": "2026-10-15"
+          "version": "5.57.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -301,6 +316,7 @@
       "name": "Мегамаркет",
       "tier": "standard",
       "domains": [
+        "chatplatform-widget.megamarket.ru",
         "main-cdn.megamarket.ru",
         "main-cdn.sbermegamarket.ru",
         "megamarket.ru",
@@ -310,8 +326,8 @@
       "apps": [
         {
           "package": "ru.megamarket.marketplace",
-          "version": "6.9",
-          "auditedAt": "2026-10-15"
+          "version": "6.11",
+          "auditedAt": "2026-12-17"
         }
       ]
     },

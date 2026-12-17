@@ -1,8 +1,8 @@
 import { chunk } from "@/utils/primitive";
 import { IpFamily } from "@/types/shared";
 import { RepositoryContract } from "@/contracts/repository";
-import { invert, parseCidr, prefixToMask } from "@/helpers/cidr";
 import { FormatId, IFormatInput, FormatWriter } from "@/types/formats";
+import { invert, CidrIndex, parseCidr, prefixToMask } from "@/helpers/cidr";
 
 /**
  * Функция, превращающая данные уровня в содержимое файла
@@ -23,18 +23,6 @@ const header = (input: IFormatInput, prefix: string): string[] => [
 const setName = (tier: string): string => tier.replace(/-/g, "_");
 
 /**
- * Первый адрес IPv4 из списка адресов домена
- */
-const firstIpv4 = (ips: string[]): string | undefined =>
-  ips.find((ip) => parseCidr(ip)?.family === IpFamily.V4);
-
-/**
- * Только IPv4-адреса домена
- */
-const onlyIpv4 = (ips: string[]): string[] =>
-  ips.filter((ip) => parseCidr(ip)?.family === IpFamily.V4);
-
-/**
  * AmneziaVPN: массив подсетей в формате импорта сайтов
  */
 const amnezia: FormatWriter = (input, file) => ({
@@ -48,13 +36,14 @@ const amnezia: FormatWriter = (input, file) => ({
  * AmneziaVPN: подсети плюс домены с адресами
  */
 const amneziaDomains: FormatWriter = (input, file) => {
+  const index = new CidrIndex(input.ipv4);
   const entries: Array<{ hostname: string; ips?: string[]; ip: string }> =
     input.ipv4.map((cidr) => ({ hostname: cidr, ip: "" }));
 
   for (const domain of input.domains) {
-    const ips = onlyIpv4(input.domainIps.get(domain) ?? []);
+    const ips = input.domainIps.get(domain)?.filter((ip) => index.has(ip)) ?? [];
 
-    entries.push({ hostname: domain, ips, ip: firstIpv4(ips) ?? "" });
+    entries.push({ hostname: domain, ips, ip: ips[0] ?? "" });
   }
 
   return { name: file, content: JSON.stringify(entries) };
@@ -142,23 +131,32 @@ const singboxJson: FormatWriter = (input, file) => {
 /**
  * v2rayN и v2rayNG: набор правил маршрутизации
  */
-const v2rayn: FormatWriter = (input, file) => ({
-  name: file,
-  content:
-    JSON.stringify(
-      [
-        {
-          remarks: `${RepositoryContract.TITLE} ${input.tier}`,
-          outboundTag: "direct",
-          domain: input.domains.map((domain) => `domain:${domain}`),
-          ip: [...input.ipv4, ...input.ipv6],
-          enabled: true,
-        },
-      ],
-      null,
-      2,
-    ) + "\n",
-});
+const v2rayn: FormatWriter = (input, file) => {
+  const title = `${RepositoryContract.TITLE} ${input.tier}`;
+  const rules = [];
+  const ip = [...input.ipv4, ...input.ipv6];
+
+  // v2rayN 8 проверяет домен и IP одного правила одновременно
+  if (input.domains.length > 0) {
+    rules.push({
+      remarks: `${title} (домены)`,
+      outboundTag: "direct",
+      domain: input.domains.map((domain) => `domain:${domain}`),
+      enabled: true,
+    });
+  }
+
+  if (ip.length > 0) {
+    rules.push({
+      remarks: `${title} (IP)`,
+      outboundTag: "direct",
+      ip,
+      enabled: true,
+    });
+  }
+
+  return { name: file, content: JSON.stringify(rules, null, 2) + "\n" };
+};
 
 /**
  * Happ: профиль маршрутизации
@@ -393,13 +391,15 @@ const linuxSh: FormatWriter = (input, file) => ({
       `# Запуск: sh ${file} <шлюз IPv4> [шлюз IPv6]`,
       'GW="${1:?укажите шлюз IPv4}"',
       'GW6="${2:-}"',
-      "ip -batch - <<EOF",
+      "status=0",
+      "ip -force -batch - <<EOF || status=$?",
       ...input.ipv4.map((cidr) => `route add ${cidr} via $GW`),
       "EOF",
-      '[ -n "$GW6" ] || exit 0',
-      "ip -6 -batch - <<EOF",
+      '[ -n "$GW6" ] || exit "$status"',
+      "ip -6 -force -batch - <<EOF || status=$?",
       ...input.ipv6.map((cidr) => `route add ${cidr} via $GW6`),
       "EOF",
+      'exit "$status"',
     ].join("\n") + "\n",
 });
 
@@ -415,11 +415,15 @@ const macosSh: FormatWriter = (input, file) => ({
       `# Запуск: sudo sh ${file} <шлюз IPv4> [шлюз IPv6]`,
       'GW="${1:?укажите шлюз IPv4}"',
       'GW6="${2:-}"',
-      ...input.ipv4.map((cidr) => `route -n add -net ${cidr} "$GW" >/dev/null`),
-      '[ -n "$GW6" ] || exit 0',
-      ...input.ipv6.map(
-        (cidr) => `route -n add -inet6 -net ${cidr} "$GW6" >/dev/null`,
+      "status=0",
+      ...input.ipv4.map(
+        (cidr) => `route -n add -net ${cidr} "$GW" >/dev/null || status=$?`,
       ),
+      '[ -n "$GW6" ] || exit "$status"',
+      ...input.ipv6.map(
+        (cidr) => `route -n add -inet6 -net ${cidr} "$GW6" >/dev/null || status=$?`,
+      ),
+      'exit "$status"',
     ].join("\n") + "\n",
 });
 

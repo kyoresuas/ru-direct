@@ -17,8 +17,8 @@
       "apps": [
         {
           "package": "ru.aviasales",
-          "version": "7.35.0",
-          "auditedAt": "2026-09-25"
+          "version": "7.47.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -62,6 +62,7 @@
         "id.tutu.ru",
         "informers.tutu.ru",
         "infoservice.tutu.ru",
+        "juicy-offers.tutu.ru",
         "landing-api.tutu.ru",
         "loyalty.tutu.ru",
         "message-center.tutu.ru",
@@ -70,6 +71,7 @@
         "offers-api.tutu.ru",
         "offers-frontend-logger.tutu.ru",
         "offers-hotel-api.tutu.ru",
+        "promocode.tutu.ru",
         "ptt-cdp-gateway.tutu.ru",
         "ptt.tutu.ru",
         "push.tutu.ru",
@@ -81,18 +83,25 @@
         "storyfeed.tutu.ru",
         "subscription-gateway.tutu.ru",
         "suggest.tutu.ru",
+        "themed-collections.tutu.ru",
+        "tours-search.tutu.ru",
+        "travel-assistant-hints.tutu.ru",
         "travel-assistant.tutu.ru",
+        "travelata-api.tutu.ru",
         "trip-suggester.tutu.ru",
         "turbina.tutu.ru",
         "tutu.ru",
+        "user-api.tutu.ru",
+        "voyager-api.tutu.ru",
         "wallet.tutu.ru",
+        "widget-api-http-prod.tutu.ru",
         "www.tutu.ru"
       ],
       "apps": [
         {
           "package": "ru.tutu.tutu_emp",
-          "version": "3.154.0",
-          "auditedAt": "2026-09-25"
+          "version": "3.160.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -113,8 +122,8 @@
       "apps": [
         {
           "package": "ru.rzd.pass",
-          "version": "2.58.6765",
-          "auditedAt": "2026-09-25"
+          "version": "2.58.6862",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -133,6 +142,7 @@
       "notes": "Статический разбор APK из RuStore, SHA-256 2f6046a879ecc7d7b528cf11b4c1cf29b8826c34f8abe908eac9e05f8a1908a6",
       "domains": [
         "app.ostrovok.ru",
+        "help.ostrovok.ru",
         "mota.ostrovok.ru",
         "ostrovok.ru",
         "payota.p.ostrovok.ru"
@@ -140,8 +150,8 @@
       "apps": [
         {
           "package": "ru.ostrovok.android",
-          "version": "10.1.1",
-          "auditedAt": "2026-11-01"
+          "version": "10.3.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     }

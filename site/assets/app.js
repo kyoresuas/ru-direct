@@ -427,7 +427,7 @@
     if (parts.length !== 4) return null;
     let value = 0;
     for (const part of parts) {
-      if (!/^\d{1,3}$/.test(part) || Number(part) > 255) return null;
+      if (!/^(?:0|[1-9]\d{0,2})$/.test(part) || Number(part) > 255) return null;
       value = value * 256 + Number(part);
     }
     return value;
@@ -525,6 +525,7 @@
       const input = $("#check-input").value.trim();
       let target = input.replace(/^\[([^\]]+)\]$/, "$1");
       if (!ipToValue(target)) {
+        if (/^[\d.]+$/.test(target)) throw new Error("Введите IPv4 без ведущих нулей, например 10.0.0.1");
         const url = new URL(input.includes("://") ? input : `https://${input}`);
         if (!["https:", "http:"].includes(url.protocol) || url.username || url.password) throw new Error("Введите домен, IP-адрес или ссылку без логина и пароля");
         target = url.hostname.replace(/^\[|\]$/g, "");
@@ -547,14 +548,29 @@
     }
   };
 
-  /** Обновить размер персонального списка без потери фокуса */
-  const updateSelection = () => {
+  /** Собрать подсети выбранного семейства и сервисы без адресов */
+  const getSelection = () => {
     const services = state.services.categories.flatMap((category) => category.services).filter((service) => selected.has(service.name));
     const format = $("#custom-format").value;
-    const cidrs = new Set(services.flatMap((service) => format === "ipv6" ? service.ipv6 : service.ipv4));
-    $("#selection-status").textContent = `${countLabel(services.length, { one: "сервис", few: "сервиса", many: "сервисов" })} · ${countLabel(cidrs.size, { one: "подсеть", few: "подсети", many: "подсетей" })}`;
-    if (!services.length) $("#selection-status").textContent = "Выберите сервисы";
-    $("#custom-download").disabled = !cidrs.size;
+    const family = format === "ipv6" ? "ipv6" : "ipv4";
+    const missing = services.filter((service) => !service[family].length).map((service) => service.name);
+    const cidrs = [...new Set(services.flatMap((service) => service[family]))];
+    return { format, cidrs, missing };
+  };
+
+  /** Обновить размер персонального списка без потери фокуса */
+  const updateSelection = () => {
+    const { format, cidrs, missing } = getSelection();
+    const status = $("#selection-status");
+    status.textContent = selected.size
+      ? `${countLabel(selected.size, { one: "сервис", few: "сервиса", many: "сервисов" })} · ${countLabel(cidrs.length, { one: "подсеть", few: "подсети", many: "подсетей" })}`
+      : "Выберите сервисы";
+    if (missing.length) {
+      const names = missing.slice(0, 3).join(", ");
+      const rest = missing.length > 3 ? ` и ещё ${missing.length - 3}` : "";
+      status.append(el("br"), `Без ${format === "ipv6" ? "IPv6" : "IPv4"}: ${names}${rest}`);
+    }
+    $("#custom-download").disabled = !cidrs.length;
     $("#selection-clear").hidden = !selected.size;
     $("#custom-share button").disabled = !selected.size;
   };
@@ -669,9 +685,7 @@
 
   /** Скачать персональный IP-список, не создавая внешних запросов */
   const downloadCustom = () => {
-    const services = state.services.categories.flatMap((category) => category.services).filter((service) => selected.has(service.name));
-    const format = $("#custom-format").value;
-    const cidrs = [...new Set(services.flatMap((service) => format === "ipv6" ? service.ipv6 : service.ipv4))];
+    const { format, cidrs } = getSelection();
     if (!cidrs.length) return;
     const content = format === "amnezia" ? JSON.stringify(cidrs.map((hostname) => ({ hostname, ip: "" }))) : cidrs.join("\n") + "\n";
     const url = URL.createObjectURL(new Blob([content], { type: format === "amnezia" ? "application/json" : "text/plain" }));

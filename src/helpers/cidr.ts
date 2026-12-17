@@ -27,9 +27,10 @@ const parseIpv4 = (ip: string): bigint | null => {
   let n = 0n;
 
   for (let i = 1; i <= 4; i++) {
-    const octet = Number(m[i]);
+    const text = m[i]!;
+    const octet = Number(text);
 
-    if (octet > 255) return null;
+    if (octet > 255 || (text.length > 1 && text[0] === "0")) return null;
 
     n = (n << 8n) | BigInt(octet);
   }
@@ -474,7 +475,10 @@ export const nodePrefix = (
  * Индекс для быстрой проверки вхождения адреса
  */
 export class CidrIndex {
-  private readonly ranges: Map<IpFamily, Array<IRange & { cidr: string }>>;
+  private readonly ranges: Map<
+    IpFamily,
+    Array<ICidr & { cidr: string; parent: number }>
+  >;
 
   constructor(cidrs: readonly string[]) {
     this.ranges = new Map();
@@ -486,17 +490,31 @@ export class CidrIndex {
 
       const list = this.ranges.get(cidr.family) ?? [];
 
-      list.push({ ...cidr, cidr: raw });
+      list.push({ ...cidr, cidr: raw, parent: -1 });
       this.ranges.set(cidr.family, list);
     }
 
     for (const list of this.ranges.values()) {
-      list.sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
+      list.sort((a, b) =>
+        a.start === b.start ? a.prefix - b.prefix : a.start < b.start ? -1 : 1,
+      );
+
+      // Пересекающиеся CIDR всегда вложены, родитель идёт раньше потомков
+      for (let i = 1; i < list.length; i++) {
+        const range = list[i]!;
+        let parent = i - 1;
+
+        while (parent >= 0 && list[parent]!.end <= range.end) {
+          parent = list[parent]!.parent;
+        }
+
+        range.parent = parent;
+      }
     }
   }
 
   /**
-   * Найти подсеть, содержащую адрес, или null
+   * Найти самую узкую подсеть, содержащую адрес, или null
    */
   find(ip: string): string | null {
     const parsed = ipToBigInt(ip);
@@ -506,34 +524,18 @@ export class CidrIndex {
     const list = this.ranges.get(parsed.family) ?? [];
     let low = 0;
     let high = list.length - 1;
-    let candidate: (IRange & { cidr: string }) | null = null;
 
     while (low <= high) {
       const mid = (low + high) >> 1;
-      const range = list[mid]!;
 
-      if (range.start <= parsed.value) {
-        candidate = range;
-        low = mid + 1;
-      } else {
-        high = mid - 1;
-      }
+      if (list[mid]!.start <= parsed.value) low = mid + 1;
+      else high = mid - 1;
     }
 
-    // Список агрегирован, поэтому достаточно проверить ближайший слева
-    if (candidate && candidate.end >= parsed.value) return candidate.cidr;
-
-    // На неагрегированном списке вложенная подсеть могла быть левее
-    for (let i = (candidate ? list.indexOf(candidate) : 0) - 1; i >= 0; i--) {
+    for (let i = high; i >= 0; i = list[i]!.parent) {
       const range = list[i]!;
 
       if (range.end >= parsed.value) return range.cidr;
-      if (
-        range.end < parsed.value &&
-        range.start < parsed.value - (1n << 24n)
-      ) {
-        break;
-      }
     }
 
     return null;
@@ -550,7 +552,7 @@ export class CidrIndex {
 /**
  * Подсети, которым не место в списках: приватные, loopback, multicast, документация
  */
-const BOGON_CIDRS = [
+export const BOGON_CIDRS: readonly string[] = [
   "0.0.0.0/8",
   "10.0.0.0/8",
   "100.64.0.0/10",

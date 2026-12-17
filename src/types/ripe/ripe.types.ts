@@ -9,7 +9,11 @@ export interface IRipeAsOverview {
 }
 
 export interface IRipeAnnouncedPrefixes {
-  prefixes?: Array<{ prefix?: string }>;
+  query_endtime?: string;
+  prefixes?: Array<{
+    prefix?: string;
+    timelines?: Array<{ endtime?: string }>;
+  }>;
 }
 
 export interface IRipeNetworkInfo {

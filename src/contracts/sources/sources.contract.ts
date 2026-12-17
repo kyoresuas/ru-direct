@@ -8,6 +8,14 @@ export const SourcesContract = {
   // Страна, чьё адресное пространство образует полный список
   COUNTRY: "RU",
 
+  FULL_ZONE_SUPPLEMENTS: [
+    {
+      cidr: "188.130.153.0/24",
+      asn: 204846,
+      reason: "ROSTPAY LTD, российская сеть внутри чешского блока 188.130.128.0/18",
+    },
+  ],
+
   // RIPE Stat: официальные данные RIR, основной источник
   RIPE: {
     NETWORK_INFO: "https://stat.ripe.net/data/network-info/data.json",

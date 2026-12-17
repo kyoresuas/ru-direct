@@ -36,6 +36,8 @@ describe("парсинг адресов", () => {
   it("отклоняет мусор", () => {
     expect(ipToBigInt("256.1.1.1")).toBeNull();
     expect(ipToBigInt("1.2.3")).toBeNull();
+    expect(ipToBigInt("010.0.0.1")).toBeNull();
+    expect(ipToBigInt("::ffff:1.02.3.4")).toBeNull();
     expect(ipToBigInt("2a02::6b8::1")).toBeNull();
     expect(ipToBigInt("example.ru")).toBeNull();
     expect(isValidCidr("1.2.3.0/33")).toBe(false);
@@ -155,6 +157,30 @@ describe("индекс и служебные функции", () => {
     expect(index.find("2a02:6b8:a::a")).toBe("2a02:6b8::/32");
     expect(index.find("8.8.8.8")).toBeNull();
     expect(index.has("не адрес")).toBe(false);
+  });
+
+  it("находит родительскую сеть после нескольких вложенных подсетей", () => {
+    const index = new CidrIndex([
+      "2a02:6b8::/32",
+      "2a02:6b8:1::/48",
+      "2a02:6b8:2::/48",
+      "0.0.0.0/0",
+      "1.0.0.0/8",
+      "2.0.0.0/8",
+    ]);
+
+    expect(index.find("2a02:6b8:2::5")).toBe("2a02:6b8:2::/48");
+    expect(index.find("2a02:6b8:3::5")).toBe("2a02:6b8::/32");
+    expect(index.find("2a02:6b9::")).toBeNull();
+    expect(index.find("8.8.8.8")).toBe("0.0.0.0/0");
+  });
+
+  it("выбирает самый узкий префикс при общем начале диапазонов", () => {
+    const index = new CidrIndex(["10.0.0.0/24", "10.0.0.0/8", "10.0.0.0/16"]);
+
+    expect(index.find("10.0.0.255")).toBe("10.0.0.0/24");
+    expect(index.find("10.0.1.0")).toBe("10.0.0.0/16");
+    expect(index.find("10.1.0.0")).toBe("10.0.0.0/8");
   });
 
   it("распознаёт bogon-подсети", () => {

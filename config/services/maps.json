@@ -91,6 +91,7 @@
         "nsdk-s15.uss.2gis.com",
         "nsdk-s16.uss.2gis.com",
         "payments.2gis.ru",
+        "pusher-pull.api.2gis.ru",
         "rtn-centrifugo.api.2gis.ru",
         "s1.bss.2gis.com",
         "styles.api.2gis.com",
@@ -108,13 +109,14 @@
         "v4-android-s02.uss.2gis.com",
         "v4-android-s03.uss.2gis.com",
         "v4-android-s14.uss.2gis.com",
-        "v4-android-s15.uss.2gis.com"
+        "v4-android-s15.uss.2gis.com",
+        "zond.api.2gis.ru"
       ],
       "apps": [
         {
           "package": "ru.dublgis.dgismobile",
-          "version": "7.30.0.633.26",
-          "auditedAt": "2026-10-15"
+          "version": "7.32.0.641.22",
+          "auditedAt": "2026-12-17"
         }
       ]
     }

@@ -84,6 +84,9 @@ export class CheckService {
    */
   async check(target: string): Promise<ICheckResult[]> {
     if (ipFamily(target)) return [await this.checkIp(target)];
+    if (/^[\d.]+$/.test(target) || target.includes(":")) {
+      throw new Error(`Некорректный IP-адрес: ${target}`);
+    }
 
     const resolved = await this.dns.resolve(target);
     const ips = [...resolved.ipv4, ...resolved.ipv6];

@@ -61,15 +61,11 @@
         "cfg1.online.sberbank.ru",
         "cfg2.online.sberbank.ru",
         "cfg3.online.sberbank.ru",
-        "cms-res.iftonline.sberbank.ru",
         "cms-res.online.sberbank.ru",
-        "cms-res.psionline.sberbank.ru",
         "crash.ant.sberbank.ru",
         "ddp-web.online.sberbank.ru",
         "ext.clickstream.sberbank.ru",
         "geo1.online.sberbank.ru",
-        "id-ift.sber.ru",
-        "id-psi.sber.ru",
         "id.sber.ru",
         "ihub.devices.sberbank.ru",
         "metrics.prom.third-party-app.sberdevices.ru",
@@ -111,8 +107,8 @@
       "apps": [
         {
           "package": "ru.sberbankmobile",
-          "version": "17.13.0",
-          "auditedAt": "2026-10-15"
+          "version": "17.16.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -134,9 +130,16 @@
       "domains": [
         "api-common-gw.t-bank-app.ru",
         "api-common-gw.tbank.ru",
+        "api-common-gw.tinkoff.ru",
+        "api-gateway-gmtls.tbank.ru",
+        "api-gmtls.tbank.ru",
         "api-invest-gw.t-bank-app.ru",
+        "api-invest-gw.tbank.ru",
+        "api-invest.t-bank-app.ru",
         "api-payments-p.t-bank-app.ru",
+        "api-payments.tbank.ru",
         "api.t-bank-app.ru",
+        "api.t-bank-app.su",
         "api.tbank.ru",
         "api.tinkoff.ru",
         "as.t-bank-app.ru",
@@ -161,7 +164,6 @@
         "mobile-bank.cdn-tinkoff.ru",
         "mobile-core-prod.cdn-tinkoff.ru",
         "operations.t-bank-app.ru",
-        "preidentity.tbank-online.com",
         "push-history-api.t-bank-app.ru",
         "search.t-bank-app.ru",
         "secrets.tbank.ru",
@@ -174,6 +176,7 @@
         "time.tinkoff.ru",
         "tinkoff.ru",
         "tpay.t-bank-app.ru",
+        "tpay.tbank.ru",
         "webview.t-bank-app.ru",
         "www.tbank.ru",
         "www.tinkoff.ru"
@@ -181,8 +184,8 @@
       "apps": [
         {
           "package": "com.idamob.tinkoff.android",
-          "version": "8.4.2",
-          "auditedAt": "2026-10-15"
+          "version": "8.9.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -214,13 +217,18 @@
       "domains": [
         "android-mb.vtb.ru",
         "async-online4.vtb.ru",
+        "avatar.vtb.ru",
         "chat1.vtb.ru",
         "h.vtb.ru",
         "headless-cms.vtb.ru",
+        "headless-cms5.vtb.ru",
+        "kabinet.vtb.ru",
         "kdelu.vtb.ru",
         "online.vtb.ru",
         "prod-digr-mtls.vtb.ru",
+        "prod-digr-tls.vtb.ru",
         "push.vtb.ru",
+        "reg.vtb.ru",
         "sso-app5.vtb.ru",
         "sso-mb.vtb.ru",
         "vtb.ru",
@@ -231,8 +239,8 @@
       "apps": [
         {
           "package": "ru.vtb24.mobilebanking.android",
-          "version": "20.18.1.3",
-          "auditedAt": "2026-10-15"
+          "version": "20.23.1.3",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -252,8 +260,10 @@
         "alfabank.com",
         "alfabank.gcdn.co",
         "alfabank.ru",
+        "amcalls.alfabank.ru",
         "anketa.alfabank.ru",
         "click.alfabank.ru",
+        "digital-ruble.alfabank.ru",
         "fevent.alfabank.ru",
         "mobile.auth.alfabank.ru",
         "online.alfabank.ru",
@@ -264,8 +274,8 @@
       "apps": [
         {
           "package": "ru.alfabank.mobile.android",
-          "version": "12.61.05",
-          "auditedAt": "2026-10-15"
+          "version": "12.64.06",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -290,20 +300,25 @@
         }
       ],
       "domains": [
+        "adapter-partner.online.gpb.ru",
         "auth.online.gpb.ru",
         "chat.online.gpb.ru",
         "dbo.online.gpb.ru",
         "gazprombank.ru",
+        "gpay.online.gpb.ru",
         "gpb.ru",
         "gpbmobile.ru",
         "ib.online.gpb.ru",
         "k-accounts.gazprombank.ru",
         "mob.cdn.gpb.ru",
+        "omni.online.gpb.ru",
+        "omp.online.gpb.ru",
         "online.gpb.ru",
         "onlineapi.gpb.ru",
         "p2p.online.gpb.ru",
         "rates.online.gpb.ru",
         "s.gazprombank.ru",
+        "s.gpb.ru",
         "static.online.gpb.ru",
         "web.online.gpb.ru",
         "www.gazprombank.ru"
@@ -311,8 +326,8 @@
       "apps": [
         {
           "package": "ru.gazprombank.android.mobilebank.app",
-          "version": "6.5.2",
-          "auditedAt": "2026-10-15"
+          "version": "6.6.2",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -338,6 +353,11 @@
       ],
       "domains": [
         "api.halvacard.ru",
+        "callerid.sovcombank.ru",
+        "cdn.halvacard.ru",
+        "dbo-gost-mtls.sovcombank.ru",
+        "dbo-gost-tls.sovcombank.ru",
+        "dbo-gost.sovcombank.ru",
         "dbo.sovcombank.ru",
         "flow.halvacard.ru",
         "go.halvacard.ru",
@@ -345,13 +365,14 @@
         "prod-api.sovcombank.ru",
         "pwa.sovcombank.ru",
         "sovcombank.ru",
+        "threads-gate.sovcombank.ru",
         "www.sovcombank.ru"
       ],
       "apps": [
         {
           "package": "ru.sovcomcard.halva.v1",
-          "version": "7.28.0-gms",
-          "auditedAt": "2026-08-27"
+          "version": "7.33.0-gms",
+          "auditedAt": "2026-12-17"
         }
       ]
     },

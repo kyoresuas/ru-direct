@@ -44,14 +44,13 @@ export const runUpdate = async (
 
   const guardConfig = config.loadGuard();
   const guard = new GuardService(guardConfig, ripe, cache);
+  const asnErrors = await guard.verifyAsns(categories, options.skipAsnCheck);
+
+  if (asnErrors.length > 0) {
+    throw new Error(`Ошибки ASN:\n- ${asnErrors.join("\n- ")}`);
+  }
 
   if (!appConfig.OFFLINE && !options.skipAsnCheck) {
-    const asnErrors = await guard.verifyAsns(categories);
-
-    if (asnErrors.length > 0) {
-      throw new Error(`Ошибки ASN:\n- ${asnErrors.join("\n- ")}`);
-    }
-
     appLogger.ok("ASN всех сервисов подтверждены через RIPE");
   }
 

@@ -30,6 +30,7 @@
         "eln.gosuslugi.ru",
         "epgu.gosuslugi.ru",
         "esia.gosuslugi.ru",
+        "fssp.gosuslugi.ru",
         "goskey.gosuslugi.ru",
         "goskey.ru",
         "gosuslugi.ru",
@@ -46,19 +47,20 @@
         "pos.gosuslugi.ru",
         "roles.gosuslugi.ru",
         "sign-sdk.gosuslugi.ru",
+        "voter.gosuslugi.ru",
         "www.gosuslugi.ru",
         "www2.gosuslugi.ru"
       ],
       "apps": [
         {
           "package": "ru.rostel",
-          "version": "27.1.0.9876-rustore",
-          "auditedAt": "2026-10-15"
+          "version": "28.0.1.9934-rustore",
+          "auditedAt": "2026-12-17"
         },
         {
           "package": "ru.gosuslugi.goskey",
-          "version": "2.20.0",
-          "auditedAt": "2026-10-15"
+          "version": "2.24.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -68,7 +70,7 @@
       "cidrs": [
         {
           "cidr": "213.24.64.181/32",
-          "reason": "lknpd.nalog.ru, API Моего налога. NS налоговой не отвечают зарубежным резолверам, поэтому сборка в CI домен не резолвит"
+          "reason": "lknpd.nalog.ru, резервный адрес API приложения \"Мой налог\" при сбоях DNS"
         }
       ],
       "domains": [
@@ -82,13 +84,14 @@
         "nalog.ru",
         "npd.nalog.ru",
         "service.nalog.ru",
-        "www.nalog.gov.ru"
+        "www.nalog.gov.ru",
+        "www.nalog.ru"
       ],
       "apps": [
         {
           "package": "com.gnivts.selfemployed",
-          "version": "4.10.1-prod",
-          "auditedAt": "2026-10-15"
+          "version": "4.10.2-prod",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -188,6 +191,7 @@
       "domains": [
         "abox.pochta.ru",
         "finance.pochta.ru",
+        "info.pochta.ru",
         "market.pochta.ru",
         "mobile.pochta.ru",
         "mobileapp.russianpost.ru",
@@ -205,8 +209,8 @@
       "apps": [
         {
           "package": "com.octopod.russianpost.client.android",
-          "version": "26.7.0",
-          "auditedAt": "2026-09-25"
+          "version": "26.10.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     }

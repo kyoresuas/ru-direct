@@ -78,7 +78,7 @@ export class RipeService {
    */
   async getAnnouncedPrefixes(asn: number): Promise<IAnnouncedPrefixes> {
     const cached = this.cache.get<IAnnouncedPrefixes>(
-      "asn-prefixes",
+      "asn-active-prefixes",
       String(asn),
       TimeContract.DAY,
     );
@@ -90,16 +90,27 @@ export class RipeService {
       { resource: `AS${asn}` },
     );
     const result: IAnnouncedPrefixes = { asn, ipv4: [], ipv6: [] };
+    const end = Date.parse(data.query_endtime ?? "");
 
-    for (const item of data.prefixes ?? []) {
+    if (!Number.isFinite(end) || !Array.isArray(data.prefixes)) {
+      throw new Error(`RIPE Stat не вернул период анонсов AS${asn}`);
+    }
+
+    for (const item of data.prefixes) {
       const cidr = item.prefix ? normalizeCidr(item.prefix) : null;
+      const ends = item.timelines?.map((t) => Date.parse(t.endtime ?? ""));
 
-      if (!cidr) continue;
+      if (!cidr || !ends?.length || !ends.every(Number.isFinite)) {
+        throw new Error(`RIPE Stat вернул неполные данные об анонсах AS${asn}`);
+      }
+
+      // За период запроса RIPE возвращает и уже отозванные анонсы
+      if (!ends.includes(end)) continue;
 
       (cidr.includes(":") ? result.ipv6 : result.ipv4).push(cidr);
     }
 
-    this.cache.set("asn-prefixes", String(asn), result);
+    this.cache.set("asn-active-prefixes", String(asn), result);
 
     return result;
   }
@@ -107,12 +118,11 @@ export class RipeService {
   /**
    * Префикс и origin ASN адреса
    */
-  async getNetworkInfo(ip: string): Promise<INetworkInfo> {
-    const cached = this.cache.get<INetworkInfo>(
-      "network-info",
-      ip,
-      TimeContract.WEEK,
-    );
+  async getNetworkInfo(
+    ip: string,
+    ttl = TimeContract.WEEK,
+  ): Promise<INetworkInfo> {
+    const cached = this.cache.get<INetworkInfo>("network-info", ip, ttl);
 
     if (cached) return cached;
 
@@ -169,12 +179,11 @@ export class RipeService {
   /**
    * Страны из inetnum-объектов whois для подсети
    */
-  async getPrefixCountries(prefix: string): Promise<string[]> {
-    const cached = this.cache.get<string[]>(
-      "whois-country",
-      prefix,
-      30 * TimeContract.DAY,
-    );
+  async getPrefixCountries(
+    prefix: string,
+    ttl = 30 * TimeContract.DAY,
+  ): Promise<string[]> {
+    const cached = this.cache.get<string[]>("whois-country", prefix, ttl);
 
     if (cached) return cached;
 

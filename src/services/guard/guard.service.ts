@@ -6,7 +6,7 @@ import { RipeService } from "@/services/ripe";
 import { CacheService } from "@/services/cache";
 import { TimeContract } from "@/contracts/time";
 import { fetchJson, fetchText } from "@/helpers/http";
-import { aggregate, normalizeCidr } from "@/helpers/cidr";
+import { aggregate, isValidCidr } from "@/helpers/cidr";
 import { IGuardConfig, IGuardSource, IServiceCategory } from "@/types/config";
 import { IAwsResponse, IFastlyResponse, IGoogleResponse } from "@/types/guard";
 
@@ -32,7 +32,11 @@ export class GuardService {
       case "fastly": {
         const json = await fetchJson<IFastlyResponse>(source.url);
 
-        return [...(json.addresses ?? []), ...(json.ipv6_addresses ?? [])];
+        if (!json.addresses?.length || !json.ipv6_addresses?.length) {
+          throw new Error("нет списка IPv4 или IPv6");
+        }
+
+        return [...json.addresses, ...json.ipv6_addresses];
       }
 
       case "aws": {
@@ -40,16 +44,18 @@ export class GuardService {
         const wanted = source.awsServices ? new Set(source.awsServices) : null;
         const out: string[] = [];
 
-        for (const item of json.prefixes ?? []) {
-          if (item.ip_prefix && (!wanted || wanted.has(item.service ?? ""))) {
-            out.push(item.ip_prefix);
-          }
+        if (!json.prefixes?.length || !json.ipv6_prefixes?.length) {
+          throw new Error("нет списка IPv4 или IPv6");
         }
 
-        for (const item of json.ipv6_prefixes ?? []) {
-          if (item.ipv6_prefix && (!wanted || wanted.has(item.service ?? ""))) {
-            out.push(item.ipv6_prefix);
-          }
+        for (const item of json.prefixes) {
+          if (wanted && !wanted.has(item.service ?? "")) continue;
+          out.push(item.ip_prefix ?? "");
+        }
+
+        for (const item of json.ipv6_prefixes) {
+          if (wanted && !wanted.has(item.service ?? "")) continue;
+          out.push(item.ipv6_prefix ?? "");
         }
 
         return out;
@@ -58,11 +64,22 @@ export class GuardService {
       case "google": {
         const json = await fetchJson<IGoogleResponse>(source.url);
 
-        return (json.prefixes ?? [])
-          .map((item) => item.ipv4Prefix ?? item.ipv6Prefix ?? "")
-          .filter(Boolean);
+        return (json.prefixes ?? []).map(
+          (item) => item.ipv4Prefix ?? item.ipv6Prefix ?? "",
+        );
       }
     }
+  }
+
+  /**
+   * Проверить весь список перед использованием или сохранением в кэш
+   */
+  private validCidrs(list: unknown): list is string[] {
+    return (
+      Array.isArray(list) &&
+      list.length > 0 &&
+      list.every((cidr) => typeof cidr === "string" && isValidCidr(cidr))
+    );
   }
 
   /**
@@ -75,14 +92,14 @@ export class GuardService {
       TimeContract.DAY,
     );
 
-    if (fresh) return fresh;
+    if (this.validCidrs(fresh)) return fresh;
 
     try {
-      const cidrs = (await this.fetchSource(source))
-        .map(normalizeCidr)
-        .filter((c): c is string => c !== null);
+      const cidrs = await this.fetchSource(source);
 
-      if (cidrs.length === 0) throw new Error("пустой ответ");
+      if (!this.validCidrs(cidrs)) {
+        throw new Error("пустой или некорректный список");
+      }
 
       this.cache.set("guard", source.name, cidrs);
       appLogger.verbose(`Guard ${source.name}: ${cidrs.length} подсетей`);
@@ -95,19 +112,18 @@ export class GuardService {
         Number.MAX_SAFE_INTEGER,
       );
 
-      if (stale) {
+      if (this.validCidrs(stale)) {
         appLogger.warn(
-          `Guard ${source.name}: сеть недоступна, беру кэш (${(err as Error).message})`,
+          `Guard ${source.name}: беру кэш (${(err as Error).message})`,
         );
 
         return stale;
       }
 
-      appLogger.warn(
-        `Guard ${source.name}: пропущен (${(err as Error).message})`,
+      throw new Error(
+        `Guard ${source.name}: нет корректного кэша (${(err as Error).message})`,
+        { cause: err },
       );
-
-      return [];
     }
   }
 
@@ -125,9 +141,12 @@ export class GuardService {
   }
 
   /**
-   * Проверить ASN всех сервисов: запрещённые списки и соответствие holder по RIPE
+   * Проверить запрет ASN во всех режимах, а владельцев и анонсы только с сетью
    */
-  async verifyAsns(categories: IServiceCategory[]): Promise<string[]> {
+  async verifyAsns(
+    categories: IServiceCategory[],
+    skipRipe = false,
+  ): Promise<string[]> {
     const forbidden = new Map(
       this.guard.forbiddenAsns.map((a) => [a.asn, a.name]),
     );
@@ -139,9 +158,11 @@ export class GuardService {
           checks.push(async () => {
             const banned = forbidden.get(entry.asn);
 
-            if (banned) {
+            if (banned !== undefined) {
               return `${service.name}: AS${entry.asn} это ${banned}, хостинг или CDN, а не сервис`;
             }
+
+            if (appConfig.OFFLINE || skipRipe) return null;
 
             const overview = await this.ripe.getAsnOverview(entry.asn);
             const holder = overview.holder.toLowerCase();

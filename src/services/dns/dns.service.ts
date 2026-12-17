@@ -85,37 +85,29 @@ export class DnsService {
    * Зарезолвить домен с учётом кэша
    */
   async resolve(domain: string): Promise<IResolvedDomain> {
-    const cached = this.cache.get<IResolvedDomain>(
-      "dns",
-      domain,
-      TimeContract.DAY,
-    );
-
-    if (
-      cached &&
-      (appConfig.OFFLINE || cached.ipv4.length + cached.ipv6.length > 0)
-    ) {
-      if (appConfig.OFFLINE) return cached;
+    if (appConfig.OFFLINE) {
+      return (
+        this.cache.get<IResolvedDomain>("dns", domain, TimeContract.WEEK) ??
+        { domain, ipv4: [], ipv6: [] }
+      );
     }
-
-    if (appConfig.OFFLINE) return cached ?? { domain, ipv4: [], ipv6: [] };
 
     const live = await this.resolveLive(domain);
 
-    if (live.ipv4.length + live.ipv6.length > 0) {
-      this.cache.set("dns", domain, live);
+    if (live.ipv4.length + live.ipv6.length === 0) {
+      const recent = this.cache.get<IResolvedDomain>(
+        "dns",
+        domain,
+        TimeContract.WEEK,
+      );
 
-      return live;
+      if (recent && recent.ipv4.length + recent.ipv6.length > 0) return recent;
     }
 
-    // Пустой ответ при наличии недавнего кэша считаем сбоем сети
-    const stale = this.cache.get<IResolvedDomain>(
-      "dns",
-      domain,
-      TimeContract.WEEK,
-    );
+    // Сохраняем и пустой ответ, иначе офлайн-сборка вернёт просроченные адреса
+    this.cache.set("dns", domain, live);
 
-    return stale && stale.ipv4.length + stale.ipv6.length > 0 ? stale : live;
+    return live;
   }
 
   /**

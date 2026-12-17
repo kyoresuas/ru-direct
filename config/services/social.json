@@ -35,28 +35,13 @@
       "cidrs": [
         {
           "cidr": "213.248.110.64/26",
-          "reason": "Российский диапазон VK анонсируется через AS1299 Arelion и не попадает в RU-зону; найден в трафике iOS-приложения"
-        },
-        {
-          "cidr": "91.219.224.0/22",
-          "reason": "VK Cloud Solutions: зарегистрирован как KZ, страна в whois RU"
-        },
-        {
-          "cidr": "212.233.72.0/21",
-          "reason": "VK Cloud Solutions: зарегистрирован как KZ, страна в whois RU"
-        },
-        {
-          "cidr": "212.233.88.0/21",
-          "reason": "VK Cloud Solutions: зарегистрирован как KZ, страна в whois RU"
-        },
-        {
-          "cidr": "212.233.120.0/22",
-          "reason": "VK Cloud Solutions: зарегистрирован как KZ, страна в whois RU"
+          "reason": "Подсеть AS1299 Arelion из трафика приложения VK для iOS, страна RU в WHOIS"
         }
       ],
       "domains": [
         "ads.vk.com",
         "api.vk.com",
+        "api.vk.me",
         "api.vk.ru",
         "apisdk.live.vkvideo.ru",
         "id.vk.com",
@@ -69,15 +54,21 @@
         "m.vk.ru",
         "m.vkvideo.ru",
         "maps.vk.com",
+        "market.vkplay.ru",
+        "multiqr.vk.com",
+        "multiqr.vk.ru",
         "music.vk.com",
         "music.vk.ru",
         "oauth.vk.com",
         "persiq.vk.com",
         "pp.userapi.com",
         "pubsub.live.vkvideo.ru",
+        "qr.vk.com",
+        "qr.vk.ru",
         "queuev4.vk.com",
         "st.vk.com",
         "stat.vk.com",
+        "static.vk.com",
         "static.vk.ru",
         "stats.vk-portal.net",
         "sun9-72.userapi.com",
@@ -107,8 +98,8 @@
       "apps": [
         {
           "package": "com.vkontakte.android",
-          "version": "8.192",
-          "auditedAt": "2026-08-27"
+          "version": "10.2",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -122,18 +113,27 @@
         "api.ok.ru",
         "api2.ok.ru",
         "auth.mail.ru",
+        "clientapi-dg.mail.ru",
         "clientapi.mail.ru",
         "connect.ok.ru",
+        "e.mail.ru",
         "fsa.mail.ru",
+        "gif1.mycdn.me",
+        "gif2.mycdn.me",
+        "gif3.mycdn.me",
+        "gif4.mycdn.me",
         "go.imgsmail.ru",
         "go.mail.ru",
+        "i.mycdn.me",
         "i.okcdn.ru",
         "imgsmail.ru",
+        "m.odnoklassniki.ru",
         "m.ok.ru",
         "mail.ru",
         "mobile.ok.ru",
         "my.mail.ru",
         "mycdn.me",
+        "notifycdn.mail.ru",
         "o2.mail.ru",
         "oauth.mail.ru",
         "odnoklassniki.ru",
@@ -155,8 +155,8 @@
       "apps": [
         {
           "package": "ru.ok.android",
-          "version": "26.8.25",
-          "auditedAt": "2026-08-27"
+          "version": "26.12.15",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -167,6 +167,7 @@
         "api-tg.oneme.ru",
         "api.sferum.ru",
         "api2.oneme.ru",
+        "download.cdn.oneme.ru",
         "download.max.ru",
         "go.max.ru",
         "help.max.ru",
@@ -181,8 +182,8 @@
       "apps": [
         {
           "package": "ru.oneme.app",
-          "version": "26.33.1",
-          "auditedAt": "2026-09-25"
+          "version": "26.44.1",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -216,8 +217,8 @@
       "apps": [
         {
           "package": "ru.zen.android",
-          "version": "26.10.0",
-          "auditedAt": "2026-10-15"
+          "version": "26.12.0",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
@@ -246,8 +247,8 @@
       "apps": [
         {
           "package": "ru.rutube.app",
-          "version": "31.16.0",
-          "auditedAt": "2026-09-25"
+          "version": "31.23.0-rustore",
+          "auditedAt": "2026-12-17"
         }
       ]
     },
