@@ -15,7 +15,7 @@
   <strong><a href="https://kyoresuas.github.io/ru-direct/#check">Проверить адрес</a></strong>
 </p>
 
-<p align="center"><a href="README_EN.md">English</a> · <a href="#форматы">Форматы</a> · <a href="#проверка-совместимости">Совместимость</a> · <a href="CONTRIBUTING.md">Как помочь</a></p>
+<p align="center"><a href="README_EN.md">English</a> · <a href="#где-используется-rudirect">Где используется</a> · <a href="#форматы">Форматы</a> · <a href="#проверка-совместимости">Совместимость</a> · <a href="CONTRIBUTING.md">Как помочь</a></p>
 
 ## Свой список
 
@@ -59,6 +59,12 @@ Standard и Full отличаются только набором IP-подсе�
 Введите IP-адрес, домен или ссылку в [поиск по спискам](https://kyoresuas.github.io/ru-direct/#check). Вы увидите, в какие уровни входит адрес. Проверка охватывает только IP-подсети готовых списков.
 
 Браузер сверяет IP со списками локально. Для домена он запрашивает адреса у Cloudflare или Google и проверяет до шести из них, включая IPv4 и IPv6. Фактический маршрут зависит от DNS и настроек VPN на вашем устройстве.
+
+## Где используется rudirect
+
+- [Hiddify Geo](https://github.com/hiddify/hiddify-geo/blob/18aed3f01c5abe54ff0a038d1b60366a1bd291b5/scripts/build_ru.py#L2-L6) добавляет домены и подсети rudirect в правила для России с учётом собственных исключений.
+- [Wayhop](https://github.com/awadak3davra/wayhop/blob/527c4fd0a42add55525e34367a4fe7d29e08ab8c/internal/model/catalog.go#L166-L171) позволяет настроить маршрутизацию по доменам Lite и Standard или по IPv4-подсетям Standard.
+- [Yonik](https://github.com/MYRSGRAL/yonik/blob/572b0c3cf0bd17e197a85721870b3739ba1ce2be/crates/yonik-desktop/assets/ru-direct/README.md#L3-L11) включает в настольное приложение локальную копию Standard. Домены и подсети IPv4 и IPv6 доступны офлайн.
 
 ## Форматы
 

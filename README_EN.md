@@ -15,7 +15,7 @@
   <strong><a href="https://kyoresuas.github.io/ru-direct/#check">Check an address</a></strong>
 </p>
 
-<p align="center"><a href="README.md">Русский</a> · <a href="#formats">Formats</a> · <a href="#compatibility-checks">Compatibility</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
+<p align="center"><a href="README.md">Русский</a> · <a href="#where-rudirect-is-used">Used by</a> · <a href="#formats">Formats</a> · <a href="#compatibility-checks">Compatibility</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
 
 ## Build your own list
 
@@ -59,6 +59,12 @@ For manual import, click **Скачать список** (Download list). If you
 Enter an IP address, domain or URL in the [address checker](https://kyoresuas.github.io/ru-direct/#check) to see which presets include the IP address. The checker skips domain rules and custom lists.
 
 Your browser checks IP addresses locally. For a domain, it queries Cloudflare or Google and checks up to six IPv4 and IPv6 addresses in total. Your device may resolve the domain to a different address, and the actual route depends on your VPN settings.
+
+## Where rudirect is used
+
+- [Hiddify Geo](https://github.com/hiddify/hiddify-geo/blob/18aed3f01c5abe54ff0a038d1b60366a1bd291b5/scripts/build_ru.py#L2-L6) adds rudirect domains and IP ranges to its routing rules for Russia and applies its own exclusions.
+- [Wayhop](https://github.com/awadak3davra/wayhop/blob/527c4fd0a42add55525e34367a4fe7d29e08ab8c/internal/model/catalog.go#L166-L171) lets you route traffic using the Lite and Standard domain lists or the Standard IPv4 ranges.
+- [Yonik](https://github.com/MYRSGRAL/yonik/blob/572b0c3cf0bd17e197a85721870b3739ba1ce2be/crates/yonik-desktop/assets/ru-direct/README.md#L3-L11) bundles the Standard domain, IPv4 and IPv6 lists with its desktop app for offline use.
 
 ## Formats
 
