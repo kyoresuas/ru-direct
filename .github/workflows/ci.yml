@@ -40,6 +40,12 @@ jobs:
       - name: Verify config
         run: npm run verify -- --offline
 
+      - name: Build site
+        if: github.event_name == 'pull_request' && matrix.node-version == 22
+        run: |
+          npm ci --prefix site
+          npm run build --prefix site
+
   asn:
     name: Verify ASN holders
     runs-on: ubuntu-latest

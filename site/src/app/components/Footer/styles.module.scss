@@ -1,0 +1,31 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 0;
+  color: var(--muted);
+  font-size: 14px;
+
+  p {
+    margin-top: 6px;
+  }
+  .links {
+    display: flex;
+    gap: 20px;
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+  }
+
+  @media (max-width: 760px) {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 24px 4px calc(24px + env(safe-area-inset-bottom));
+    gap: 14px;
+    .links {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+}

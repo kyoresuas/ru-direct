@@ -16,3 +16,9 @@
 
 # release notes are generated
 /RELEASE_NOTES.md
+
+# Next.js
+/site/node_modules/
+.next/
+/site/out/
+/site/next-env.d.ts

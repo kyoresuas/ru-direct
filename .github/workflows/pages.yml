@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - "site/**"
+      - "src/**"
+      - "config/services/**"
+      - "tsconfig.base.json"
       - "llms.txt"
       - ".github/workflows/pages.yml"
 
@@ -30,25 +33,24 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Prepare site
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Build site
         run: |
           set -euo pipefail
-          mkdir -p public
-          cp -R site/. public/
-          cp llms.txt public/llms.txt
-          GENERATED_AT=$(curl -fsS -m 20 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/release/manifest.json" | jq -r '.generatedAt' || true)
-          if [ -z "${GENERATED_AT:-}" ] || [ "$GENERATED_AT" = "null" ]; then
-            sed -i '/"dateModified": "{{GENERATED_AT}}",/d' public/index.html
-            GENERATED_AT=""
-          fi
-          find public -type f \( -name '*.html' -o -name '*.xml' -o -name '*.txt' \) \
-            -exec sed -i "s/{{GENERATED_AT}}/${GENERATED_AT}/g" {} +
-          echo "generatedAt=${GENERATED_AT}"
+          npm ci --prefix site
+          GENERATED_AT=$(curl -fsS -m 20 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/release/manifest.json" | jq -r '.generatedAt // empty' || true)
+          GENERATED_AT="$GENERATED_AT" npm run build --prefix site
 
       - name: Upload pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: public
+          path: site/out
 
   deploy:
     name: Deploy site

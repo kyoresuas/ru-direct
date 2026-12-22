@@ -1,46 +1,69 @@
-# rudirect
+<h1 id="rudirect" align="center"><img src="site/public/assets/mark.svg" width="42" height="28" alt=""> rudirect</h1>
 
-Keep Russian services on your regular connection while the rest of your traffic uses the VPN. Download a ready-made list or choose your own services from the catalogue.
-
-[![Stars](https://img.shields.io/github/stars/kyoresuas/ru-direct?style=flat&color=0f766e)](https://github.com/kyoresuas/ru-direct/stargazers)
-[![Lists](https://github.com/kyoresuas/ru-direct/actions/workflows/update.yml/badge.svg)](https://github.com/kyoresuas/ru-direct/actions/workflows/update.yml)
-[![CI](https://github.com/kyoresuas/ru-direct/actions/workflows/ci.yml/badge.svg)](https://github.com/kyoresuas/ru-direct/actions/workflows/ci.yml)
-[![jsDelivr](https://data.jsdelivr.com/v1/package/gh/kyoresuas/ru-direct/badge?style=rounded)](https://www.jsdelivr.com/package/gh/kyoresuas/ru-direct)
-[![License](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
-
-**[Download a list](https://kyoresuas.github.io/ru-direct/#setup)** · **[Build your own](https://kyoresuas.github.io/ru-direct/#services)**
+<p align="center">Connect directly to the Russian services you choose and keep everything else on your VPN</p>
 
 <p align="center">
-  <a href="https://kyoresuas.github.io/ru-direct/#services"><img src="site/assets/preview.png?v=f1cd9c4" width="800" alt="rudirect list builder with four selected services and an AmneziaVPN download button"></a>
+  <strong><a href="https://kyoresuas.github.io/ru-direct/#services">Build your own list</a></strong> ·
+  <strong><a href="https://kyoresuas.github.io/ru-direct/#setup">Download a preset</a></strong> ·
+  <strong><a href="https://kyoresuas.github.io/ru-direct/#check">Check an address</a></strong>
 </p>
 
-90 services, three preset tiers and 27 file formats. The builder exports AmneziaVPN JSON and IPv4/IPv6 text lists. Save your selection as a link to reopen it with fresh data, or share it with someone else. Downloaded custom files still need to be imported manually.
+<p align="center"><a href="README.md">Русский</a> · <a href="#formats">Formats</a> · <a href="#compatibility-checks">Compatibility</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
 
-**English** · [Русский](README.md) · [Compatibility checks](#compatibility-checks) · [Contributing](CONTRIBUTING.md)
+## Build your own list
+
+Choose from 91 services in the [catalogue](https://kyoresuas.github.io/ru-direct/#services). For example, select Sberbank, T-Bank and Gosuslugi, pick your VPN client and click **Скачать список** (Download list). The site is in Russian.
+
+<p align="center">
+  <a href="https://kyoresuas.github.io/ru-direct/#services"><img src="site/assets/preview.png" width="900" alt="Custom list builder with service search, selected services and a VPN client picker"></a>
+</p>
+
+Your browser builds the file locally from the selected IP ranges. Custom lists contain no domain rules. Choose from 25 client and OS options or download a plain text file for IPv4 or IPv6.
+
+Click **Поделиться списком** (Share list) to save the services and format in a link. To update the routes, open the link, download a fresh file and import it again.
 
 ## Download
 
-**[Download page](https://kyoresuas.github.io/ru-direct/#setup)**: pick a client and a tier. For a custom list, open **Your list**, select services and an export format. The site UI is in Russian. The address checker compares IPv4 and IPv6 addresses against the generated IP lists; it does not test your VPN connection.
+Open [Готовый список](https://kyoresuas.github.io/ru-direct/#setup) (Presets), pick your client and choose a tier. Expand **Как подключить** (Setup instructions) for the steps to follow in your client.
 
-For AmneziaVPN right away:
+<p align="center">
+  <a href="https://kyoresuas.github.io/ru-direct/#setup"><img src="site/assets/preset.png" width="900" alt="Preset tab with a VPN client picker, tier selection and download button"></a>
+</p>
 
-| Tier | Contents | File |
+### Which tier should I pick?
+
+| Tier | What goes direct | AmneziaVPN |
 | --- | --- | --- |
-| **ru-lite** | Banks, Mir and SBP payments, Gosuslugi, tax service, ministries, VK, OK, Mail.ru, MAX, Dzen, Rutube. Up to 500 prefixes, works in any client. **Recommended** | [ru-lite.amnezia.json](https://github.com/kyoresuas/ru-direct/releases/latest/download/ru-lite.amnezia.json) |
-| **ru-standard** | Lite plus Ozon, Wildberries, Yandex, Avito, 2GIS, carriers, streaming, delivery, retail, travel. Up to 2000 prefixes | [ru-standard.amnezia.json](https://github.com/kyoresuas/ru-direct/releases/latest/download/ru-standard.amnezia.json) |
-| **ru-full** | Standard plus the whole Russian address space from RIPE. Thousands of prefixes, routers and desktops only | [ru-full.amnezia.json](https://github.com/kyoresuas/ru-direct/releases/latest/download/ru-full.amnezia.json) |
+| **Lite** | Banks, Mir and SBP payments, Gosuslugi, the tax service, VK, OK, Mail.ru, MAX, Dzen and Rutube. Up to 500 IPv4 prefixes | [Download Lite](https://github.com/kyoresuas/ru-direct/releases/latest/download/ru-lite.amnezia.json) |
+| **Standard** | Lite plus Yandex, Ozon, Wildberries, Avito, 2GIS, carriers, delivery and streaming. Up to 2,000 IPv4 prefixes | [Download Standard](https://github.com/kyoresuas/ru-direct/releases/latest/download/ru-standard.amnezia.json) |
+| **Full** | Standard plus Russian networks from RIPE after exclusions. For routers and computers that can handle thousands of routes | [Download Full](https://github.com/kyoresuas/ru-direct/releases/latest/download/ru-full.amnezia.json) |
 
-Every format is attached to the [latest release](https://github.com/kyoresuas/ru-direct/releases/latest). File names are identical across all sources:
+Use **Скопировать ссылку** (Copy link) for a client subscription. **Поделиться настройками** (Share settings) gives you a link to the site with the client and tier already selected.
 
-```text
-https://github.com/kyoresuas/ru-direct/releases/latest/download/<file>
-https://cdn.jsdelivr.net/gh/kyoresuas/ru-direct@release/<file>
-https://raw.githubusercontent.com/kyoresuas/ru-direct/release/<file>
+## Importing into AmneziaVPN
+
+1. Download the JSON file to your device. Back up any existing site rules before replacing them.
+2. Open **Connection settings → Split Tunneling → Site-based split tunneling**.
+3. Choose **Addresses from the list should not be accessed via VPN**.
+4. Select **⋮ → Import → Replace site list** and open the file.
+5. Enable split tunneling and reconnect to the VPN.
+
+If your list includes Yandex, open [Yandex Internetometer](https://yandex.ru/internet). A direct connection should show your ISP's IP address. This check covers the route to Yandex only.
+
+## Check an address
+
+Enter an IP address, domain or URL in the [address checker](https://kyoresuas.github.io/ru-direct/#check). Your browser compares IPs against all three tiers locally. For a domain, it queries Cloudflare or Google and checks up to six IPv4 and IPv6 addresses in total. The actual route depends on the VPN and DNS settings on your device.
+
+After `npm ci`, check addresses in the terminal. The command reads local lists from `dist/` and downloads any missing files from the latest release.
+
+```bash
+npm run check -- ozon.ru
+npm run check -- 185.73.193.68
 ```
 
-The first URL is never cached, the second is a CDN for client subscriptions, the third lags by up to five minutes. Checksums live in `SHA256SUMS`, every file is described in `manifest.json`.
+## Formats
 
-### Formats
+The [latest release](https://github.com/kyoresuas/ru-direct/releases/latest) includes 27 formats. Replace `<tier>` with `ru-lite`, `ru-standard` or `ru-full`.
 
 | Client | Files |
 | --- | --- |
@@ -48,7 +71,7 @@ The first URL is never cached, the second is a CDN for client subscriptions, the
 | AmneziaWG, WireGuard | `<tier>.wireguard.txt`, `<tier>.wireguard-inverted.txt` |
 | sing-box, Hiddify, NekoBox, Karing, Throne, Podkop | `<tier>.singbox.srs`, `<tier>.singbox.json` |
 | Xray, v2rayN, v2rayNG, Happ, Streisand | `geoip.dat`, `geosite.dat`, `<tier>.v2rayn.json`, `<tier>.happ.json` |
-| Clash, Mihomo, Clash Verge, FlClash | `<tier>.mihomo.mrs`, `<tier>.mihomo.yaml`, `<tier>.clash.yaml` |
+| Clash, Mihomo, Clash Verge Rev, FlClash | `<tier>.mihomo.mrs`, `<tier>.mihomo.yaml`, `<tier>.clash.yaml` |
 | Shadowrocket, Surge, Loon | `<tier>.surge.list` |
 | Quantumult X | `<tier>.quantumultx.list` |
 | MikroTik | `<tier>.mikrotik.rsc`, `<tier>.mikrotik-ipv6.rsc` |
@@ -57,140 +80,130 @@ The first URL is never cached, the second is a CDN for client subscriptions, the
 | Windows, Linux, macOS | `<tier>.windows.bat`, `<tier>.linux.sh`, `<tier>.macos.sh` |
 | Plain lists | `<tier>.ipv4.txt`, `<tier>.ipv6.txt`, `<tier>.domains.txt` |
 
-Tier is `ru-lite`, `ru-standard` or `ru-full`. `geoip.dat` and `geosite.dat` carry all three tiers as tags such as `geoip:ru-lite` and `geosite:ru-standard`.
-
-## Compatibility checks
-
-On November 2, 2026, we checked the site's 26 client choices across all three tiers, download links to generated files, IPv4/IPv6 lookups and custom export.
-
-| Client | Files | Site and files |
-| --- | --- | --- |
-| AmneziaVPN | `.amnezia.json`, `.amnezia-domains.json` | Checked |
-| WireGuard, AmneziaWG | `.wireguard-inverted.txt` | Checked |
-| sing-box, Hiddify, Karing, NekoBox, Throne | `.singbox.srs`, `.singbox.json` | Checked |
-| Xray, v2rayN, v2rayNG, Streisand | `geoip.dat`, `geosite.dat`, `.v2rayn.json` | Checked |
-| Happ | `.happ.json` | Checked |
-| Clash / Mihomo, Clash Verge Rev, FlClash | `.mihomo.mrs`, `.mihomo.yaml`, `.clash.yaml` | Checked |
-| Shadowrocket, Surge, Loon | `.surge.list` | Checked |
-| Quantumult X | `.quantumultx.list` | Checked |
-| MikroTik | `.mikrotik.rsc`, `.mikrotik-ipv6.rsc` | Checked |
-| Keenetic | `.keenetic.bat`, `.keenetic-cli.txt` | Checked |
-| OpenWrt | `.openwrt.nft`, `.dnsmasq.conf` | Checked |
-| Windows, Linux, macOS | `.windows.bat`, `.linux.sh`, `.macos.sh` | Checked |
-| Plain lists | `.ipv4.txt`, `.ipv6.txt`, `.domains.txt` | Checked |
-
-File extensions in this table follow `ru-lite`, `ru-standard` or `ru-full`. The November 28 file check results are in the [AmneziaVPN](https://github.com/kyoresuas/ru-direct/issues/33), [Karing/Hiddify](https://github.com/kyoresuas/ru-direct/issues/34) and [Keenetic](https://github.com/kyoresuas/ru-direct/issues/35) issues.
-
-Share import and routing results from your device through the [client check form](https://github.com/kyoresuas/ru-direct/issues/new?template=client_check.yml). Include the client version, OS and date.
-
-## Importing into AmneziaVPN
-
-1. Download the file to the device.
-2. Open the connection, then **Connection settings** and **Split Tunneling**.
-3. Choose **Site-based split tunneling** and the mode **Addresses from the list should not be accessed via VPN**.
-4. Tap ⋮, then **Import** and **Replace site list**, pick the file.
-5. Enable split tunneling and reconnect.
-
-The `amnezia-domains.json` variant also carries domains with their addresses. The desktop client 5.x re-resolves them on every connection, so the list heals itself when a CDN changes addresses. On phones there is no difference, use the plain file.
-
-## What the list fixes and what it cannot
-
-The list makes a site or an API see your home address and keeps Russian traffic out of the tunnel. That removes the server-side IP check and saves VPN bandwidth.
-
-It cannot remove on-device checks. Android apps of Ozon, Wildberries, Sber, 2GIS and others look for a tun interface and installed VPN clients and report the result to their servers. That is why the "turn off your VPN" banner can appear even with a perfect list. What helps: VPN on the router, an Android work profile with marketplaces outside the VPN, or app-based split tunneling in AmneziaVPN on Android. iOS has no app-based mode, so the list and disabled IPv6 are all you get.
-
-## How it differs from blocklists
-
-[itdoginfo/allow-domains](https://github.com/itdoginfo/allow-domains) and [runetfreedom/russia-v2ray-rules-dat](https://github.com/runetfreedom/russia-v2ray-rules-dat) mostly maintain lists of blocked resources: those go through the VPN, everything else goes direct. RU Direct solves the opposite problem: the VPN carries all traffic, and Russian services go direct.
-
-| | RU Direct | Blocklists |
-| --- | --- | --- |
-| What the list holds | Russian services and the country zone | Resources blocked in Russia |
-| What goes through the VPN | Everything not in the list | Only what is in the list |
-| A new block appears | Nothing to do, the site is already in the VPN | Wait for the list to be updated |
-| A resource is missing from the list | A Russian service opens through the VPN, a bank may refuse a foreign address | A blocked site does not open |
-
-If you need targeted circumvention without a VPN for all traffic, use blocklists. If you keep the VPN always on and want Russian services without turning it off, use RU Direct.
-
-## FAQ
-
-### Which tier should I pick?
-
-Lite for banks, payments, government services and social networks. Standard if you use marketplaces, Yandex, delivery and streaming. Full only on routers and desktops that can hold thousands of routes.
-
-### AmneziaVPN on Windows connects for minutes with a big list
-
-A known client issue: routes are installed one by one. See [amnezia-client #2248](https://github.com/amnezia-vpn/amnezia-client/issues/2248). Use Lite or Standard.
-
-### I have IPv6
-
-AmneziaVPN is IPv4 only, so IPv6 traffic to Russian sites goes through the tunnel. Either disable IPv6 on the device or use a client with IPv6 lists: WireGuard, sing-box, Clash, MikroTik and OpenWrt get them in the same files.
-
-### A site still goes through the VPN
-
-Enter the domain on the [Check an address](https://kyoresuas.github.io/ru-direct/#check) page to see which tiers its addresses belong to, or run `npm run check -- example.ru` from a clone. If it is missing, open an [issue](https://github.com/kyoresuas/ru-direct/issues/new/choose) or send a pull request to `config/services`.
-
-### Why are Cloudflare, AWS or hosting providers not included?
-
-Because those are not Russian services. A guard subtracts Cloudflare, AWS, Fastly, Google and other anycast networks from every tier, and hosting or anti-DDoS ASNs are rejected by config validation. Otherwise foreign sites would leak past the VPN.
+- **AmneziaVPN.** Use `.amnezia.json` for a regular import. The `.amnezia-domains.json` variant adds domains that the 5.x desktop client resolves again on each connection.
+- **WireGuard and AmneziaWG.** To keep listed services outside the tunnel, replace `AllowedIPs` in `[Peer]` with the value from `.wireguard-inverted.txt`. The `.wireguard.txt` file sends only the listed ranges through the tunnel.
+- **Xray.** Select a tag in the shared files, such as `geoip:ru-lite` or `geosite:ru-standard`. For a custom list, use `geoip:ru-custom`.
+- **Custom lists.** The browser exports source JSON in place of binary SRS for sing-box and `classical` YAML in place of MRS for Clash and Mihomo.
 
 ### How often are the lists updated?
 
-Every day around 06:00 Moscow time. File names never change, so the jsDelivr URL can go straight into a sing-box or Clash rule-set. Daily changes are listed in the [latest release](https://github.com/kyoresuas/ru-direct/releases/latest) notes.
+The [daily build](https://github.com/kyoresuas/ru-direct/actions/workflows/update.yml) starts around 06:00 Moscow time (03:00 UTC). See the [release notes](https://github.com/kyoresuas/ru-direct/releases/latest) for daily changes. Use the same filename for manual downloads, [jsDelivr](https://www.jsdelivr.com/package/gh/kyoresuas/ru-direct) subscriptions and raw files on the `release` branch.
+
+```text
+https://github.com/kyoresuas/ru-direct/releases/latest/download/<file>
+https://cdn.jsdelivr.net/gh/kyoresuas/ru-direct@release/<file>
+https://raw.githubusercontent.com/kyoresuas/ru-direct/release/<file>
+```
+
+Your client controls how often a subscription refreshes. If you imported a file manually, repeat the import to update it.
+
+## Compatibility checks
+
+On the website we check client and tier selection, download links and exports. The [AmneziaVPN](https://github.com/kyoresuas/ru-direct/issues/33), [Karing and Hiddify](https://github.com/kyoresuas/ru-direct/issues/34) and [Keenetic](https://github.com/kyoresuas/ru-direct/issues/35) reports cover the contents of specific builds.
+
+Import and routing still need testing on a device. Share your OS, client version, date, filename and results in the [client check form](https://github.com/kyoresuas/ru-direct/issues/new?template=client_check.yml). Leave out your IP address, server address and VPN configuration.
+
+## FAQ
+
+### What the list fixes and what it cannot
+
+A service you reach directly sees your ISP's IP address. An app may still [detect a VPN on the device](https://rks.global/ru/research/vpn-detection/). If it asks you to turn off your VPN, try excluding the app from the tunnel on Android, using a separate work profile or running the VPN on your router.
+
+### How it differs from blocklists
+
+| Routing rule | Listed services | Other services |
+| --- | --- | --- |
+| rudirect | Direct | VPN |
+| Blocklist | VPN | Direct |
+
+To route blocked sites through the VPN, see [itdoginfo/allow-domains](https://github.com/itdoginfo/allow-domains) and [runetfreedom/russia-v2ray-rules-dat](https://github.com/runetfreedom/russia-v2ray-rules-dat).
+
+### A site still goes through the VPN
+
+[Check the domain](https://kyoresuas.github.io/ru-direct/#check) and compare the results with the address your device resolves. If the IP is missing from your tier, [open an issue](https://github.com/kyoresuas/ru-direct/issues/new/choose) with the domain, IP and service name or [add the service](#add-a-service) yourself.
+
+### I have IPv6
+
+AmneziaVPN files contain IPv4 routes. Check IPv6 separately. WireGuard, sing-box, Clash and OpenWrt have rules for both address families. For MikroTik, also download `.mikrotik-ipv6.rsc` from the release.
+
+### AmneziaVPN on Windows connects for minutes with a big list
+
+Try Lite or build a custom list. Adding thousands of routes one at a time can take several minutes. See [issue #2248](https://github.com/amnezia-vpn/amnezia-client/issues/2248) and [PR #2516](https://github.com/amnezia-vpn/amnezia-client/pull/2516).
+
+### Why are Cloudflare, AWS or hosting providers not included?
+
+Unrelated websites can share the same hosting or CDN addresses. Adding an entire network would send some of that traffic outside the VPN.
 
 ### Can I use the lists in my own project?
 
-Yes, the license is MIT. File names and URLs stay stable.
+Yes, under the [MIT license](LICENSE). Use the stable [release URLs](#how-often-are-the-lists-updated) for automatic updates.
 
 ## How it is built
 
-- **Full zone**: prefixes registered to Russia according to [RIPE Stat](https://stat.ripe.net/), with ipdeny as a fallback.
-- **Services**: each service's own autonomous systems verified through RIPE, plus domains extracted from [RuStore](https://www.rustore.ru/) apps and websites. App packages and versions are recorded in the config.
-- **Precision**: prefixes from service-owned ASNs are filtered by country. Domain addresses outside these networks are added as exact IPs or a node prefix from a Russian CDN.
-- **Guard**: Cloudflare, AWS, Fastly, Google and static anycast prefixes are subtracted from IP lists in every tier. Domain rules and client-side DNS can produce different results.
-- **Tiers**: Lite is capped at 500 IPv4 prefixes, Standard at 2000; the build fails otherwise.
-- **Formats**: one TypeScript generator produces every file from the same data; `.srs` and `.mrs` are compiled by the official sing-box and mihomo binaries.
+1. We keep domains from websites and [RuStore](https://www.rustore.ru/) apps, service-owned ASNs and reasons for manual prefixes in the [service configs](config/services). The `apps` field records the package name, version and review date. Some entries also have the APK's SHA-256 in `notes`.
+2. We get Russian prefixes from [RIPEstat](https://stat.ripe.net/), with ipdeny as a fallback. We verify ASN holders and check the country of each announced prefix.
+3. We look up A and AAAA records. Outside a service's own networks, we include individual Russian IPs (`/32` or `/128`) or the prefix of a Russian CDN node.
+4. We remove reserved addresses, networks in [guard.json](config/guard.json) and [explicit exclusions](config/exclude.txt) from every tier. These include Cloudflare, AWS, Fastly, Google and anycast networks. Domain rules may produce different results when a client resolves a name again.
+5. We aggregate prefixes and check the IPv4 limits. The build stops if Lite or Standard exceeds its limit.
+6. A TypeScript generator creates all files from the same data. We use sing-box and mihomo to compile the binary `.srs` and `.mrs` files.
 
-[Service configs](config/services) record domains and audited app package names, versions and dates. For the nine services audited on 2026-11-01, `notes` also contains the SHA-256 of the APK examined. [CI](https://github.com/kyoresuas/ru-direct/actions/workflows/ci.yml) publishes automated check results. [manifest.json](https://raw.githubusercontent.com/kyoresuas/ru-direct/release/manifest.json) records file sizes, SHA-256 and build time; [SHA256SUMS](https://raw.githubusercontent.com/kyoresuas/ru-direct/release/SHA256SUMS) lists routing file checksums.
+[Service catalogue](https://raw.githubusercontent.com/kyoresuas/ru-direct/release/services.json) · [File sizes and build time](https://raw.githubusercontent.com/kyoresuas/ru-direct/release/manifest.json) · [SHA-256](https://raw.githubusercontent.com/kyoresuas/ru-direct/release/SHA256SUMS) · [CI](https://github.com/kyoresuas/ru-direct/actions/workflows/ci.yml)
 
-The jsDelivr badge counts CDN requests, including automatic updates, rather than unique users.
+## Add a service
 
-Architecture notes for contributors and agents are in [AGENTS.md](AGENTS.md).
+1. Pick a category in `config/services`. Add the name, tier (`lite` or `standard`) and domains observed in real traffic.
+2. For ASNs the service owns, set `holder` to part of the holder name in RIPE. Provide a `reason` for each manual prefix.
+3. Run `npm run verify` and `npm run update`. Check the tier sizes and follow the [contribution guide](CONTRIBUTING.md) to open a pull request.
 
 ## Development
 
+Use Node.js 22 or newer and run commands from the repository root. See the [project map](AGENTS.md) for modules and build rules.
+
+### Generator
+
 ```bash
 npm ci
-npm run tools      # sing-box and mihomo for binary formats
-npm run update     # full build into dist/
-npm run generate   # rebuild from cache, no network
-npm run verify     # validate config and ASN holders
-npm run check -- <ip|domain>
+npm run tools               # download sing-box and mihomo
+npm run update              # build lists into dist/
+npm run generate            # rebuild from the local cache without network access
+npm run verify              # validate configs and ASN holders
+npm run verify -- --offline # validate configs offline
 npm run lint
 npm test
 ```
 
-Node.js 22 or newer. CI runs lint, tests and config validation on Node.js 22 and 24. A daily workflow publishes the rolling `latest` release, the `release` branch and the site.
+### Website
+
+```bash
+npm ci --prefix site
+npm run dev --prefix site
+```
+
+Open [localhost:3000/ru-direct/](http://localhost:3000/ru-direct/). Run `npm run typecheck --prefix site` to check types. Run `npm run build --prefix site` to export the static Next.js site to `site/out/`.
 
 ## Support the project
 
-The easiest way is to star the repository and tell friends who set up a VPN. If the project helped, you can also support its development:
+[Star the repository](https://github.com/kyoresuas/ru-direct) or share a list with someone setting up a VPN. Thanks to [everyone who has starred the project](https://github.com/kyoresuas/ru-direct/stargazers).
 
-- **TON:** `kyoresuas.ton`
-- **TON wallet address:** `UQATzyMcVoZudjaA5Rc9w5TV_lIqxh9DPk0gSnjkLVvwEVqz`
-- **USDT on TRON (TRC-20):** `TJSLjDo4yRgHr9JqqEcrkbC51bP9DCiBC7`
+<details>
+<summary>Support development with a donation</summary>
 
-Please verify the network before transferring cryptocurrency.
+| Network | Address |
+| --- | --- |
+| TON | `kyoresuas.ton` or `UQATzyMcVoZudjaA5Rc9w5TV_lIqxh9DPk0gSnjkLVvwEVqz` |
+| USDT on TRON (TRC-20) | `TJSLjDo4yRgHr9JqqEcrkbC51bP9DCiBC7` |
+
+Check the network before sending funds.
+
+</details>
 
 ## Contact
 
-- [GitHub Issues](https://github.com/kyoresuas/ru-direct/issues)
-- Telegram: [@stercuss](https://t.me/stercuss)
-- Email: [hey@kyoresuas.com](mailto:hey@kyoresuas.com)
+[GitHub Issues](https://github.com/kyoresuas/ru-direct/issues) · [Telegram @stercuss](https://t.me/stercuss) · [hey@kyoresuas.com](mailto:hey@kyoresuas.com)
 
 ## Disclaimer
 
-An independent project. Not affiliated with Amnezia or any other client mentioned, not sponsored, no VPN advertising.
+This project is independent of Amnezia and the other clients mentioned here. We accept no sponsorship from VPN services and do not advertise them.
 
 ## License
 

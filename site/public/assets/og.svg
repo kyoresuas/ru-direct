@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <title>rudirect</title>
+  <defs>
+    <radialGradient id="surface" cx=".5" cy=".2" r=".9">
+      <stop stop-color="#fff"/>
+      <stop offset=".6" stop-color="#f5f6fa"/>
+      <stop offset="1" stop-color="#e4edff"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0.35" y2="1">
+      <stop stop-color="#71caff"/>
+      <stop offset="1" stop-color="#0074ff"/>
+    </linearGradient>
+    <linearGradient id="middle">
+      <stop stop-color="#0060f9"/>
+      <stop offset="1" stop-color="#198fff"/>
+    </linearGradient>
+    <linearGradient id="bottom" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#0075ff"/>
+      <stop offset="1" stop-color="#54b5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#surface)"/>
+  <g transform="translate(275 151) scale(4)">
+    <path fill="url(#top)" d="M10 14c2-7 5-9 10-9h9c6 0 6-5 12-5l-2 8c-1 5-4 8-10 8H10Z"/>
+    <path fill="url(#middle)" d="M9 14h21c5 0 8-2 9-6-2 10-6 14-13 14H6Z"/>
+    <path fill="url(#bottom)" d="M0 28c1-8 4-14 10-14 4 0 1 8 8 8-7 0-5 6-13 6Z"/>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" fill="#141417">
+    <text x="474" y="254" font-size="128" letter-spacing="-3.5">rudirect</text>
+    <g text-anchor="middle" font-size="62" letter-spacing="-1.5">
+      <text x="600" y="391">Российские сервисы <tspan fill="#006bea">напрямую</tspan>,</text>
+      <text x="600" y="470">остальной трафик <tspan fill="#006bea">через VPN</tspan></text>
+    </g>
+  </g>
+</svg>

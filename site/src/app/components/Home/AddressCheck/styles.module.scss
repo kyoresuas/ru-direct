@@ -1,0 +1,114 @@
+.section {
+  .form {
+    display: flex;
+    margin-top: 16px;
+
+    input {
+      flex: 1;
+      min-width: 0;
+      min-height: 48px;
+      padding: 0 16px;
+      background: var(--field);
+      color: var(--ink);
+      border: 0;
+      border-radius: 12px;
+
+      &::placeholder {
+        color: var(--muted);
+        opacity: 1;
+      }
+    }
+
+    button {
+      width: 160px;
+      margin-left: var(--space);
+    }
+  }
+
+  .hint {
+    margin-top: 1rem;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+    gap: var(--space);
+    margin-top: 16px;
+  }
+
+  .verdict {
+    padding: 16px;
+    border-radius: 16px;
+    background: var(--field);
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+
+    table {
+      width: 100%;
+      margin-top: 0.5rem;
+      border-collapse: collapse;
+      font-size: 16px;
+    }
+
+    tr + tr {
+      border-top: 1px solid var(--line);
+    }
+
+    th,
+    td {
+      padding: 0.625rem 0;
+    }
+
+    th {
+      text-align: left;
+      font-weight: 550;
+    }
+
+    td {
+      padding-left: 1rem;
+      text-align: right;
+    }
+
+    .yes {
+      color: var(--blue);
+    }
+
+    .no {
+      color: var(--muted);
+    }
+  }
+
+  @media (max-width: 760px) {
+    .form {
+      flex-direction: column;
+
+      input {
+        min-height: 2.875rem;
+        padding: 0 0.875rem;
+        border-radius: 0.75rem;
+      }
+
+      button {
+        width: 100%;
+        margin: 0.75rem 0 0;
+      }
+    }
+
+    .hint {
+      margin-top: 0.75rem;
+      font-size: 0.875rem;
+    }
+
+    .verdict {
+      padding: 0.875rem;
+      border-radius: 0.875rem;
+
+      table {
+        font-size: 0.875rem;
+      }
+    }
+  }
+}

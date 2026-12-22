@@ -18,7 +18,7 @@ RU Direct генерирует списки российских подсете�
 | `config/services/<категория>.json` | Сервисы: имя, уровень, домены, ASN с holder, ручные подсети с обоснованием, аудированные приложения |
 | `config/guard.json` | Внешние списки anycast и CDN, статические подсети и запрещённые ASN |
 | `config/exclude.txt` | Подсети, которые обязаны идти через VPN |
-| `site/` | Статический сайт для GitHub Pages без сборки и зависимостей |
+| `site/` | Next.js и TypeScript. Статический экспорт для GitHub Pages в `site/out/` |
 | `tests/unit/` | Vitest: CIDR, protobuf, генераторы, конфиг, сборка |
 | `.github/workflows/` | `ci.yml` проверки, `update.yml` ежедневная сборка и публикация, `pages.yml` деплой сайта |
 

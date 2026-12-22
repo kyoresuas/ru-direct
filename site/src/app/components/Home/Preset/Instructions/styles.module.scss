@@ -1,0 +1,31 @@
+.steps {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  li {
+    margin-block: 6px;
+  }
+}
+
+ol.steps {
+  padding-left: 20px;
+}
+
+.copy,
+.extra {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.extra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  overflow-wrap: anywhere;
+  > span {
+    flex: 1 1 96px;
+  }
+}
