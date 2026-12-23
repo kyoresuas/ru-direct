@@ -1,6 +1,6 @@
 {
   "title": "Технологии и сервисы",
-  "description": "RuStore, Хабр, Saby и Битрикс24",
+  "description": "RuStore, Хабр, Saby и СБИС, Битрикс24, СКБ Контур, 1С, Банки.ру, Сравни.ру, Gismeteo и Мосэнергосбыт",
   "services": [
     {
       "name": "RuStore",
@@ -52,14 +52,31 @@
       "name": "Saby и СБИС",
       "tier": "standard",
       "domains": [
+        "academy.saby.ru",
         "api.sbis.ru",
+        "cdn.sbis.ru",
         "cdn2.saby.ru",
         "disk.saby.ru",
+        "fix-maps.sbis.ru",
+        "online.saby.ru",
         "online.sbis.ru",
+        "project.saby.ru",
+        "project.sbis.ru",
         "saby.ru",
         "sbis.ru",
         "site.saby.ru",
-        "www.saby.ru"
+        "sso.sbis.ru",
+        "tensor.ru",
+        "www.saby.ru",
+        "www.sbis.ru",
+        "www.tensor.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.tensor.sbis.droid.saby",
+          "version": "26.6204.1",
+          "auditedAt": "2026-12-23"
+        }
       ]
     },
     {
@@ -67,9 +84,186 @@
       "tier": "standard",
       "domains": [
         "bitrix.info",
+        "bitrix24.net",
         "bitrix24.ru",
+        "cdn-ru.bitrix24.ru",
+        "cowork.bitrix24.ru",
+        "fonts.bitrix24.ru",
+        "helpdesk.bitrix24.ru",
         "oauth.bitrix.info",
+        "www.bitrix24.net",
         "www.bitrix24.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.bitrix24.android",
+          "version": "5.30.0 (5000)",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "СКБ Контур",
+      "tier": "standard",
+      "asns": [
+        {
+          "asn": 49675,
+          "name": "СКБ Контур",
+          "holder": "SKB Kontur"
+        }
+      ],
+      "domains": [
+        "api.kontur.ru",
+        "auth.kontur.ru",
+        "diadoc-api.kontur.ru",
+        "diadoc.kontur.ru",
+        "diadoc.ru",
+        "elba.kontur.ru",
+        "extern.kontur.ru",
+        "focus.kontur.ru",
+        "kontur-extern.ru",
+        "kontur.ru",
+        "market.kontur.ru",
+        "s.kontur.ru",
+        "www.diadoc.ru",
+        "www.kontur-extern.ru",
+        "www.kontur.ru"
+      ]
+    },
+    {
+      "name": "Банки.ру",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 0cbff36ab6bc99cf0f0d2152884c76211be2df1358c5434a02f80669032d5814",
+      "domains": [
+        "api.banki.ru",
+        "banki.ru",
+        "bankiplatforma.ru",
+        "cdn.banki.ru",
+        "id.bankiplatforma.ru",
+        "platforma.banki.ru",
+        "static2.banki.ru",
+        "static3.banki.ru",
+        "static4.banki.ru",
+        "usapi.banki.ru",
+        "www.banki.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.banki.banki",
+          "version": "26.6.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "1С",
+      "tier": "standard",
+      "asns": [
+        {
+          "asn": 61293,
+          "name": "1С",
+          "holder": "1C GROUP"
+        }
+      ],
+      "domains": [
+        "1c-bitrix.ru",
+        "1c.ru",
+        "1cfresh.com",
+        "audio.1c.ru",
+        "cloud.1c.ru",
+        "club.1c.ru",
+        "consulting.1c.ru",
+        "dist.1c.ru",
+        "educonf.1c.ru",
+        "ext.1c.ru",
+        "filerepository.1c.ru",
+        "its.1c.ru",
+        "login.1c.ru",
+        "mobile.1c.ru",
+        "obr.1c.ru",
+        "obrazovanie.1c.ru",
+        "online.1c.ru",
+        "portal.1c.ru",
+        "releases.1c.ru",
+        "solutions.1c.ru",
+        "sovmestimo.1c.ru",
+        "static.1c.ru",
+        "torg.1c.ru",
+        "uc1.1c.ru",
+        "v8.1c.ru",
+        "www.1c-bitrix.ru",
+        "www.1c.ru",
+        "www.1cfresh.com"
+      ]
+    },
+    {
+      "name": "Gismeteo",
+      "tier": "standard",
+      "domains": [
+        "gismeteo.ru",
+        "rss-img.gismeteo.st",
+        "st-yc.gismeteo.st",
+        "st.gismeteo.st",
+        "stat-api.gismeteo.net",
+        "static.gismeteo.st",
+        "tiles.gismeteo.st",
+        "www.gismeteo.ru"
+      ]
+    },
+    {
+      "name": "Сравни.ру",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 84465b9545249314b0f070f6312e53c64b055713ccbd180f85d712c88628fe27",
+      "domains": [
+        "api.sravni.ru",
+        "avito.sravni.ru",
+        "edu.sravni.ru",
+        "f.sravni.ru",
+        "gateway.sravni.ru",
+        "guest-mobile.sravni.ru",
+        "m.sravni.ru",
+        "m2.sravni.ru",
+        "mobile-v2.sravni.ru",
+        "partner.sravni.ru",
+        "partner2.sravni.ru",
+        "public.sravni.ru",
+        "sravni.ru",
+        "t2.sravni.ru",
+        "www.sravni.ru",
+        "zaim.sravni.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.sravni.android.bankproduct",
+          "version": "3.28.1Rustore",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Мосэнергосбыт",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e7bd32bfbe18c232e4469842b366fc1da4b9afe74ae55c1580e541ad0943abfb",
+      "asns": [
+        {
+          "asn": 62358,
+          "name": "Мосэнергосбыт",
+          "holder": "Mosenergosbyt"
+        }
+      ],
+      "domains": [
+        "lkkbyt.ru",
+        "mosenergosbyt.ru",
+        "nccchat.mosenergosbyt.ru",
+        "www.lkkbyt.ru",
+        "www.mosenergosbyt.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.tii.lkcomu",
+          "version": "1.42.2GMS",
+          "auditedAt": "2026-12-23"
+        }
       ]
     }
   ]

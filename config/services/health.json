@@ -1,0 +1,158 @@
+{
+  "title": "Медицина и здоровье",
+  "description": "Инвитро, Гемотест, Хеликс, МЕДСИ, ПроДокторов и СберЗдоровье",
+  "services": [
+    {
+      "name": "Инвитро",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 897790b701570bb233a7bd76bd1ceebdf427db2e8607e0b0d627a580edfe1c44",
+      "asns": [
+        {
+          "asn": 197379,
+          "name": "Инвитро",
+          "holder": "INVITRO"
+        }
+      ],
+      "domains": [
+        "bonus.invitro.ru",
+        "invitro.ru",
+        "lk3.invitro.ru",
+        "www.invitro.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.invitro.app",
+          "version": "3.16.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Гемотест",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 9584005d51a088f9904d5d71feae097fa6094576a0024b5fd60f13082e0d17dd",
+      "asns": [
+        {
+          "asn": 205567,
+          "name": "Гемотест",
+          "holder": "Gemotest"
+        }
+      ],
+      "domains": [
+        "api.gemotest.ru",
+        "gemotest.ru",
+        "www.gemotest.ru"
+      ],
+      "apps": [
+        {
+          "package": "pro.ibolit.iBolitPatient.gemotest",
+          "version": "7.0.9",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Хеликс",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 16264320eb62d0597efff1658e197db77c9da8f0b76d02603cbfb7ac30bb17c7",
+      "domains": [
+        "b2b.helix.ru",
+        "fr.helix.ru",
+        "helix.ru",
+        "login.helix.ru",
+        "my.helix.ru",
+        "www.helix.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.helix.express",
+          "version": "1.25.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "ПроДокторов и МедТочка",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 dc4b1f76a4328921b3db7ec55f5f687284e26ca4286487e38d9f778d4063c59b",
+      "domains": [
+        "medflex.ru",
+        "medrocket.ru",
+        "medtochka.ru",
+        "prodoctorov.ru",
+        "www.prodoctorov.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.medtochka",
+          "version": "2.93.2",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "МЕДСИ и SmartMed",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 818758ab8173a238fa50c5f75bcd1302c292d8809f65a8988df5bf6914084fce",
+      "domains": [
+        "app.medsi.pro",
+        "apteki.medsi.ru",
+        "cdn.medsi.pro",
+        "chat.smartmed.pro",
+        "docchat.smartmed.pro",
+        "gateway.smartmed.pro",
+        "medsi.ru",
+        "notification-hub.smartmed.pro",
+        "plus.medsi.ru",
+        "smartmed.pro",
+        "spb.medsi.ru",
+        "www.medsi.ru",
+        "www.smartmed.pro"
+      ],
+      "apps": [
+        {
+          "package": "ru.mts.smartmed",
+          "version": "Release_2.57.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "СберЗдоровье",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 f5d8d016e7f42d1a3eb16ab40c14cca1736d5cabad512b4b18656109035403c3",
+      "domains": [
+        "agreement-service-front.sberhealth.ru",
+        "analytics.sberhealth.ru",
+        "consent.sberhealth.ru",
+        "devices.docdoc.ru",
+        "docdoc.ru",
+        "lk.sberhealth.ru",
+        "medadvisor-worksheet.sberhealth.ru",
+        "nav-centrifugo.sberhealth.ru",
+        "navigation-bff.sberhealth.ru",
+        "order-bff.sberhealth.ru",
+        "promo.sberhealth.ru",
+        "remote-mobile.sberhealth.ru",
+        "rpm-gigadoc.docdoc.ru",
+        "sberhealth.ru",
+        "secure-usedesk.sberhealth.ru",
+        "shop.docdoc.ru",
+        "shop.sberhealth.ru",
+        "superapp.sberhealth.ru",
+        "telemed-patient-bff.sberhealth.ru",
+        "tm.sberhealth.ru",
+        "wellness-api.sberhealth.ru",
+        "www.docdoc.ru",
+        "www.sberhealth.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.docdoc.docdoc",
+          "version": "5.15.012",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

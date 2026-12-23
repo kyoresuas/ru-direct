@@ -1,0 +1,167 @@
+{
+  "title": "Книги, билеты и медиа",
+  "description": "Литрес, Кассир.ру, Афиша, Синема Парк, Пикабу и РБК",
+  "services": [
+    {
+      "name": "Кассир.ру",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 f9339cfa57127ab1b5a96daafb01ba5b6e6134eaa22cf0fb5c6afe86b18fbc68",
+      "asns": [
+        {
+          "asn": 21314,
+          "name": "Кассир.ру",
+          "holder": "Kassir.ru"
+        }
+      ],
+      "domains": [
+        "api.kassir.ru",
+        "cdn.kassir.ru",
+        "img.kassir.ru",
+        "kassir.ru",
+        "msk.kassir.ru",
+        "spb.kassir.ru",
+        "www.kassir.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.kassir",
+          "version": "7.2.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Литрес",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 375c89ecc77df51fe98f45ed96b41d6b6fa1a258edb7fb37a282742c23e147a5",
+      "asns": [
+        {
+          "asn": 61306,
+          "name": "Литрес",
+          "holder": "LitRes"
+        }
+      ],
+      "domains": [
+        "api.litres.ru",
+        "cdn.litres.ru",
+        "litres.com",
+        "litres.ru",
+        "pda.litres.ru",
+        "www.litres.com",
+        "www.litres.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.litres.android",
+          "version": "3.172.0(2)-rustore",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Пикабу",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 8acfbd4344faa05e3485361365dca36f014a0bd1ba1b4b6b88982037340bedd6",
+      "domains": [
+        "a.pikabu.ru",
+        "cs.pikabu.ru",
+        "cs13.pikabu.ru",
+        "cs14.pikabu.ru",
+        "cs16.pikabu.ru",
+        "cs17.pikabu.ru",
+        "cs19.pikabu.ru",
+        "cs2.pikabu.ru",
+        "cs20.pikabu.ru",
+        "cs3.pikabu.ru",
+        "cs4.pikabu.ru",
+        "cs45.pikabu.ru",
+        "cs5.pikabu.ru",
+        "cs8.pikabu.ru",
+        "education.pikabu.ru",
+        "games.pikabu.ru",
+        "help.pikabu.ru",
+        "neuro.pikabu.ru",
+        "pikabu.ru",
+        "www.pikabu.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.pikabu.android",
+          "version": "1.22.13",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Синема Парк и Формула Кино",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 c88d36ef5e25f0fc77bae60c3b40d494635a14e826beed075e907be0ebebe731",
+      "domains": [
+        "kinoteatr.ru",
+        "s1.kinoteatr.ru",
+        "s2.kinoteatr.ru",
+        "s3.kinoteatr.ru",
+        "www.kinoteatr.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.explosion.kinoteatr.kinoteatr",
+          "version": "1.0.232",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "РБК",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 9a5dc447680a883dec6ac400805a82a35346733f53ac93a1af004023f19042bd",
+      "asns": [
+        {
+          "asn": 20848,
+          "name": "РБК",
+          "holder": "ROSBUSINESSCONSULTING"
+        }
+      ],
+      "domains": [
+        "app.rbc.ru",
+        "auth.rbc.ru",
+        "id.rbc.ru",
+        "pro.rbc.ru",
+        "quote.rbc.ru",
+        "ra.rbc.ru",
+        "rbc.ru",
+        "rbk.ru",
+        "s.rbk.ru",
+        "s0.rbk.ru",
+        "www.rbc.ru",
+        "www.rbk.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.rbc.news.starter",
+          "version": "5.24.69",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Афиша",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 48eea66ecd4cadd4fec5c0d1c84d844f2d4b7cc397d2807c6a60e7f50e0055f3",
+      "domains": [
+        "afisha.ru",
+        "daily.afisha.ru",
+        "egg.afisha.ru",
+        "graph.afisha.ru",
+        "www.afisha.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.afisha.android",
+          "version": "7.3.1",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "title": "Авто и АЗС",
+  "description": "АЗС Газпромнефть, ЛУКОЙЛ, Роснефть, Татнефть, Exist.ru, Автодок и DRIVE2",
+  "services": [
+    {
+      "name": "АЗС ЛУКОЙЛ",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 dbe17e482a67349592c74c1c85b6d1d3c086f9529505a82b7a3e1d9e06bafb5c",
+      "domains": [
+        "api.licard.com",
+        "auto.lukoil.ru",
+        "azs.lukoil.ru",
+        "customer.licard.ru",
+        "franchise.lukoil.ru",
+        "licard.com",
+        "licard.ru",
+        "lk.licard.com",
+        "lukoil.ru",
+        "www.licard.com",
+        "www.licard.ru",
+        "www.lukoil.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.serebryakovas.lukoilmobileapp",
+          "version": "4.13.1.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "АЗС Газпромнефть",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 606fecbafcebd9319ec9344841e32b3444c4ce10a8cd1db5f39cafeee78eeec5",
+      "asns": [
+        {
+          "asn": 202070,
+          "name": "Газпромнефть",
+          "holder": "Gazpromneft"
+        }
+      ],
+      "domains": [
+        "api2.gpnbonus.ru",
+        "gazprom-neft.ru",
+        "getslider.gpnbonus.ru",
+        "gpnbonus.ru",
+        "www.gazprom-neft.ru",
+        "www.gpnbonus.ru",
+        "www3.gpnbonus.ru",
+        "www6.gpnbonus.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.gpn.azs",
+          "version": "5.2.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "АЗС Татнефть",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 5d5bec4d9032e3face8855820e587d513a039e7480fad493b055b59e09f708fe",
+      "domains": [
+        "azs.tatneft.ru",
+        "lk.tatneft.ru",
+        "mobile.cloud.tatneftm.ru",
+        "tatneft.ru",
+        "www.tatneft.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.tatneft.gasstations",
+          "version": "2.19.1",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "DRIVE2",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 db6656f7075a18e50595f83d4b53a7b8ffa4fcb36bc77d41326b0f7f1d7b7c41",
+      "domains": [
+        "api.drive2.ru",
+        "drive2.ru",
+        "upload-www.drive2.ru",
+        "www.drive2.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.drive2",
+          "version": "3.208.992",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "АЗС Роснефть",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 492cfa6ec3f8a0dccd8e5af8c9f6f75f588d29a2489a7ed10993416492e944ec",
+      "asns": [
+        {
+          "asn": 41706,
+          "name": "Роснефть",
+          "holder": "Rosneft"
+        }
+      ],
+      "domains": [
+        "komandacard.ru",
+        "rn-brand-map.sitesoft.ru",
+        "rn-brand.sitesoft.ru",
+        "rn-card.ru",
+        "rosneft.ru",
+        "www.komandacard.ru",
+        "www.rn-card.ru",
+        "www.rosneft.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.pichesky.rosneft",
+          "version": "5.46.0r",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Exist.ru",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 ff2683386878eb9affbba9ed3c5ac2a7fa445e5b3fc0232b6ff1729e3c8bf783",
+      "domains": [
+        "exist.ru",
+        "s.exist.ru",
+        "www.exist.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.exist.mobile",
+          "version": "18.1.3",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Автодок",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 f1d3dac83dbbf80af5ec765b9d77338737c3fcca56864bca05932a496acd0102",
+      "asns": [
+        {
+          "asn": 204159,
+          "name": "Автодок",
+          "holder": "Autodoc"
+        }
+      ],
+      "domains": [
+        "auth.autodoc.ru",
+        "autodoc.ru",
+        "file.autodoc.ru",
+        "mobile.autodoc.ru",
+        "www.autodoc.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.autodoc.autodocapp",
+          "version": "2026.10.2-g",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

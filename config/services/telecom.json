@@ -241,12 +241,28 @@
       "name": "Ростелеком",
       "tier": "standard",
       "domains": [
+        "af.rt.ru",
         "api.rt.ru",
+        "b2c.passport.rt.ru",
         "company.rt.ru",
+        "epc-api-net.rt.ru",
+        "igrovoy.rt.ru",
+        "keyastromgate.rt.ru",
+        "lc.rt.ru",
         "lk.rt.ru",
+        "lk.smarthome.rt.ru",
+        "my.rt.ru",
         "rostelecom.ru",
+        "rt-static.rt.ru",
         "rt.ru",
         "www.rt.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.dartit.RTcabinet",
+          "version": "3.41.0",
+          "auditedAt": "2026-12-23"
+        }
       ]
     }
   ]

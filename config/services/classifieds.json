@@ -1,6 +1,6 @@
 {
   "title": "Объявления и работа",
-  "description": "Авито, Циан и hh.ru",
+  "description": "Авито, Циан, Домклик, Дром, hh.ru, Профи, SuperJob и Работа.ру",
   "services": [
     {
       "name": "Авито",
@@ -116,6 +116,161 @@
           "package": "ru.hh.android",
           "version": "26.48",
           "auditedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Дром",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 4c56a111f24222d361bd8fe063533471ffe851cae8199f25a76f7b40989a005f",
+      "domains": [
+        "api.drom.ru",
+        "auto.drom.ru",
+        "baza.drom.ru",
+        "blogs.drom.ru",
+        "counter.drom.ru",
+        "drom.ru",
+        "farpost.com",
+        "farpost.ru",
+        "fc.drom.ru",
+        "k.drom.ru",
+        "my.drom.ru",
+        "news.drom.ru",
+        "r.drom.ru",
+        "r2.drom.ru",
+        "s.auto.drom.ru",
+        "s.drom.ru",
+        "s12.auto.drom.ru",
+        "s31.auto.drom.ru",
+        "vin.drom.ru",
+        "www.baza.drom.ru",
+        "www.drom.ru",
+        "www.farpost.com",
+        "www.farpost.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.farpost.dromfilter",
+          "version": "8.7.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "SuperJob",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 661d31b55c04e7fc5e25e6aba6f1477d4060638d2955270aeb1d0cf1351294c7",
+      "domains": [
+        "superjob.ru",
+        "superjob.tech",
+        "t.superjob.ru",
+        "www.superjob.ru",
+        "www.superjob.tech"
+      ],
+      "apps": [
+        {
+          "package": "ru.superjob.client.android",
+          "version": "6.92",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Работа.ру",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 798e6799ce2c85d66d349a3798694038ae061eac15c67941a158a600792e416d",
+      "domains": [
+        "api.rabota.ru",
+        "cdn1-media.rabota.ru",
+        "guest-route-assistant.rabota.ru",
+        "rabota.ru",
+        "rabota.tech",
+        "www.rabota.ru",
+        "www.rabota.tech"
+      ],
+      "apps": [
+        {
+          "package": "ru.rabota.app2",
+          "version": "6.12.3",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Домклик",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 cbe2445a92fa86d4bd17f59c4f80df0e3a00ea5f214863ac7a724678763bbc5c",
+      "domains": [
+        "24.domclick.ru",
+        "agencies.domclick.ru",
+        "api.domclick.ru",
+        "app.domclick.ru",
+        "auth.domclick.ru",
+        "bff-search-mobile.domclick.ru",
+        "blog.domclick.ru",
+        "complex-api-bff.domclick.ru",
+        "complex-api.domclick.ru",
+        "complex-promo.domclick.ru",
+        "country-card.domclick.ru",
+        "dkp.domclick.ru",
+        "domclick.ru",
+        "domclick.tech",
+        "dtactivegate.domclick.ru",
+        "frontend.domclick.ru",
+        "growthbook-proxy.domclick.ru",
+        "gsearch-api.domclick.ru",
+        "helpdesk.domclick.ru",
+        "homeland-projects.domclick.ru",
+        "ipoteka.domclick.ru",
+        "main-page-api.domclick.ru",
+        "mobile-service.domclick.ru",
+        "my.domclick.ru",
+        "offer-card.domclick.ru",
+        "online-approve.domclick.ru",
+        "pravo.domclick.ru",
+        "pro.domclick.ru",
+        "search-routing.domclick.ru",
+        "soba.domclick.ru",
+        "suburban-mobile.domclick.ru",
+        "support.domclick.ru",
+        "terms.domclick.ru",
+        "www.domclick.ru",
+        "www.domclick.tech",
+        "zgrd-classified-bff.domclick.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.domclick.mortgage",
+          "version": "9.51.1",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Профи",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 6883a72340864c3e4d581063ce0c7e56dabac29faad44427788e872f265a71e4",
+      "asns": [
+        {
+          "asn": 60580,
+          "name": "Профи",
+          "holder": "PROFI.RU"
+        }
+      ],
+      "domains": [
+        "api.profi.ru",
+        "cdn.profi.ru",
+        "help.profi.ru",
+        "logs.profi.ru",
+        "online.profi.ru",
+        "profi.ru",
+        "www.profi.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.profi.client",
+          "version": "5.15.0",
+          "auditedAt": "2026-12-23"
         }
       ]
     }

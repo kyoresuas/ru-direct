@@ -1,6 +1,6 @@
 {
   "title": "Доставка",
-  "description": "Самокат, Купер, СДЭК, Додо Пицца, Бургер Кинг и Вкусно — и точка",
+  "description": "Самокат, Купер, СДЭК, Boxberry, Деловые Линии, ПЭК, Додо Пицца, Бургер Кинг, ROSTIC'S и Вкусно — и точка",
   "services": [
     {
       "name": "Самокат",
@@ -129,6 +129,110 @@
           "package": "com.apegroup.mcdonaldsrussia",
           "version": "15.1.1",
           "auditedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Деловые Линии",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 469beb13f5ea522fd89c7b30211879a1c63dfdcf6ec4d21fa7b04de684916cde",
+      "domains": [
+        "dellin.ru",
+        "m.dellin.ru",
+        "www.dellin.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.dellin.cabinet",
+          "version": "3.15.2",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Boxberry",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 24653a6cfae9c9119301627507a6c77d2af9951a2b33a1e2000ef1dc788cccff",
+      "domains": [
+        "boxberry.ru",
+        "lk.boxberry.ru",
+        "mobile.boxberry.ru",
+        "www.boxberry.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.boxberry.mobile",
+          "version": "1.13.7",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "ROSTIC'S",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 94e42a9c7d2db1e9c007052a4bf65a9f1ee98be71b72890a525b2b6fbf5753a8",
+      "domains": [
+        "api.prod.digital.uni.rest",
+        "kfc.ru",
+        "rostics.ru",
+        "www.kfc.ru",
+        "www.rostics.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.kfc.kfc_delivery",
+          "version": "11.11.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "ПЭК",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 d8d6d7a9dd34620161ba5274cc0366dc1284894f1d1d7904dffd921017af6b61",
+      "asns": [
+        {
+          "asn": 197756,
+          "name": "ПЭК",
+          "holder": "Pervaya Ekspedizionnaya Kompaniya"
+        }
+      ],
+      "domains": [
+        "api.pecom.ru",
+        "hr.pecom.ru",
+        "kabinet.pecom.ru",
+        "pecom.ru",
+        "sentry.pecom.ru",
+        "upload.pecom.ru",
+        "www.pecom.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.pecom.android",
+          "version": "1",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Тануки",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 85be7fa2a6faee154dcc0a77c672fdea0c0321826429707fc5caf0090f4d5178",
+      "domains": [
+        "api-offline.tanuki.ru",
+        "booking-api.tanukifamily.ru",
+        "centrifugo.tanuki.ru",
+        "restapi.tanuki.ru",
+        "tanuki.ru",
+        "tanukifamily.ru",
+        "www.tanuki.ru",
+        "www.tanukifamily.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.mobilemedia.tanuki",
+          "version": "5.72.0",
+          "auditedAt": "2026-12-23"
         }
       ]
     }

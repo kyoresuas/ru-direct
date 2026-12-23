@@ -1,6 +1,6 @@
 {
   "title": "Путешествия и транспорт",
-  "description": "Aviasales, Туту, РЖД, Аэрофлот и Островок",
+  "description": "Авиакомпании, РЖД, Туту, Aviasales, OneTwoTrip, Островок, Суточно.ру, каршеринг, самокаты, метро и Автодор",
   "services": [
     {
       "name": "Aviasales",
@@ -133,7 +133,25 @@
       "domains": [
         "aeroflot.ru",
         "api.aeroflot.ru",
+        "astrom-activegate.aeroflot.ru",
+        "banners.aeroflot.ru",
+        "bm.aeroflot.ru",
+        "entertainment.aeroflot.ru",
+        "flights.aeroflot.ru",
+        "gw.aeroflot.ru",
+        "hotels.aeroflot.ru",
+        "id.aeroflot.ru",
+        "m.aeroflot.ru",
+        "pay.aeroflot.ru",
+        "rewards.aeroflot.ru",
         "www.aeroflot.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.aeroflot",
+          "version": "6.12.9.1",
+          "auditedAt": "2026-12-23"
+        }
       ]
     },
     {
@@ -152,6 +170,292 @@
           "package": "ru.ostrovok.android",
           "version": "10.3.0",
           "auditedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Победа",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 5fc19bc2de65c2dcddac71c3526d65d4ed04dae97bbb7dfd512b396e1c8355f4",
+      "domains": [
+        "app.flypobeda.ru",
+        "cdn.flypobeda.ru",
+        "checkin.flypobeda.ru",
+        "flypobeda.ru",
+        "payments.flypobeda.ru",
+        "pobeda.aero",
+        "site-api.flypobeda.ru",
+        "site-s3.flypobeda.ru",
+        "ticket.flypobeda.ru",
+        "tickets.flypobeda.ru",
+        "www.flypobeda.ru",
+        "www.pobeda.aero"
+      ],
+      "apps": [
+        {
+          "package": "aero.pobeda.twa",
+          "version": "1.0.2.1",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Utair",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 86a96115e31e24354ef64c72de2edd8f6ef003157cbe75f4d948ddec313d7a7d",
+      "domains": [
+        "b.utair.ru",
+        "m.utair.ru",
+        "utair.ru",
+        "www.utair.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.utair.android",
+          "version": "5.14.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "S7 Airlines",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 90e52100e200dd33354e5f8107d735f698a219e01cac84c22cda116d821da1c4",
+      "domains": [
+        "b2b.s7.ru",
+        "cargo.s7.ru",
+        "ibe.s7.ru",
+        "ibe.s7cdn.online",
+        "marketplace.s7.ru",
+        "mc.techlab.s7.ru",
+        "media.api.s7.ru",
+        "mproxy.api.s7.ru",
+        "portal.s7cdn.online",
+        "public.s7cdn.online",
+        "s7.ru",
+        "sale.s7.ru",
+        "travelpay.s7.ru",
+        "www.s7.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.s7.android",
+          "version": "6.0.3",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Уральские авиалинии",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e581167fbd1c2f21a8a4b7f0b432fb24acd9042048c2144cdbf341f830f450fb",
+      "domains": [
+        "apps.uralairlines.ru",
+        "payment.uralairlines.ru",
+        "uralairlines.ru",
+        "www.uralairlines.ru"
+      ],
+      "apps": [
+        {
+          "package": "pro.bacca.uralairlines",
+          "version": "7.3",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "OneTwoTrip",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 82c375df3128d2f29426c317e6019eb7ae5acd4f051ec8971f0ff8ecbbdbc7f0",
+      "domains": [
+        "b2b.onetwotrip.com",
+        "himg.onetwotrip.com",
+        "onetwotrip.com",
+        "onetwotrip.ru",
+        "ott-mobile.onetwotrip.com",
+        "partner.onetwotrip.com",
+        "s.onetwotrip.com",
+        "static.onetwotrip.com",
+        "strizh.onetwotrip.com",
+        "support.onetwotrip.com",
+        "www.onetwotrip.com",
+        "www.onetwotrip.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.onetwotrip.onetwotrip",
+          "version": "10.31",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Суточно.ру",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 77d15224ae27376245629399572d2b0e40996c270f83986584cb5a9bd421652a",
+      "domains": [
+        "analytics.sutochno.ru",
+        "gb-api.sutochno.ru",
+        "metrika.sutochno.ru",
+        "promo.sutochno.ru",
+        "static.sutochno.ru",
+        "sutochno.com",
+        "sutochno.ru",
+        "www.sutochno.com",
+        "www.sutochno.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.sutochno_redesign",
+          "version": "7.0.22.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Делимобиль",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 56cb2df878d4336393a783a891ccd616cd957445d56018bc8d99949b6853bea9",
+      "domains": [
+        "api.delimobil.ru",
+        "b2b-dm.delimobil.ru",
+        "b2b.delimobil.ru",
+        "carshering.ru",
+        "club.delimobil.ru",
+        "delimobil.ru",
+        "invite.delimobil.ru",
+        "park.delimobil.ru",
+        "rent.delimobil.ru",
+        "www.carshering.ru",
+        "www.delimobil.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.carshering",
+          "version": "9.26.1, build 5472566c",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Whoosh",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 5cba7b22680f80ffa93d4927a94b590d4c46dcaacefb43c1617d925b5b0c3367",
+      "domains": [
+        "cdn-d2qh2at7pu7bb4.whoosh.bike",
+        "openfreemap-tiles-proxy.whoosh.bike",
+        "whoosh-bike.ru",
+        "whoosh.bike",
+        "www.whoosh-bike.ru",
+        "www.whoosh.bike"
+      ],
+      "apps": [
+        {
+          "package": "com.punicapp.whoosh",
+          "version": "4.4.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Ситидрайв",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 7472be1cfbc0da1feb46986e578aae2d9a94997ea8ed74253d3bf4e1ec660436",
+      "domains": [
+        "api.citydrive.ru",
+        "citydrive.ru",
+        "logger.citydrive.ru",
+        "web.citydrive.ru",
+        "www.citydrive.ru",
+        "www.youdrive.today",
+        "youdrive.today"
+      ],
+      "apps": [
+        {
+          "package": "youdrive.today",
+          "version": "6.3.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Метро Москвы",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e8fe3c83fcce4d72dbc036e40150fd2fa313d1ea5684649a318cffe3ae309989",
+      "domains": [
+        "apps3proxy.mosmetro.tech",
+        "auth.mosmetro.ru",
+        "auth.nbs.ctr.mttech.moscow",
+        "energy.mttech.moscow",
+        "fp-ngate.mosmetro.ru",
+        "fp.mosmetro.ru",
+        "ground.mosmetro.ru",
+        "lk.mosmetro.ru",
+        "lk.nbs.ctr.mttech.moscow",
+        "maas.mosmetro.tech",
+        "mcd.mosmetro.ru",
+        "mosmetro.ru",
+        "ok.mosmetro.ru",
+        "prodapp.mosmetro.ru",
+        "shop.mosmetro.ru",
+        "sop.mosmetro.ru",
+        "static.mosmetro.tech",
+        "www.mosmetro.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.mosmetro.metro",
+          "version": "4.6.2",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Автодор",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 0f00ac239d3d15d43d1662c8052f18858012c1b866be8fddeb6ee6c7062bfe75",
+      "asns": [
+        {
+          "asn": 20698,
+          "name": "Автодор",
+          "holder": "Avtodor"
+        }
+      ],
+      "domains": [
+        "avtodor-tr.ru",
+        "lkmp.russianhighways.ru",
+        "russianhighways.ru",
+        "tpass.me",
+        "www.avtodor-tr.ru",
+        "www.russianhighways.ru",
+        "www.tpass.me"
+      ],
+      "apps": [
+        {
+          "package": "ru.russianhighways.mobile",
+          "version": "2.2.15",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "МТС Юрент",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 66710cfe559b4636151b47b13c36204db1957d404d3765338c57411b36e4c74f",
+      "domains": [
+        "help.urent.ru",
+        "pdd.urent.ru",
+        "service.urentbike.ru",
+        "start.urent.ru",
+        "urent.ru",
+        "urentbike.ru",
+        "www.urent.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.urentbike.app",
+          "version": "2.11.0",
+          "auditedAt": "2026-12-23"
         }
       ]
     }

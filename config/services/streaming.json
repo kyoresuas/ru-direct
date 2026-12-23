@@ -1,6 +1,6 @@
 {
   "title": "Стриминги и ТВ",
-  "description": "Иви, Okko, Wink, KION, START, PREMIER, Витрина ТВ и Волна.ТОП",
+  "description": "Иви, Okko, Wink, KION, START, PREMIER, Амедиатека, Смотрим, Звук, Триколор, Матч ТВ и радио",
   "services": [
     {
       "name": "Иви",
@@ -133,18 +133,52 @@
     {
       "name": "START",
       "tier": "standard",
+      "asns": [
+        {
+          "asn": 60283,
+          "name": "START",
+          "holder": "Start.Ru"
+        },
+        {
+          "asn": 213075,
+          "name": "START",
+          "holder": "Start.Ru"
+        }
+      ],
       "domains": [
         "api.start.ru",
+        "start.film",
         "start.ru",
+        "www.start.film",
         "www.start.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.start.androidmobile",
+          "version": "8.24.0",
+          "auditedAt": "2026-12-23"
+        }
       ]
     },
     {
       "name": "PREMIER",
       "tier": "standard",
       "domains": [
+        "auth.gid.ru",
+        "cntfg-01.premier.one",
+        "fb-cdn.premier.one",
         "premier.one",
-        "www.premier.one"
+        "static-sso.gid.ru",
+        "tnt-premier.ru",
+        "www.premier.one",
+        "www.tnt-premier.ru"
+      ],
+      "apps": [
+        {
+          "package": "gpm.tnt_premier",
+          "version": "2.138.0",
+          "auditedAt": "2026-12-23"
+        }
       ]
     },
     {
@@ -206,6 +240,127 @@
         "volna.top",
         "white.volna.top",
         "zvuki.amgradio.ru"
+      ]
+    },
+    {
+      "name": "Амедиатека",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 060bf129277481da0a9e9dbe64115fd651ada222fc27983d765df8b049a98638",
+      "domains": [
+        "amediateka.ru",
+        "api.amediateka.tech",
+        "blog.amediateka.ru",
+        "stat.amediateka.ru",
+        "unleash.amediateka.tech",
+        "www.amediateka.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.amdteka",
+          "version": "2.12.1",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Триколор Кино и ТВ",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e607e1f743a96c4993a65b312d76006bd13e73e13112182ddda981d5aa22b550",
+      "domains": [
+        "tricolor.online",
+        "tricolor.ru",
+        "tricolor.tv",
+        "www.tricolor.online",
+        "www.tricolor.ru",
+        "www.tricolor.tv"
+      ],
+      "apps": [
+        {
+          "package": "com.gsgroup.tricoloronline.mobile",
+          "version": "2.14.0.3076",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Смотрим",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 9ee286f050ea9a79c9724046bde4430a0404e0d239dd84467e2dd555698535b1",
+      "domains": [
+        "acc.smotrim.ru",
+        "api.smotrim.ru",
+        "apis.smotrim.ru",
+        "cdn-st1.smotrim.ru",
+        "cdn-st2.smotrim.ru",
+        "cdn-v.smotrim.ru",
+        "cdn.smotrim.ru",
+        "counter.vgtrk.ru",
+        "player-api.smotrim.ru",
+        "player-progress-api.smotrim.ru",
+        "rosreklama.vgtrk.ru",
+        "search.smotrim.ru",
+        "smotrim.ru",
+        "vesti.ru",
+        "vgtrk.com",
+        "vgtrk.ru",
+        "vod.smotrim.ru",
+        "www.smotrim.ru",
+        "www.vesti.ru",
+        "www.vgtrk.com",
+        "www.vgtrk.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.vgtrk.smotrim",
+          "version": "26.47",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Матч ТВ",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 2a042144cdce61b04d220df595db475fb4c3b67c823a66456fdfa4586b4722a0",
+      "domains": [
+        "api-v2.match-club.ru",
+        "bl.video.matchtv.ru",
+        "fb-cdn.matchtv.ru",
+        "img.match-club.ru",
+        "matchtv.ru",
+        "s-cdn.sportbox.ru",
+        "sportbox.ru",
+        "www.matchtv.ru",
+        "www.sportbox.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.match.club",
+          "version": "26.9.0-rustore",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Звук",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 7eaad9522a8e7768c9c2b210ad6220af76e6fe030cdf480b009d00dead9c32a0",
+      "domains": [
+        "create.zvuk.com",
+        "sber-zvuk.com",
+        "sc.zvuk.com",
+        "studio.zvuk.com",
+        "www.sber-zvuk.com",
+        "www.zvooq.com",
+        "www.zvuk.com",
+        "zvooq.com",
+        "zvuk.com"
+      ],
+      "apps": [
+        {
+          "package": "com.zvooq.openplay",
+          "version": "4.123.0rs",
+          "auditedAt": "2026-12-23"
+        }
       ]
     }
   ]

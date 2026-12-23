@@ -1,6 +1,6 @@
 {
   "title": "Образование",
-  "description": "Учи.ру, Skillbox и Skillfactory",
+  "description": "Учи.ру, ЯКласс, Дневник.ру, Фоксфорд, Skillbox, Skillfactory, Нетология, Stepik и Skyeng",
   "services": [
     {
       "name": "Учи.ру",
@@ -27,6 +27,167 @@
         "lms.skillfactory.ru",
         "skillfactory.ru",
         "www.skillfactory.ru"
+      ]
+    },
+    {
+      "name": "Фоксфорд",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 c0440f8f2cc04615d1dc8ba144d617faccf247cc39e8487100793c9de38da400",
+      "domains": [
+        "api.foxford.ru",
+        "externat.foxford.ru",
+        "foxford.ru",
+        "media.foxford.ru",
+        "static.foxford.ru",
+        "www.foxford.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.slearn.app",
+          "version": "1.1.26",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Stepik",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 0dc7fa97ee441167851498f565f98fdc7c62b5cd56d657ac2fe5871cb26c9996",
+      "domains": [
+        "academy.stepik.org",
+        "help.stepik.org",
+        "stepic.org",
+        "stepik.org",
+        "support.stepik.org",
+        "welcome.stepik.org",
+        "www.stepic.org",
+        "www.stepik.org"
+      ],
+      "apps": [
+        {
+          "package": "org.stepic.droid",
+          "version": "1.222.1",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "ЯКласс",
+      "tier": "standard",
+      "domains": [
+        "cdn.yaklass.ru",
+        "static.yaklass.ru",
+        "www.yaklass.ru",
+        "yaklass.ru"
+      ]
+    },
+    {
+      "name": "Дневник.ру",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e8a61919ee48857950c95cfaa7f4bfa1e88f81839dfd584e999178672ce59f3d",
+      "asns": [
+        {
+          "asn": 199866,
+          "name": "Дневник.ру",
+          "holder": "Dnevnik.ru"
+        }
+      ],
+      "domains": [
+        "api.dnevnik.ru",
+        "content.dnevnik.ru",
+        "dnevnik.ru",
+        "help.dnevnik.ru",
+        "login.dnevnik.ru",
+        "static.dnevnik.ru",
+        "support.dnevnik.ru",
+        "www.dnevnik.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.dnevnik.app",
+          "version": "10.0.56",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Нетология",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 6b1e6a903496e7c4c7f294b15f17b0cdbd5d3d093d06f8daac6bcacaa479facf",
+      "domains": [
+        "l.netology.ru",
+        "netology.ru",
+        "u.netology.ru",
+        "www.netology.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.netology",
+          "version": "1.49.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Skyeng",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e1a06b4423c629f9eafa8eba87254a14cd9fe36db66109389cebe96d725bb843",
+      "domains": [
+        "academic-gateway.skyeng.ru",
+        "ai-tutor.skyeng.ru",
+        "api-math.skyeng.ru",
+        "api-profile.skyeng.ru",
+        "api-self-trainings.skyeng.ru",
+        "api-student-mobile.skyeng.ru",
+        "api-student.skyeng.ru",
+        "api-vimbox-kids.skyeng.ru",
+        "api-vimbox-user-features.skyeng.ru",
+        "api-vimbox.skyeng.ru",
+        "api-words.skyeng.ru",
+        "avatar.skyeng.ru",
+        "c1-business-manager.skyeng.ru",
+        "cdn-student-cabinet-prod.skyeng.ru",
+        "cs-api-gateway.skyeng.ru",
+        "dictionary-gateway.skyeng.ru",
+        "edu-avatar-speech-recognition-proxy.skyeng.ru",
+        "feedback.vimbox.skyeng.ru",
+        "frontface-backend.skyeng.ru",
+        "go.skyeng.ru",
+        "grammar.skyeng.ru",
+        "helpcenter.skyeng.ru",
+        "id.skyeng.ru",
+        "life-api.skyeng.ru",
+        "notify-vimbox.skyeng.ru",
+        "personal-tracks-api.skyeng.ru",
+        "push-notifications.skyeng.ru",
+        "resource-vimbox.skyeng.ru",
+        "rooms-vimbox.skyeng.ru",
+        "rtm.skyeng.ru",
+        "school.skyeng.ru",
+        "self-study-api.skyeng.ru",
+        "self-trainings.skyeng.ru",
+        "skyeng-teacher-catalog.skyeng.ru",
+        "skyeng.ru",
+        "skygate.skyeng.ru",
+        "skysmart-core.skyeng.ru",
+        "skysmart.ru",
+        "student-vacation.skyeng.ru",
+        "student.skyeng.ru",
+        "study.skyeng.ru",
+        "talks-platform.skyeng.ru",
+        "vimbox-next-lesson.skyeng.ru",
+        "vimbox.skyeng.ru",
+        "words-gateway.skyeng.ru",
+        "words.skyeng.ru",
+        "www.skyeng.ru",
+        "www.skysmart.ru"
+      ],
+      "apps": [
+        {
+          "package": "skyeng.words.prod",
+          "version": "10.17",
+          "auditedAt": "2026-12-23"
+        }
       ]
     }
   ]

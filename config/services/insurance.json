@@ -1,0 +1,184 @@
+{
+  "title": "Страхование",
+  "description": "СОГАЗ, Ингосстрах, АльфаСтрахование, РЕСО-Гарантия, Росгосстрах, ВСК и Ренессанс Страхование",
+  "services": [
+    {
+      "name": "Ингосстрах",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 16683c2ed0489f9604c336a4a34e1dc475f87f5859f24aebaa0fd36366874802",
+      "domains": [
+        "cdn.ingos.ru",
+        "ingomobile.ingos.ru",
+        "ingos.ru",
+        "www.ingos.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.ingos.ingomobile",
+          "version": "v3.74",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "СОГАЗ",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e663627a65035498cb01b5b6de6af8f02a1fe100d0aea84941801db4916684cb",
+      "asns": [
+        {
+          "asn": 51748,
+          "name": "СОГАЗ",
+          "holder": "SOGAZ"
+        }
+      ],
+      "domains": [
+        "direct.health-and-care.ru",
+        "direct.sogaz.ru",
+        "ds-omnichat.sogaz.ru",
+        "interviews-telemed.sogaz.ru",
+        "lk.health-and-care.ru",
+        "medonline.sogaz.ru",
+        "omnichat.sogaz.ru",
+        "patient-telemed.sogaz.ru",
+        "ruc.sogaz.ru",
+        "shop.health-and-care.ru",
+        "sogaz-med.ru",
+        "sogaz.ru",
+        "storage-telemed.sogaz.ru",
+        "www.sogaz-med.ru",
+        "www.sogaz.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.sogaz.app",
+          "version": "3.15.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "РЕСО-Гарантия",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 c2d27388ae7e9556e50126630b825fb8fc7ecc3fdb79a0976cdaaae51b1728d0",
+      "asns": [
+        {
+          "asn": 39266,
+          "name": "РЕСО-Гарантия",
+          "holder": "RESO-GARANTIA"
+        }
+      ],
+      "domains": [
+        "client.reso.ru",
+        "dadata.reso.ru",
+        "dtp.reso.ru",
+        "mobile2.reso.ru",
+        "reso.ru",
+        "www.reso.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.reso.osago",
+          "version": "2.2.67",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "АльфаСтрахование",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e66234a990491b15582d8d7430f43867113f1b77c7e8b47c8f1c1d6b0f8d17a0",
+      "domains": [
+        "alfamobile.alfastrah.ru",
+        "alfapoints.alfastrah.ru",
+        "alfastrah.ru",
+        "www.alfastrah.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.alfastrah.app",
+          "version": "3.86.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Росгосстрах",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 720f1999d586c7661fda59b03fabd07fa5a174cb3127ece0c3310f38ac0c9171",
+      "domains": [
+        "api-agents.imp.prod.pdp.rgs.ru",
+        "appd-eum.rgs.ru",
+        "id.rgs.ru",
+        "lk.rgs.ru",
+        "my.rgs.ru",
+        "rgs.ru",
+        "www-api.rgs.ru",
+        "www-bxapi.rgs.ru",
+        "www-data.rgs.ru",
+        "www.rgs.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.rgs.lk",
+          "version": "1.1.19",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "ВСК",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 c190d71cc8a6a8940dcd9ce493a98fbafcc5e5bcd8218f2cd9f1e754dca944a6",
+      "asns": [
+        {
+          "asn": 51641,
+          "name": "ВСК",
+          "holder": "VSK Insurance"
+        }
+      ],
+      "domains": [
+        "authd.vsk.ru",
+        "dms.vsk.ru",
+        "shop.vsk.ru",
+        "vsk.ru",
+        "ws.vsk.ru",
+        "www.vsk.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.vsk.insurance",
+          "version": "16.8.1.1363717",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Ренессанс Страхование",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 fec399aeb7ceaaab1e74a718a56e0300b94f7f371ccb995040b24a0a5c0df3f9",
+      "asns": [
+        {
+          "asn": 50002,
+          "name": "Ренессанс Страхование",
+          "holder": "Renaissance Insurance"
+        }
+      ],
+      "domains": [
+        "eosagou.renins.ru",
+        "lk.renins.ru",
+        "mw.renins.ru",
+        "renins.com",
+        "renins.ru",
+        "www.renins.com",
+        "www.renins.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.renins.auto",
+          "version": "3.19.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

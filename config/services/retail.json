@@ -1,6 +1,6 @@
 {
   "title": "Ритейл",
-  "description": "Продуктовые сети и магазины электроники: доставка, карты лояльности и оплата",
+  "description": "Продуктовые сети, электроника, ремонт, косметика, аптеки и товары для дома",
   "services": [
     {
       "name": "X5: Пятёрочка и Перекрёсток",
@@ -101,9 +101,23 @@
       "tier": "standard",
       "domains": [
         "api.lenta.com",
+        "cdn.lentochka.lenta.com",
+        "gatewey-cdn.api.lenta.com",
+        "gw.lenta.tech",
         "lenta.com",
+        "lenta.tech",
+        "lentochka.lenta.com",
         "online.lenta.com",
+        "static.lenta.tech",
+        "ws.api.lenta.com",
         "www.lenta.com"
+      ],
+      "apps": [
+        {
+          "package": "com.icemobile.lenta.prod",
+          "version": "6.104.0",
+          "auditedAt": "2026-12-23"
+        }
       ]
     },
     {
@@ -134,8 +148,16 @@
       "tier": "standard",
       "domains": [
         "api.lemanapro.ru",
+        "cdn.lemanapro.ru",
         "lemanapro.ru",
         "www.lemanapro.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.leroymerlin.mobile",
+          "version": "6.11.0",
+          "auditedAt": "2026-12-23"
+        }
       ]
     },
     {
@@ -147,6 +169,7 @@
         "assets.vseinstrumenti.ru",
         "auth.vseinstrumenti.ru",
         "b2b.vseinstrumenti.ru",
+        "bfm.vseinstrumenti.ru",
         "cdn.vseinstrumenti.ru",
         "content.vseinstrumenti.ru",
         "id.vseinstrumenti.ru",
@@ -159,6 +182,13 @@
         "sso.vseinstrumenti.ru",
         "vseinstrumenti.ru",
         "www.vseinstrumenti.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.notissimus.allinstruments.android",
+          "version": "2.88.0",
+          "auditedAt": "2026-12-23"
+        }
       ]
     },
     {
@@ -167,8 +197,19 @@
       "domains": [
         "api.dns-shop.ru",
         "c.dns-shop.ru",
+        "club.dns-shop.ru",
         "dns-shop.ru",
-        "www.dns-shop.ru"
+        "mapi.dns-shop.ru",
+        "technopoint.ru",
+        "www.dns-shop.ru",
+        "www.technopoint.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.dns.shop.android",
+          "version": "2.10.1-2",
+          "auditedAt": "2026-12-23"
+        }
       ]
     },
     {
@@ -301,6 +342,382 @@
           "package": "ru.getpharma.eapteka",
           "version": "26.11.40",
           "auditedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Ситилинк",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 ce8c0b35b1f199a71a3a1a09207c30490a168aa015828aa903708a91d6e6ccab",
+      "domains": [
+        "api.citilink.ru",
+        "cdn.citilink.ru",
+        "citilink.ru",
+        "items.s1.citilink.ru",
+        "static.citilink.ru",
+        "www.citilink.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.citilink",
+          "version": "2.5.2",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Ашан",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 833fdbee794054692cd5d338a95cd7be3eecaccfcda26f201645aa6271524204",
+      "domains": [
+        "api.auchan.ru",
+        "auchan.ru",
+        "www.auchan.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.myauchan.droid",
+          "version": "4.1.3",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "METRO",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 2a3b0f0ca9e4efd6a5d7e5832c0dd19c8bbe09b397aa9c7dcac58013792f5d41",
+      "domains": [
+        "alcoguru.metro-cc.ru",
+        "alert-configs.metro-cc.ru",
+        "api.metro-cc.ru",
+        "app.metro-cc.ru",
+        "categorycashback.metro-cc.ru",
+        "cdn-mcc-opv-s3.metro-cc.ru",
+        "cdn.metro-cc.ru",
+        "delivery.metro-cc.ru",
+        "metro-cc.ru",
+        "metro.ru",
+        "metropoliya.metro-cc.ru",
+        "mob-push-rubbles.metro-cc.ru",
+        "nuxt-cdn.metro-cc.ru",
+        "online.metro-cc.ru",
+        "reg.metro-cc.ru",
+        "supergraph.metro-cc.ru",
+        "www.metro-cc.ru",
+        "www.metro.ru"
+      ],
+      "apps": [
+        {
+          "package": "www.metro.com",
+          "version": "7.10.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Красное&Белое",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 0bbf6dbb67cb33fdb2e0b833fe197edf0a37a38bd5db6475a153215b167fe418",
+      "domains": [
+        "krasnoeibeloe.ru",
+        "retail-kb.kbapp.ru",
+        "www.krasnoeibeloe.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.napoleonit.kb",
+          "version": "3.4.3",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Fix Price",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 b95fcac9b0260e4141337a6ff7570651bc358c110cde726cd0ab10fd8c95299f",
+      "domains": [
+        "api.fix-price.com",
+        "delivery.fix-price.ru",
+        "fias.fix-price.ru",
+        "fix-price.com",
+        "fix-price.ru",
+        "img.fix-price.com",
+        "soato.fix-price.ru",
+        "tracking.fix-price.com",
+        "www.fix-price.com",
+        "www.fix-price.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.bestprice.fixprice",
+          "version": "5.26.7",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "ЛЭТУАЛЬ",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 bec35212f2951d1c6a5c93ec07e50aa78e1f211b22c4f40b7bc4e508584f494e",
+      "domains": [
+        "api-v2.letu.ru",
+        "blog.letu.ru",
+        "i.letu.ru",
+        "letu.ru",
+        "media.letu.ru",
+        "partner.letu.ru",
+        "s.letu.ru",
+        "sse.letu.ru",
+        "www.letu.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.letu",
+          "version": "2.69.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Петрович",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 dd72a0fc51809dc4e2b735ef3a65d9ce6518ac8243f3aa13afb9fcdbd6084d8e",
+      "domains": [
+        "api.tdp.ru",
+        "app.tdp.ru",
+        "cs.petrovich.ru",
+        "fundament.petrovich.ru",
+        "img.tdp.ru",
+        "moscow.petrovich.ru",
+        "ncc-chat.petrovich.ru",
+        "petrovich.ru",
+        "s.petrovich.ru",
+        "s2.petrovich.ru",
+        "service.petrovich.ru",
+        "shopexpert.petrovich.ru",
+        "www.petrovich.ru",
+        "znaet.petrovich.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.handh.petrovich",
+          "version": "2.19.1",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Здравсити",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 bdbe7daf2b4d3eefd7447c2a87044753cd13e64dce991bcb3c0844beae22402a",
+      "asns": [
+        {
+          "asn": 29561,
+          "name": "Протек / Здравсити",
+          "holder": "Protek"
+        }
+      ],
+      "domains": [
+        "image.partners.protek.ru",
+        "luna.protek.ru",
+        "protek.ru",
+        "static.zdravcity.ru",
+        "www.protek.ru",
+        "www.zdravcity.ru",
+        "zdravcity.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.zdravcity.app",
+          "version": "2.59",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Рив Гош",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 2b6579d78ddf3105cb129b40c44da24bd5966ae628256885798096df2e05dd6a",
+      "domains": [
+        "api.rivegauche.ru",
+        "epk.rivegauche.ru",
+        "media.rivegauche.ru",
+        "rivegauche.ru",
+        "www.rivegauche.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.rivegauche.app",
+          "version": "3.86.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Горздрав",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e1ba8733cb5f8e60f2f255472f2c97408d10cae0a85d705c2e745a44d8608163",
+      "domains": [
+        "366.ru",
+        "app.gorzdrav.org",
+        "gorzdrav.org",
+        "www.366.ru",
+        "www.gorzdrav.org"
+      ],
+      "apps": [
+        {
+          "package": "com.platfomni.gorzdrav",
+          "version": "3.18.0rs",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Hoff",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 874a43149281d6fa5892dfb5e02c4d6c22b40638b934c8f5579a2363536820c5",
+      "domains": [
+        "api-ab.hoff.ru",
+        "hoff.ru",
+        "mobile-ecomm-bff.prod-omni.hoff.ru",
+        "widget.videosale.hoff.ru",
+        "www.hoff.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.hoff.app",
+          "version": "8.168.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Четыре Лапы",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 ef67dfc3acd9731738a2749c92af83f970e49673da6a6b9313c674981e565d79",
+      "domains": [
+        "4lapy.ru",
+        "api.4lapy.ru",
+        "cdn.4lapy.ru",
+        "franchise.4lapy.ru",
+        "partnership.4lapy.ru",
+        "petfriendly.4lapy.ru",
+        "vetsy.4lapy.ru",
+        "www.4lapy.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.appteka.lapy",
+          "version": "5.8.6",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Читай-город",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 825ca50d144ad2905a1b8fc28558a031ae64c91a38850fd1ac9c9606c5854303",
+      "domains": [
+        "bookseller.chitai-gorod.ru",
+        "chitai-gorod.ru",
+        "ma.chitai-gorod.ru",
+        "mobile-agr.chitai-gorod.ru",
+        "partners.chitai-gorod.ru",
+        "static.chitai-gorod.ru",
+        "web-agr.chitai-gorod.ru",
+        "www.chitai-gorod.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.chitaigorod.mobile",
+          "version": "2.33.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Аптека Апрель",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 6e52c60e5d7fa6dc844b7bafe163b6db376ef0af5c89071b6c981eda7d8d25c0",
+      "domains": [
+        "api.apteka-april.ru",
+        "apteka-april.ru",
+        "docs.apteka-april.ru",
+        "mc.apteka-april.ru",
+        "www.apteka-april.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.apteka.sklad",
+          "version": "3.36.2",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "О'КЕЙ",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 8b18691c5f1440db773e84b5f2eefa8e6752fb486cf107508288c95cd23e5f36",
+      "domains": [
+        "okeydostavka.ru",
+        "okmarket.ru",
+        "www.okeydostavka.ru",
+        "www.okmarket.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.reksoft.okey",
+          "version": "4.36.1",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "SUNLIGHT",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 bf5673f562d0380220994e714a74c40c9caa93b607ff43116c39c130be9f1b63",
+      "domains": [
+        "api.sunlight.net",
+        "g0.sunlight.net",
+        "g1.sunlight.net",
+        "g3.sunlight.net",
+        "g4.sunlight.net",
+        "g5.sunlight.net",
+        "g6.sunlight.net",
+        "g7.sunlight.net",
+        "g8.sunlight.net",
+        "g9.sunlight.net",
+        "sunlight.net",
+        "www.sunlight.net"
+      ],
+      "apps": [
+        {
+          "package": "ru.sunlight.sunlight",
+          "version": "334.0",
+          "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "SOKOLOV",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 85a6d452711d0afb92b214675aec083c56f1b7c75978442a48013189e3ba6ee1",
+      "domains": [
+        "2pmdn.sokolov.io",
+        "cdn.sokolov.ru",
+        "communication-gw-ws.sokolov.ru",
+        "offers.sokolov.ru",
+        "pmdn.sokolov.io",
+        "sokolov.io",
+        "sokolov.ru",
+        "static.sokolov.io",
+        "www.sokolov.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.sokolov.android",
+          "version": "10.3.0",
+          "auditedAt": "2026-12-23"
         }
       ]
     }
