@@ -1,6 +1,6 @@
 {
   "title": "Авто и АЗС",
-  "description": "АЗС Газпромнефть, ЛУКОЙЛ, Роснефть, Татнефть, Exist.ru, Автодок и DRIVE2",
+  "description": "АЗС ЛУКОЙЛ, Газпромнефть, Татнефть, Роснефть, Нефтьмагистраль, Teboil, DRIVE2, Exist.ru, Автодок, Emex и Автокод",
   "services": [
     {
       "name": "АЗС ЛУКОЙЛ",
@@ -61,6 +61,13 @@
       "name": "АЗС Татнефть",
       "tier": "standard",
       "notes": "Статический разбор APK из RuStore, SHA-256 5d5bec4d9032e3face8855820e587d513a039e7480fad493b055b59e09f708fe",
+      "asns": [
+        {
+          "asn": 203972,
+          "name": "ТатАИСнефть",
+          "holder": "TatAISneft"
+        }
+      ],
       "domains": [
         "azs.tatneft.ru",
         "lk.tatneft.ru",
@@ -163,6 +170,69 @@
           "package": "ru.autodoc.autodocapp",
           "version": "2026.10.2-g",
           "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "АЗС Нефтьмагистраль",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e464d22187e858881bd8660796c9cea1320326acd4779294b8e985d087d83909",
+      "domains": [
+        "mobileapi.neftm.ru",
+        "neftm.ru",
+        "pws.neftm.ru",
+        "www.neftm.ru"
+      ],
+      "apps": [
+        {
+          "package": "centrida.neftmagistral",
+          "version": "8.9.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "АЗС Teboil",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 2c5e8d87fa3540a56610461c16bad9b8db44be7f62a90fc3fe6153b2661e499b",
+      "domains": [
+        "azs.teboil.ru",
+        "cards.teboil.ru",
+        "lk.teboil.ru",
+        "product-assistant.teboil.ru",
+        "shop.teboil.ru",
+        "teboil.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.teboil.azs",
+          "version": "1.11.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Emex",
+      "tier": "standard",
+      "domains": [
+        "emex.ru",
+        "www.emex.ru"
+      ]
+    },
+    {
+      "name": "Автокод",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 461b8e9e96246e95f84420294584189848717ee2d2f16f3dc8d78215b87d098d",
+      "domains": [
+        "assets.avtocod.ru",
+        "avtocod.ru",
+        "www.avtocod.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.avtocod",
+          "version": "4.0.15-rustore",
+          "auditedAt": "2026-12-24"
         }
       ]
     }

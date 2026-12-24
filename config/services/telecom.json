@@ -1,6 +1,6 @@
 {
   "title": "Операторы связи",
-  "description": "Личные кабинеты, оплата, Mobile ID и push операторов. Абонентские сети целиком в full через RU-зону",
+  "description": "МТС, Билайн, МегаФон, T2, Ростелеком, Yota, Т-Мобайл, СберМобайл, Дом.ру, Интерсвязь и Уфанет",
   "services": [
     {
       "name": "МТС",
@@ -262,6 +262,203 @@
           "package": "com.dartit.RTcabinet",
           "version": "3.41.0",
           "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Yota",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 4d76f66a64822c6f3dc3732ac9f84d7fc9354ab36f629dff8144a44d5b653d57",
+      "domains": [
+        "check.yota.ru",
+        "link.yota.ru",
+        "mapi.yota.ru",
+        "static.yota.ru",
+        "www.yota.ru",
+        "yota.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.yota.android",
+          "version": "14.0-ruStore",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Т-Мобайл",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 b3a91bebd663a451dfff2cfef0b98674a415c70e7c5fc7bd5ce6682f9d9bba6a",
+      "domains": [
+        "acdn.tinkoff.ru",
+        "api-statist.tinkoff.ru",
+        "api.t-bank-app.ru",
+        "api.tinkoff.ru",
+        "as.t-bank-app.ru",
+        "baf-client-api.tbank.ru",
+        "business.tbank.ru",
+        "business.tinkoff.ru",
+        "callerid.t-bank-app.ru",
+        "cdn.t-bank-app.ru",
+        "cdn.tbank.ru",
+        "certs.t-bank-app.ru",
+        "cfg.t-bank-app.ru",
+        "cfg.tbank.ru",
+        "csc.tbank.ru",
+        "enigma.tinkoff.ru",
+        "help.tinkoff.ru",
+        "id.t-bank-app.ru",
+        "id.tbank.ru",
+        "id.tinkoff.ru",
+        "l.tbank.ru",
+        "l.tinkoff.ru",
+        "mvno-features.t-bank-app.ru",
+        "mvno-mobile.t-bank-app.ru",
+        "p.tbank.ru",
+        "partners.tbank.ru",
+        "polls.tinkoff.ru",
+        "promokod.tbank.ru",
+        "secrets.tbank.ru",
+        "speedtest.tbank.ru",
+        "static.tinkoff.ru",
+        "static2.tinkoff.ru",
+        "t-protection.t-bank-app.ru",
+        "tapi.t-bank-app.ru",
+        "tbank.ru",
+        "tknzr.t-bank-app.ru",
+        "tm.t-bank-app.ru",
+        "twork.t-bank-app.ru",
+        "u.tbank.ru",
+        "users-navigation.tinkoff.ru",
+        "www.tbank.ru",
+        "www.tinkoff.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.tinkoff.mvno",
+          "version": "4.9",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "СберМобайл",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 fe19ea1cfe5015e444650ae8305faa77b2c420b7b7eab033a70c1239a845b307",
+      "domains": [
+        "cdnweb.sbermobile.ru",
+        "esim-travel.sbermobile.ru",
+        "guest-route-assistant.sbermobile.ru",
+        "he-mobius.sberbank-tele.com",
+        "lk.sbermobile.ru",
+        "mobius.sberbank-tele.com",
+        "sbermobile.ru",
+        "sbm-at.sberbank-tele.com",
+        "www.sbermobile.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.sber.telecom",
+          "version": "1.264",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Дом.ру",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 9232fe680d32397cdd726683fa78b6c2ee8e5a168f295a477ba9627657954808",
+      "domains": [
+        "api-content.dom.ru",
+        "api-mobile.web-api.dom.ru",
+        "cdn-b2c.dom.ru",
+        "doc.dom.ru",
+        "dom.ru",
+        "eskk-comm.ertelecom.ru",
+        "id.dom.ru",
+        "locator-widget.web-api.dom.ru",
+        "master.api-content.web.t2.ertelecom.ru",
+        "sdk.wifi.domru.ru",
+        "www.dom.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.ertelecom.agent",
+          "version": "4.13.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Интерсвязь",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 2e031dda1b59fdbbc4ba5200264e2a16bd1c0eba09330aa9fdaf356f2ead0e2b",
+      "domains": [
+        "ai-analytics-agent.is74.ru",
+        "api.is74.ru",
+        "appconnect.is74.ru",
+        "cams-devtest3.is74.ru",
+        "cams.is74.ru",
+        "chat-new-storage.is74.ru",
+        "deti.is74.ru",
+        "dnb.is74.ru",
+        "dom.is74.ru",
+        "dvor-maps.is74.ru",
+        "eventstream-http-proxy.is74.ru",
+        "gorod-gate.is74.ru",
+        "is74.ru",
+        "kino-api.is74.ru",
+        "kino-images.is74.ru",
+        "mapp.is74.ru",
+        "medicine.is74.ru",
+        "mob.is74.ru",
+        "mp-sbc-api.is74.ru",
+        "ooofirmaintersvyaz.is74.ru",
+        "ooofirmaintersvyaz.lk.is74.ru",
+        "oplata.is74.ru",
+        "partner.is74.ru",
+        "payment.is74.ru",
+        "sbol-api.is74.ru",
+        "simple-address.is74.ru",
+        "smart-keys.is74.ru",
+        "smart-phone-domofon.is74.ru",
+        "sokol-id.is74.ru",
+        "stories-ml.is74.ru",
+        "subscriptions-webview.is74.ru",
+        "td-crm.is74.ru",
+        "track.is74.ru",
+        "video.is74.ru",
+        "vkontrold.is74.ru",
+        "www.is74.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.intersvyaz.lk",
+          "version": "2.23.0-4085D-2026121412",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Уфанет",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 5edfff30cd7084c8311418234e349ee318bd1e05fc96ff6997da57d1bc0acbf0",
+      "domains": [
+        "api.ufanet.ru",
+        "flagsmith.ufanet.ru",
+        "iochat.ufanet.ru",
+        "login.ufanet.ru",
+        "my.ufanet.ru",
+        "tlkapi.ufanet.ru",
+        "ufanet.ru",
+        "vkomandu.ufanet.ru",
+        "www.ufanet.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.ufanet.myufanet",
+          "version": "2.3.0",
+          "auditedAt": "2026-12-24"
         }
       ]
     }

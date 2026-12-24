@@ -76,7 +76,7 @@ const BASE_CLIENTS: IPresetClient[] = [
   {
     id: "singbox",
     title: "sing-box",
-    apps: "Hiddify, NekoBox, Karing, Throne, Podkop",
+    apps: "Hiddify, NekoBox, NekoRay, Exclave, Karing, Throne, Podkop",
     file: (tier) => `${tier}.singbox.srs`,
     extra: [{ title: "source JSON", file: (tier) => `${tier}.singbox.json` }],
     steps: ["Добавьте remote rule-set с этой ссылкой и правило direct"],
@@ -93,7 +93,7 @@ const BASE_CLIENTS: IPresetClient[] = [
   {
     id: "xray",
     title: "Xray",
-    apps: "v2rayN, v2rayNG, Happ, Streisand",
+    apps: "v2rayN, v2rayNG, v2RayTun, V2Box, Happ, Streisand, v2rayA, XKeen",
     file: () => "geoip.dat",
     extra: [
       { title: "geosite.dat", file: () => "geosite.dat" },
@@ -109,7 +109,7 @@ const BASE_CLIENTS: IPresetClient[] = [
   {
     id: "clash",
     title: "Clash",
-    apps: "Mihomo, Clash Verge, FlClash",
+    apps: "Mihomo, Clash Verge, Clash Mi, Clash Party, CMFA, FlClash, Stash",
     file: (tier) => `${tier}.mihomo.mrs`,
     extra: [
       { title: "YAML ipcidr", file: (tier) => `${tier}.mihomo.yaml` },
@@ -132,7 +132,7 @@ const BASE_CLIENTS: IPresetClient[] = [
   {
     id: "surge",
     title: "Shadowrocket",
-    apps: "Surge, Loon",
+    apps: "Surge, Loon, Egern",
     file: (tier) => `${tier}.surge.list`,
     steps: ["Rules -> + -> RULE-SET, вставьте ссылку, политика DIRECT"],
     snippet: (_, url) => `RULE-SET,${url},DIRECT,no-resolve`,
@@ -159,7 +159,7 @@ const BASE_CLIENTS: IPresetClient[] = [
   {
     id: "keenetic",
     title: "Keenetic",
-    apps: "KeeneticOS",
+    apps: "KeeneticOS, XKeen",
     file: (tier) => `${tier}.keenetic.bat`,
     extra: [
       { title: "команды CLI", file: (tier) => `${tier}.keenetic-cli.txt` },
@@ -317,6 +317,87 @@ const VARIANTS: IPresetVariant[] = [
     base: "surge",
     title: "Loon",
     apps: "iOS",
+  },
+  {
+    id: "amneziawg",
+    base: "wireguard",
+    title: "AmneziaWG",
+    apps: "Android, iOS, Windows, macOS",
+  },
+  {
+    id: "podkop",
+    base: "singbox",
+    title: "Podkop",
+    apps: "OpenWrt, sing-box",
+    steps: [
+      "В настройках Podkop добавьте внешний список rule-set (SRS) с этой ссылкой и направьте его в direct",
+    ],
+  },
+  {
+    id: "v2raytun",
+    base: "xray",
+    title: "v2RayTun",
+    apps: "Android, iOS, Windows, macOS",
+  },
+  {
+    id: "v2box",
+    base: "xray",
+    title: "V2Box",
+    apps: "Android, iOS, macOS",
+  },
+  {
+    id: "nekoray",
+    base: "singbox",
+    title: "NekoRay",
+    apps: "Windows, Linux, macOS",
+  },
+  {
+    id: "exclave",
+    base: "singbox",
+    title: "Exclave",
+    apps: "Android, sing-box",
+  },
+  {
+    id: "clashmi",
+    base: "clash",
+    title: "Clash Mi",
+    apps: "Android, iOS, Windows, macOS",
+  },
+  {
+    id: "cmfa",
+    base: "clash",
+    title: "Clash Meta (CMFA)",
+    apps: "Android, Mihomo",
+  },
+  {
+    id: "clashparty",
+    base: "clash",
+    title: "Clash Party",
+    apps: "Windows, Linux, macOS",
+  },
+  {
+    id: "stash",
+    base: "clash",
+    title: "Stash",
+    apps: "iOS, macOS",
+  },
+  {
+    id: "egern",
+    base: "surge",
+    title: "Egern",
+    apps: "iOS",
+  },
+  {
+    id: "invisibleman",
+    base: "xray",
+    title: "Invisible Man XRay",
+    apps: "Windows, Linux, macOS",
+  },
+  {
+    id: "v2raya",
+    base: "xray",
+    title: "v2rayA",
+    apps: "Linux, роутеры, Xray",
   },
 ];
 

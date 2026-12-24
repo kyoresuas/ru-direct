@@ -1,22 +1,54 @@
 {
   "title": "Образование",
-  "description": "Учи.ру, ЯКласс, Дневник.ру, Фоксфорд, Skillbox, Skillfactory, Нетология, Stepik и Skyeng",
+  "description": "Учи.ру, Skillbox, Skillfactory, Фоксфорд, Stepik, ЯКласс, Дневник.ру, МЭШ, Нетология, Skyeng и Яндекс Практикум",
   "services": [
     {
       "name": "Учи.ру",
       "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 d5dc90aaab5580ed057b8fb238dd69c6ceab2cc8b111d0b11f72bca7ad2456da",
       "domains": [
+        "career.uchi.ru",
+        "cdnjs.uchi.ru",
+        "conf.uchi.ru",
+        "edu.uchi.ru",
+        "evt.uchi.ru",
+        "help.uchi.ru",
+        "lp.uchi.ru",
+        "olympiads.uchi.ru",
+        "promo.uchi.ru",
+        "spa-assets.uchi.ru",
         "static.uchi.ru",
         "uchi.ru",
         "www.uchi.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.uchi.app",
+          "version": "1.97",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
       "name": "Skillbox",
       "tier": "standard",
       "domains": [
+        "b2b.skillbox.ru",
+        "career.skillbox.ru",
+        "cdn.skillbox.pro",
+        "community.skillbox.ru",
+        "events.skillbox.ru",
+        "experiments.skillbox.ru",
+        "gateway.skillbox.ru",
+        "gatewaydev.skillbox.ru",
         "go.skillbox.ru",
+        "kids.skillbox.ru",
+        "live.skillbox.ru",
+        "pages.skillbox.ru",
+        "partners.skillbox.ru",
+        "production.skillbox.ru",
         "skillbox.ru",
+        "spo.skillbox.ru",
         "www.skillbox.ru"
       ]
     },
@@ -187,6 +219,42 @@
           "package": "skyeng.words.prod",
           "version": "10.17",
           "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Практикум",
+      "tier": "standard",
+      "domains": [
+        "practicum.yandex.ru",
+        "praktikum.yandex.ru"
+      ]
+    },
+    {
+      "name": "Дневник МЭШ",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e81ee866644a0fa8873d8cfe150996edd6723207e4bc006316807cc77d6ae815",
+      "domains": [
+        "gorizonty.mos.ru",
+        "login-tech.mos.ru",
+        "login.mos.ru",
+        "mosapps.mos.ru",
+        "moskvenok.mos.ru",
+        "my.mos.ru",
+        "myschool.mos.ru",
+        "pay.mos.ru",
+        "prodlike.mospay.mos.ru",
+        "profil.mos.ru",
+        "school.mos.ru",
+        "stats.mos.ru",
+        "uchebnik.mos.ru",
+        "www.mos.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.mes.dnevnik",
+          "version": "3.97.14",
+          "auditedAt": "2026-12-24"
         }
       ]
     }

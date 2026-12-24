@@ -235,6 +235,192 @@
           "auditedAt": "2026-12-23"
         }
       ]
+    },
+    {
+      "name": "5Post",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 aed24753fb7aa70ca7a0cb3d67417898fdc89323514bc8ce6542e3ef283f3dc4",
+      "domains": [
+        "api-omni.x5.ru",
+        "c2c.fivepost.ru",
+        "fivepost.ru",
+        "global.fivepost.ru",
+        "id.x5.ru",
+        "kaf-webgate.x5.ru",
+        "kc-omni.x5.ru",
+        "matomo-new.x5.ru",
+        "mb.fivepost.ru",
+        "www.fivepost.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.x5.omni",
+          "version": "2.138.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "DPD Россия",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 faec1f8889782e6a026976d791891e8f422c7509742415ff7384c835e4a50a7c",
+      "domains": [
+        "dpd.ru",
+        "my.dpd.ru",
+        "new-order.dpd.ru",
+        "www.dpd.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.dpd.recipient",
+          "version": "2.4.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "ТК КИТ",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 c4ee6ce2a94564d72d6b68fbd051a3d024142c53a5342707db8cbfb1eea64455",
+      "domains": [
+        "3pl.tk-kit.ru",
+        "b2b.tk-kit.ru",
+        "cabinet-new.tk-kit.ru",
+        "china.tk-kit.ru",
+        "e-com.tk-kit.ru",
+        "etrn.tk-kit.ru",
+        "export.tk-kit.ru",
+        "ff.tk-kit.ru",
+        "ftl.tk-kit.ru",
+        "kitone.tk-kit.ru",
+        "m12.tk-kit.ru",
+        "mobile-api.tk-kit.ru",
+        "otvetstvennoe-khranenie.tk-kit.ru",
+        "retail.tk-kit.ru",
+        "solutions.tk-kit.ru",
+        "tender.tk-kit.ru",
+        "tk-kit.com",
+        "tk-kit.ru",
+        "truckrent.tk-kit.ru",
+        "www.tk-kit.com"
+      ],
+      "apps": [
+        {
+          "package": "com.kit.tk",
+          "version": "1.1.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Якитория",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 2b5b5e535fdbac9ccc9d2b1e47ff84e5419d81dea53cef0305afb6f0f382282e",
+      "domains": [
+        "api.guru.yakitoriya.ru",
+        "beacon2.yakitoriya.ru",
+        "franchising.yakitoriya.ru",
+        "guru-lan1.yakitoriya.ru",
+        "loyalty.yakitoriya.ru",
+        "static.yakitoriya.ru",
+        "vmeste.yakitoriya.ru",
+        "www.yakitoriya.ru",
+        "yakitoriya.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.voltmobi.yakitoriya",
+          "version": "2.19.16.2",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Папа Джонс",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 21689224a230750e6ea5a9676e789b83ae654375e08560a0479b3e032d5d8aec",
+      "domains": [
+        "api-facade.papajohns.ru",
+        "api.papajohns.ru",
+        "images.papajohns.ru",
+        "issue.papajohns.ru",
+        "papajohns.ru",
+        "service-geo.papajohns.ru",
+        "www.papajohns.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.papajohns.app",
+          "version": "3.0.63",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Теремок",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e28201f1c9376c2fac4b7d19796904374e1c56263d0635102acbe530bff2019d",
+      "domains": [
+        "app.teremok.ru",
+        "app1.teremok.ru",
+        "app2.teremok.ru",
+        "app3.teremok.ru",
+        "kluchi.teremok.ru",
+        "repo.teremok.ru",
+        "teremok.ru",
+        "www.teremok.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.teremok.keys",
+          "version": "4.0.293",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Шоколадница",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 361fb97154917dfe4e32f8bac7b08ed1766c9d9ffd54be0e1f9e31fe9551e782",
+      "domains": [
+        "app2.shoko.ru",
+        "shoko.ru",
+        "www.shoko.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.plazius.shokoladnica",
+          "version": "5.56.71",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Суши Мастер",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 af73de00dc526c4e063bccda1e4818b3b03823b3cb65fe7817e0214ef12ee924",
+      "asns": [
+        {
+          "asn": 210188,
+          "name": "Суши Мастер / Флориш",
+          "holder": "Florish"
+        }
+      ],
+      "domains": [
+        "blog.sushi-master.ru",
+        "feedback.sushi-master.ru",
+        "rabota.sushi-master.ru",
+        "sushi-master.ru",
+        "tyumen.sushi-master.ru",
+        "www.sushi-master.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.sushimaster.ru",
+          "version": "1.2.66",
+          "auditedAt": "2026-12-24"
+        }
+      ]
     }
   ]
 }

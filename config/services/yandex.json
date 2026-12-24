@@ -1,6 +1,6 @@
 {
   "title": "Яндекс",
-  "description": "Поиск, Карты, Go, Маркет, Музыка, Кинопоиск, Еда, Диск, Почта и Cloud",
+  "description": "Поиск, Телемост, Карты, Go, Маркет, Музыка, Кинопоиск, Еда, Диск, Почта, Путешествия, Заправки, Драйв, Книги и Алиса",
   "services": [
     {
       "name": "Кинопоиск",
@@ -151,10 +151,26 @@
     {
       "name": "Auto.ru",
       "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 9a1144d1071ea96dd3c2ad7123e62dfcc810919e194897b1b66b8ea870912032",
       "domains": [
+        "auth.auto.ru",
         "auto.ru",
+        "avatars.mds.yandex.net",
+        "cabinet.auto.ru",
+        "m.auto.ru",
+        "mag.auto.ru",
+        "pdd.auto.ru",
+        "pro.auto.ru",
         "sso.auto.ru",
+        "users.auto.ru",
         "www.auto.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.auto.ara",
+          "version": "26.47.0",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
@@ -342,6 +358,292 @@
           "package": "ru.yandex.searchplugin",
           "version": "26.120",
           "auditedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Телемост",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 5a17b5bfc6bcf07e5abc2ddfd8e3054130c26ced6ad03b84dedf286bdbf878fe",
+      "domains": [
+        "api.messenger.yandex.net",
+        "api.messenger.yandex.ru",
+        "backend.messenger.yandex.net",
+        "chat-static.s3.yandex.net",
+        "files.messenger.yandex.net",
+        "messenger.360.yandex.ru",
+        "telemost.360.yandex.ru",
+        "telemost.dsp.360.yandex.ru",
+        "telemost.dsp.yandex.ru",
+        "telemost.dst.360.yandex.ru",
+        "telemost.dst.yandex.ru",
+        "telemost.yandex.ru",
+        "telemost.yastatic.net",
+        "volga.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.yandex.telemost",
+          "version": "3.45.0.271",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Диск",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 3cb05272498e02f0a5174dfe3bb22b3b879b4bc32ca8e8b97be0ab99a17e07d7",
+      "domains": [
+        "cloud-api.yandex.net",
+        "cloud-api.yandex.ru",
+        "disk.yandex.net",
+        "disk.yandex.ru",
+        "docs.yandex.ru",
+        "webdav.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.yandex.disk",
+          "version": "6.98.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Почта",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 28ff317c9e577fd00fb437118ef4a29b565ae272a28e72b5d1dadc4f3fc989c7",
+      "domains": [
+        "360.yandex.ru",
+        "calendar.yandex.ru",
+        "mail.yandex.ru",
+        "messenger.360.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.yandex.mail",
+          "version": "9.35.2",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Путешествия",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 617c6d3aee16ce590edc9742aed3b875ed943cf04f76666b5114dd02a1c6ec49",
+      "domains": [
+        "travel.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.yandex.travel",
+          "version": "2.35.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Заправки",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 fb3fe952f11cb33e08641ee5f3ad68c6092decd8132ee50b5dfb7969e74ba209",
+      "domains": [
+        "zapravki.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.yandex.mobile.gasstations",
+          "version": "527.0.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Драйв",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 1470da1336c1b217b844afa26fda1fe2b549f0a6546c290ecfb31153a5099f43",
+      "domains": [
+        "carsharing.s3.yandex.net",
+        "drive.yandex.ru",
+        "stable.carsharing.yandex.net"
+      ],
+      "apps": [
+        {
+          "package": "com.yandex.mobile.drive",
+          "version": "399.0.3",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Недвижимость",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 86e84e48ba40aa7a7f47c0e1e2a6a94841230984477a39ba54be5828010f33c0",
+      "domains": [
+        "arenda.yandex.ru",
+        "realty.ya.ru",
+        "realty.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.yandex.mobile.realty",
+          "version": "7.19.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Браузер",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 98661f94002763f72765ff2895d46a46821876458f623f4f2586638183bae306",
+      "domains": [
+        "alice.yandex.ru",
+        "api.browser.yandex.net",
+        "api.browser.yandex.ru",
+        "browser-resources.s3.yandex.net",
+        "browser.translate.yandex.net",
+        "browser.yandex.ru",
+        "lite.alice.yandex.ru",
+        "neuro.translate.yandex.ru",
+        "rpc.alice.yandex.net",
+        "rpc.alice.yandex.ru",
+        "suggest-maps.yandex.ru",
+        "wg6-bro.yandex.ru",
+        "yabro-wbplugin.edadeal.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.yandex.browser",
+          "version": "26.12.2.132",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Книги",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 985b3448b617c22e4eb4a3d4a4c1e8745e730c4b96046684c8a341cfe4d19692",
+      "domains": [
+        "api-gateway-rest.bookmate.yandex.net",
+        "api-gateway.bookmate.yandex.net",
+        "api.bookmate.ru",
+        "api.bookmate.yandex.net",
+        "bookmate.ru",
+        "books.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.plus.bookmate",
+          "version": "6.89",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Погода",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 094f27f6d160bce4d110c997c76bc2f4d4d46cfdd2f230c3df921ccf95ad1b18",
+      "domains": [
+        "api.weather.yandex.ru",
+        "pogoda.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.yandex.weatherplugin",
+          "version": "26.12.31",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Электрички",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 d9ef31c866cd8f217b1eb541d40ef5ccac4c84f66c584d93a306df0581289173",
+      "domains": [
+        "rasp.yandex.ru",
+        "suburban-trains.s3.yandex.net",
+        "t.rasp.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.yandex.rasp",
+          "version": "3.76.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Переводчик",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e0b996e3ed0cf446d5bdf636a49e9288b7f3083fb1a9aecde0f7c9b6fb72a935",
+      "domains": [
+        "dictionary.yandex.net",
+        "mtranslate.s3.yandex.net",
+        "ocrapi-text-erasure.s3.yandex.net",
+        "translate.ya.ru",
+        "translate.yandex.net",
+        "translate.yandex.ru",
+        "tts.voicetech.yandex.net"
+      ],
+      "apps": [
+        {
+          "package": "ru.yandex.translate",
+          "version": "123.12",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Афиша",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 57f7f837aee1616957ad92011f25a2941b24795897dd948bcc8e6790b9219236",
+      "domains": [
+        "afisha.yandex.ru",
+        "mapi.afisha.yandex.net",
+        "tickets.yandex.ru",
+        "widget.afisha.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.yandex.mobile.afisha",
+          "version": "3.81.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Умный дом с Алисой",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 8bd84c2e8f244c2961bc45d22518672eef80e1dcfeab3c1878b0d8d870f84584",
+      "domains": [
+        "alice.yandex.ru",
+        "iot-cloud.quasar.yandex.net",
+        "iot.quasar.yandex.ru",
+        "quasar.yandex.net",
+        "rpc.alice.yandex.net",
+        "rpc.alice.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.yandex.iot",
+          "version": "26.23.0.universal.rustore",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Шедеврум",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 d0d18e23fe29c97053aaaaa769a8bc8f1a7e46c7f17377648603a0893ed24d8e",
+      "domains": [
+        "masterpiecer-static.s3.yandex.net",
+        "shedevrum.ai",
+        "www.shedevrum.ai"
+      ],
+      "apps": [
+        {
+          "package": "com.yandex.shedevrus",
+          "version": "11.15.1",
+          "auditedAt": "2026-12-24"
         }
       ]
     }

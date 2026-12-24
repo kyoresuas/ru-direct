@@ -1,6 +1,6 @@
 {
   "title": "Соцсети и мессенджеры",
-  "description": "VK, Одноклассники, Mail.ru, MAX, Сферум, Дзен, Rutube и TenChat",
+  "description": "VK, VK Мессенджер, Одноклассники, Почта Mail.ru, MAX, Сферум, Дзен, Rutube и TenChat",
   "services": [
     {
       "name": "VK",
@@ -255,9 +255,138 @@
     {
       "name": "TenChat",
       "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 8339995ab9c3b0574ab72d3a1d174be810698f48b9a455ffbb22e4566bd72872",
       "domains": [
+        "business.tenchat.ru",
+        "cdn1.tenchat.ru",
+        "cdn2.tenchat.ru",
+        "gostinder.ru",
+        "m.tenchat.ru",
         "tenchat.ru",
         "www.tenchat.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.gostinder",
+          "version": "5.2.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "VK Мессенджер",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 eebfe6f18d45aa33d1483e88b94405d22a2877df906bf5e96488f8c1e6e22ac8",
+      "domains": [
+        "akashi.vk-portal.net",
+        "api.vk.com",
+        "api.vk.me",
+        "id.vk.com",
+        "id.vk.ru",
+        "login.vk.com",
+        "login.vk.ru",
+        "m.vk.com",
+        "m.vk.ru",
+        "static.vk.com",
+        "static.vk.ru",
+        "stats.vk-portal.net",
+        "vk.com",
+        "vk.me",
+        "vk.ru",
+        "web.vk.me"
+      ],
+      "apps": [
+        {
+          "package": "com.vk.im",
+          "version": "1.332",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Почта Mail.ru",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 9d5d89edad6d37dd18e55680383ba6f488c93e6720a0e6dc0f9203c016725165",
+      "domains": [
+        "access.mail.ru",
+        "account.imgsmail.ru",
+        "account.mail.ru",
+        "ad.mail.ru",
+        "alt-ad.mail.ru",
+        "alt-aj-https.mail.ru",
+        "alt-android-api.cloud.mail.ru",
+        "alt-android-billing-api.cloud.mail.ru",
+        "alt-auth.mail.ru",
+        "alt-cloud-api.e.mail.ru",
+        "alt-cloud.mail.ru",
+        "alt-dispatcher.cloud.mail.ru",
+        "alt-help.mail.ru",
+        "alt-images-api.cloud.mail.ru",
+        "alt-nostalgia.cloud.mail.ru",
+        "alt-o2.mail.ru",
+        "alt-openapi.cloud.mail.ru",
+        "alt-profile.cloud.mail.ru",
+        "alt-thumb.cloud.mail.ru",
+        "alt-uploader.cloud.mail.ru",
+        "amproxy.imgsmail.ru",
+        "android-api.cloud.mail.ru",
+        "app.mail.ru",
+        "auth.mail.ru",
+        "blog.mail.ru",
+        "board.mail.ru",
+        "calendar.mail.ru",
+        "calendarx.imgsmail.ru",
+        "clientapi.mail.ru",
+        "cloud.imgsmail.ru",
+        "cloud.mail.ru",
+        "com.mail.ru",
+        "corsapi.imgsmail.ru",
+        "doc.mail.ru",
+        "e.mail.ru",
+        "filin.mail.ru",
+        "go.mail.ru",
+        "help.mail.ru",
+        "home.imgsmail.ru",
+        "iframe-e-mail-ru.imgsmail.ru",
+        "img.imgsmail.ru",
+        "imgs2.imgsmail.ru",
+        "imgs3.imgsmail.ru",
+        "limg.imgsmail.ru",
+        "m.calendar.mail.ru",
+        "mail.ru",
+        "media-mobs.mail.ru",
+        "mobs.mail.ru",
+        "notebook.mail.ru",
+        "notes.mail.ru",
+        "o2.mail.ru",
+        "octavius.mail.ru",
+        "openapi.cloud.mail.ru",
+        "planner.mail.ru",
+        "proxy.imgsmail.ru",
+        "pusher-admin.pulse.mail.ru",
+        "r.mail.ru",
+        "rs.mail.ru",
+        "sdk.mail.ru",
+        "sharing-calendars.mail.ru",
+        "stat.radar.imgsmail.ru",
+        "suggests.go.mail.ru",
+        "thumb.cloud.mail.ru",
+        "todo.mail.ru",
+        "top-fwz1.mail.ru",
+        "touch.calendar.mail.ru",
+        "touch.mail.ru",
+        "trk.mail.ru",
+        "wallet.mail.ru",
+        "whatsnew.mail.ru",
+        "x.calendar.mail.ru",
+        "xray.mail.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.mail.mailapp",
+          "version": "15.122.0.158237",
+          "auditedAt": "2026-12-24"
+        }
       ]
     }
   ]

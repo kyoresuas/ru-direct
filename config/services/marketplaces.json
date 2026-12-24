@@ -334,23 +334,48 @@
     {
       "name": "AliExpress Россия",
       "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 3b5669da4cea1c77e91c4edcd5040f42b822ae85907efcf41d57f62bff9ad3ee",
       "domains": [
         "ae04.alicdn.com",
+        "aemetrics.aliexpress.ru",
         "aliexpress.ru",
         "api.aliexpress.ru",
+        "business.aliexpress.ru",
+        "login.aliexpress.ru",
+        "m.aliexpress.ru",
+        "shoppingcart.aliexpress.ru",
         "st.aliexpress.ru",
+        "terms.alicdn.com",
+        "wapi.aliexpress.ru",
         "www.aliexpress.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.aliexpress.buyer",
+          "version": "8.97.0.3769103",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
       "name": "Юла",
       "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 257dd1b8e6a363a3982eb224b1f1fffadf5f9e06898f3226f85836cb3f378d5e",
       "domains": [
         "api.youla.io",
+        "help.youla.ru",
+        "la.youla.ru",
         "static.youla.io",
         "www.youla.ru",
         "youla.io",
         "youla.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.allgoritm.youla",
+          "version": "4.198 (22d8636654)",
+          "auditedAt": "2026-12-24"
+        }
       ]
     }
   ]

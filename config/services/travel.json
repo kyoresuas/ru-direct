@@ -458,6 +458,109 @@
           "auditedAt": "2026-12-23"
         }
       ]
+    },
+    {
+      "name": "Парковки России",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 ba79ae2a9abd96430dfb2a45ff403c3928ba8da99de91710f51200b169985425",
+      "domains": [
+        "lk.parking.mos.ru",
+        "login.mos.ru",
+        "parking.mos.ru",
+        "www.mos.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.mosparking.appnew",
+          "version": "3.2.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "BelkaCar",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 a30b19080063a5cd68b16da77b39f7e38a47e3cdb42464fe9265a9c3a5c44efa",
+      "domains": [
+        "belkacar.ru",
+        "info.belkacar.ru",
+        "lk.belkacar.ru",
+        "www.belkacar.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.belkacar.belkacar",
+          "version": "2.23.31-gms",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "ЦППК",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 cacacbbf84e278979a2eeb4d1d63b0fadde628771c79ea054a409c46c97ea12a",
+      "domains": [
+        "api.mobile-kassa.ru",
+        "central-ppk.ru",
+        "gw7000.mobile-kassa.ru",
+        "service.mobile-kassa.ru",
+        "www.central-ppk.ru"
+      ],
+      "apps": [
+        {
+          "package": "io.itforces.android.timetable.rs",
+          "version": "9.3.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Купибилет",
+      "tier": "standard",
+      "domains": [
+        "b2b.kupibilet.ru",
+        "back-to-2007.kupibilet.ru",
+        "cpa.kupibilet.ru",
+        "kupibilet.ru",
+        "www.kupibilet.ru"
+      ]
+    },
+    {
+      "name": "Максим",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 6f350c6f60f558c40eb0171e5e36ebf798842037318d030041ef7f783ac01da3",
+      "domains": [
+        "cabinet.taxsee.ru",
+        "taximaxim.ru",
+        "taxsee.com",
+        "wds.taxsee.ru",
+        "www.taximaxim.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.taxsee.taxsee",
+          "version": "3.17.19",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Подорожник",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 ead1fe7f2ee96708fb92db7a0ea8a5f7bb3936a277a4563065befa384255d138",
+      "domains": [
+        "ekp.spb.ru",
+        "orgp.spb.ru",
+        "podorozhnik.spb.ru",
+        "transport.orgp.spb.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.orgp.spbpodorozhnik",
+          "version": "1.0.36",
+          "auditedAt": "2026-12-24"
+        }
+      ]
     }
   ]
 }

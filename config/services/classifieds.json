@@ -1,6 +1,6 @@
 {
   "title": "Объявления и работа",
-  "description": "Авито, Циан, Домклик, Дром, hh.ru, Профи, SuperJob и Работа.ру",
+  "description": "Авито, Циан, hh.ru, Дром, SuperJob, Работа.ру, Домклик, Профи, YouDo и Kwork",
   "services": [
     {
       "name": "Авито",
@@ -271,6 +271,44 @@
           "package": "ru.profi.client",
           "version": "5.15.0",
           "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "YouDo",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 d2dc2b54153a080a18f1e62c69181ab5774d6b7783b8e7d1955e17968f7efa08",
+      "domains": [
+        "blog.youdo.com",
+        "help.youdo.com",
+        "static.youdo.com",
+        "www.youdo.com",
+        "youdo.com"
+      ],
+      "apps": [
+        {
+          "package": "com.sebbia.youdo",
+          "version": "4.0.279",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Kwork",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 8f74e3bbb6fc07a71fc1772f7f4207ef5af2dc9ea962d3f1bbd07591c963ac3d",
+      "domains": [
+        "cache.kwork.ru",
+        "cdn-edge.kwork.ru",
+        "kwork.com",
+        "kwork.ru",
+        "www.kwork.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.kwork.app",
+          "version": "4.8.0",
+          "auditedAt": "2026-12-24"
         }
       ]
     }

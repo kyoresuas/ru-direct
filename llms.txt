@@ -27,7 +27,7 @@
 
 ## Проверяемые источники
 
-- [Каталог конфигурации](https://github.com/kyoresuas/ru-direct/tree/main/config/services): домены, собственные ASN, ручные подсети с reason, записи apps с package, version и auditedAt. Для девяти сервисов, разобранных 1 ноября 2026 года, notes содержит SHA-256 исходного APK
+- [Каталог конфигурации](https://github.com/kyoresuas/ru-direct/tree/main/config/services): домены, собственные ASN, ручные подсети с reason, записи apps с package, version и auditedAt. Для части сервисов notes содержит SHA-256 исходного APK
 - [Генератор](https://github.com/kyoresuas/ru-direct/tree/main/src/services): фильтрация страны, сборка уровней и форматов
 - [Guard](https://github.com/kyoresuas/ru-direct/blob/main/config/guard.json) и [exclude.txt](https://github.com/kyoresuas/ru-direct/blob/main/config/exclude.txt): источники исключений из IP-списков
 - [RIPE Stat](https://stat.ripe.net/): зона страны, анонсы и holder ASN

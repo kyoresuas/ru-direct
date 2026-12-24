@@ -1,0 +1,343 @@
+{
+  "title": "Инвестиции и брокеры",
+  "description": "Т-Инвестиции, СберИнвестиции, ВТБ Мои Инвестиции, Альфа-Инвестиции, БКС, Финам, Цифра брокер и Московская биржа",
+  "services": [
+    {
+      "name": "Т-Инвестиции",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 9ebc3872c0ed26207b1373301aa50c1e1dbe12977cf3d2142de5cb53a884fa27",
+      "domains": [
+        "acdn.t-static.ru",
+        "acdn.tinkoff.ru",
+        "advisory-catalog-img.t-static.ru",
+        "api-dd.t-bank-app.ru",
+        "api-invest-gw.t-bank-app.ru",
+        "api-invest.t-bank-app.ru",
+        "api-stories.t-bank-app.ru",
+        "api.t-bank-app.ru",
+        "api.tbank.ru",
+        "api.tinkoff.ru",
+        "as.t-bank-app.ru",
+        "baf-client-api.t-bank-app.ru",
+        "brands-prod.cdn-tinkoff.ru",
+        "business.tbank.ru",
+        "business.tinkoff.ru",
+        "cdn.t-bank-app.ru",
+        "cdn.tbank.ru",
+        "certs.t-bank-app.ru",
+        "cfg.t-bank-app.ru",
+        "cfg.tbank.ru",
+        "cobrowsing.tbank.ru",
+        "coretech-frontend-fingerprint.t-static.ru",
+        "csc.tbank.ru",
+        "delivery.tbank.ru",
+        "design-tokens-icons.cdn-tinkoff.ru",
+        "developer.tbank.ru",
+        "dfa-assets.t-static.ru",
+        "docscan.cdn-tinkoff.ru",
+        "education.tbank.ru",
+        "fallback-cdn.tbank.ru",
+        "fallback.cdn-tinkoff.ru",
+        "feed.tinkoff.ru",
+        "feedback-platform-api.t-bank-app.ru",
+        "forma.tbank.ru",
+        "help.tinkoff.ru",
+        "id.t-bank-app.ru",
+        "id.tbank.ru",
+        "id.tinkoff.ru",
+        "imgproxy.cdn-tinkoff.ru",
+        "invest-brands.cdn-tinkoff.ru",
+        "invest-career-resources-new.t-static.ru",
+        "invest-cdn.t-bank-app.ru",
+        "invest-frontend.cdn-tinkoff.ru",
+        "invest-involvement-mobile.t-static.ru",
+        "invest-jobs-resources.t-static.ru",
+        "invest-social-education-media.t-static.ru",
+        "invest-tracking-strategy.cdn-tinkoff.ru",
+        "invest-tracking-strategy.s3-msk.tinkoff.ru",
+        "invest-wmadm-feed-bucket.cdn-tinkoff.ru",
+        "journal.tinkoff.ru",
+        "l.tbank.ru",
+        "low-code.t-bank-app.ru",
+        "manager-hub.t-bank-app.ru",
+        "mobile-bank.cdn-tinkoff.ru",
+        "p.tbank.ru",
+        "partners.tbank.ru",
+        "promokod.tbank.ru",
+        "push-history-api.t-bank-app.ru",
+        "sage-collector.tbank.ru",
+        "search.t-bank-app.ru",
+        "search.tinkoff.ru",
+        "secrets.tbank.ru",
+        "social-api.t-bank-app.ru",
+        "static2.tinkoff.ru",
+        "stories-rtb.t-bank-app.ru",
+        "tbank.ru",
+        "tinkoff.ru",
+        "tm.t-bank-app.ru",
+        "tsocial.tinkoff.ru",
+        "twork.t-bank-app.ru",
+        "unic-cdn-prod.cdn-tinkoff.ru",
+        "users-navigation.tinkoff.ru",
+        "vp-embed.tbank.ru",
+        "webview.t-bank-app.ru",
+        "www.cdn-tinkoff.ru",
+        "www.tbank.ru",
+        "www.tinkoff.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.tinkoff.investing",
+          "version": "7.20.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "СберИнвестиции",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 764196902afa568cdf00bcfda1e8ab8c35fc68483f143487d660a1e85adf0eeb",
+      "domains": [
+        "cdn-investor.sberbank.ru",
+        "cms-res.iftonline.sberbank.ru",
+        "int.clickstream.sberbank.ru",
+        "investor.sberbank.ru",
+        "online.sberbank.ru",
+        "sberbank.com",
+        "selfupdate.sberbank.ru",
+        "v.sber.ru",
+        "web3.iftonline.sberbank.ru",
+        "www.sberbank.com",
+        "www.sberbank.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.sberbank.investor",
+          "version": "4.8.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "ВТБ Мои Инвестиции",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 4321282871dd7254190226f57ddefcbccd62621e9d5c91be9d3083c5a0c733c5",
+      "domains": [
+        "appweb.broker.vtb.ru",
+        "headless-cms3.vtb.ru",
+        "invest.vtb.ru",
+        "mobile.broker.vtb.ru",
+        "online.vtb.ru",
+        "school.vtb.ru",
+        "sso-app.vtb.ru",
+        "vtb.ru",
+        "webquik.vtb.ru",
+        "www.vtb.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.vtb.invest",
+          "version": "5.9.1-production",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Альфа-Инвестиции",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 278739dd45d7b151f579c00b2b4da9201c9049ce8a4eb5da2196ba70465d84c2",
+      "domains": [
+        "alfa-mobile.alfabank.ru",
+        "alfabank.ru",
+        "alfainvest.alfabank.ru",
+        "click.alfabank.ru",
+        "dfa.alfabank.ru",
+        "invest.alfabank.ru",
+        "invest.auth.alfabank.ru",
+        "ip18.alfadirect.ru",
+        "lk.alfadirect.ru",
+        "online.alfabank.ru",
+        "private.auth.alfabank.ru",
+        "testinvest.alfabank.ru",
+        "testjmb.alfabank.ru",
+        "tprivate.auth.alfabank.ru",
+        "web.alfabank.ru",
+        "www.alfabank.ru",
+        "www.alfadirect.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.alfadirect.app",
+          "version": "2.46.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "БКС Мир инвестиций",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 207a1e37a54588242ca98573fbecdd5f98087a65a84ab85ea0ea0601c0f0b3b6",
+      "domains": [
+        "a.bcs.ru",
+        "applink.bcs.ru",
+        "auth-ext2.usvc.bcs.ru",
+        "bcs-express.ru",
+        "bcs.ru",
+        "bcsfs2.usvc.bcs.ru",
+        "be2.broker.ru",
+        "blog.bcs.ru",
+        "broker-reports-ext2.usvc.bcs.ru",
+        "broker.ru",
+        "cdn2.bcs.ru",
+        "ct2.bcs.ru",
+        "dobs.storage.bcs.ru",
+        "dp-policy2.bcs.ru",
+        "ent.bcs.ru",
+        "inapps2.storage.bcs.ru",
+        "inn2.bcs.ru",
+        "lk.bcs.ru",
+        "my.broker.ru",
+        "my2.broker.ru",
+        "mybroker2.storage.bcs.ru",
+        "online.bcs.ru",
+        "online2.bcs.ru",
+        "otel2.broker.ru",
+        "partnernonfin.bcs.ru",
+        "premier2.storage.bcs.ru",
+        "s.bcs.ru",
+        "shared2.storage.bcs.ru",
+        "short2.bcs.ru",
+        "static2.storage.bcs.ru",
+        "uniport2.bcs.ru",
+        "user-management.bcs.ru",
+        "user-management2.bcs.ru",
+        "va2.bcs.ru",
+        "www.bcs.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.broker.my",
+          "version": "5.88.0.4437436",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Финам",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 bcf7437707134906809f6b8868438dcfd4932927c6a34ff89c1eb15d377581ab",
+      "asns": [
+        {
+          "asn": 43527,
+          "name": "Финам",
+          "holder": "FINAM"
+        }
+      ],
+      "domains": [
+        "broker.finam.ru",
+        "cbdev.finam.ru",
+        "cloud-cdn.finam.ru",
+        "docs.comon.ru",
+        "domestic-cdn.finam.ru",
+        "edox-grpc.finam.ru",
+        "edox.finam.ru",
+        "finam.ru",
+        "ft-alarm-cdn.finam.ru",
+        "ft-promo-cdn.finam.ru",
+        "ftrr01.finam.ru",
+        "ftrr04.finam.ru",
+        "ftru01.finam.ru",
+        "ga-tt.finam.ru",
+        "ga.finam.ru",
+        "lk-api.finam.ru",
+        "lk.finam.ru",
+        "misc-cdn.finam.ru",
+        "open.finam.ru",
+        "tolgee.finam.ru",
+        "trading.finam.ru",
+        "txchat.finam.ru",
+        "txconfigurator.finam.ru",
+        "warhol.finam.ru",
+        "www.comon.ru",
+        "www.finam.ru",
+        "zaoik.finam.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.finam.terminal",
+          "version": "10.19.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Цифра брокер",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 b9c61bf275fcf36e2462c3cbc15fe43a22b5f869916853b0011fc50571a84995",
+      "asns": [
+        {
+          "asn": 43900,
+          "name": "Цифра брокер",
+          "holder": "CIFRA BROKER"
+        }
+      ],
+      "domains": [
+        "academy.cifra-broker.ru",
+        "cifra-broker.ru",
+        "conf.cifra-broker.ru",
+        "ib.cifra-broker.ru",
+        "job.cifra-broker.ru",
+        "pifs.cifra-broker.ru",
+        "static.tradernet.com",
+        "static.tradernet.ru",
+        "tradernet.com",
+        "tradernet.ru",
+        "www.cifra-broker.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.tradernet.terminal",
+          "version": "33.1.3",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Московская биржа",
+      "tier": "standard",
+      "asns": [
+        {
+          "asn": 35021,
+          "name": "Московская биржа",
+          "holder": "MB Information Protection"
+        },
+        {
+          "asn": 48009,
+          "name": "Московская биржа (MICEX)",
+          "holder": "MB Information Protection"
+        }
+      ],
+      "domains": [
+        "academy.moex.com",
+        "algopack.moex.com",
+        "apim.moex.com",
+        "cabinet.moex.com",
+        "career.moex.com",
+        "finuslugi.ru",
+        "forum2026.moex.com",
+        "fs.moex.com",
+        "iss.moex.com",
+        "konkurs.moex.com",
+        "linza.moex.com",
+        "moex.com",
+        "passport.moex.com",
+        "platform.moex.com",
+        "school.moex.com",
+        "sso2.moex.com",
+        "web.moex.com",
+        "www.finuslugi.ru",
+        "www.moex.com"
+      ]
+    }
+  ]
+}

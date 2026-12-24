@@ -1,6 +1,6 @@
 {
   "title": "Медицина и здоровье",
-  "description": "Инвитро, Гемотест, Хеликс, МЕДСИ, ПроДокторов и СберЗдоровье",
+  "description": "ЕМИАС.ИНФО, Инвитро, Гемотест, Хеликс, КДЛ, Ситилаб, СМ-Клиника, ПроДокторов, МЕДСИ, СберЗдоровье, DDX Fitness и World Class",
   "services": [
     {
       "name": "Инвитро",
@@ -151,6 +151,126 @@
           "package": "com.docdoc.docdoc",
           "version": "5.15.012",
           "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "ЕМИАС.ИНФО",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 6f260c4bd2232e23203b8b4956a0a079835e841600eae8f3d8708cbb2ab59a78",
+      "domains": [
+        "app.emias.info",
+        "dgkbsv.mos.ru",
+        "emias.info",
+        "iac.mos.ru",
+        "lk.emias.mos.ru",
+        "login.mos.ru",
+        "my.mos.ru",
+        "sklif.mos.ru",
+        "spravki.mos.ru",
+        "www.emias.info",
+        "www.mos.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.programmisty.emiasapp",
+          "version": "7.66.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "КДЛ",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 fe8a9927e78d730f276606f313bc839c2e824d011b75015c02a03c340dfd894b",
+      "domains": [
+        "kdl.ru",
+        "www.kdl.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.kdl",
+          "version": "1.0.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Ситилаб",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 91ecce187e586a2bffa87f10445f858076b5f4e8697aa7dbc27b3fe079480088",
+      "domains": [
+        "b2c.citilab.ru",
+        "citilab.ru",
+        "equipment.citilab.ru",
+        "my.citilab.ru",
+        "www.citilab.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.bmscard.citilab",
+          "version": "4.4.64",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "СМ-Клиника",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 c82d76c5d8a0ed2b8c071dfa444929012de43ac427d8a92c07e69a03290b031b",
+      "domains": [
+        "app.smclinic.ru",
+        "smclinic.ru",
+        "www.smclinic-spb.ru",
+        "www.smclinic.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.smclinic.app.lk",
+          "version": "2.29.3",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "DDX Fitness",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 da788d9957bceefa8e5045d38d91eabefb176cf42f71f26cc5e8ff880e35746c",
+      "domains": [
+        "action.ddxfitness.ru",
+        "ai-trainer.ddxfitness.ru",
+        "auth.ddxfitness.ru",
+        "ddxfitness.ru",
+        "growthbook-api.ddxfitness.ru",
+        "mobileapi.ddxfitness.ru",
+        "www.ddxfitness.ru"
+      ],
+      "apps": [
+        {
+          "package": "fitness.ddx.ddx_fitness",
+          "version": "1.106.300",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "World Class",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 9b2ad2510d70a57eb1c9bdd5efa309eb73bc8e1cedd337e02c4efd881fc4985c",
+      "domains": [
+        "app.worldclass.ru",
+        "link.worldclass.ru",
+        "my.worldclass.ru",
+        "online.worldclass.ru",
+        "solutions.worldclass.ru",
+        "worldclass.ru",
+        "www.worldclass.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.worldclass.lifestyle",
+          "version": "1.42.0",
+          "auditedAt": "2026-12-24"
         }
       ]
     }

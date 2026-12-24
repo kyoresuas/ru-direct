@@ -379,6 +379,7 @@
     {
       "name": "ПСБ",
       "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 9f0c8f0b76639eb0f87c0cdf9705fdb2f986ed727e77bbc0f08b27a01e18b9e0",
       "asns": [
         {
           "asn": 42231,
@@ -387,15 +388,34 @@
         }
       ],
       "domains": [
+        "chat.chatdev.psbank.ru",
+        "chat.chattest.psbank.ru",
+        "click2call.psbank.ru",
+        "geo.psbank.ru",
         "ib.psbank.ru",
+        "invest-m.psbank.ru",
+        "omnibot.chat.psbank.ru",
+        "p.psb.ru",
+        "po.psbank.ru",
         "psb.ru",
         "psbank.ru",
+        "push-ismg-prod.psbank.ru",
+        "push-ismg.psbank.ru",
+        "wa.psb.ru",
         "www.psbank.ru"
+      ],
+      "apps": [
+        {
+          "package": "logo.com.mbanking",
+          "version": "3.111.1",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
       "name": "Россельхозбанк",
       "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 21b68173603bdc6f5c3cff9dc807b098e9b08f5a96fa3ea12dd7ece224d2c084",
       "asns": [
         {
           "asn": 41615,
@@ -404,14 +424,31 @@
         }
       ],
       "domains": [
+        "coins.rshb.ru",
+        "digital-rouble-gost.mobile.rshb.ru",
+        "digital-rouble-mtls-gost.mobile.rshb.ru",
+        "factoring.rshb.ru",
+        "mobile.rshb.ru",
         "online.rshb.ru",
+        "private-banking.rshb.ru",
+        "retail.rshb.ru",
+        "rp.rshb.ru",
         "rshb.ru",
+        "vitrina-zalog.rshb.ru",
         "www.rshb.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.rshb.dbo",
+          "version": "26.12.0",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
       "name": "МКБ",
       "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 b82e1ec4cb2063d44e2f0ed0d4d35868b52782f986e0759675fe8e9f4114b344",
       "asns": [
         {
           "asn": 39267,
@@ -430,14 +467,24 @@
         }
       ],
       "domains": [
+        "mkb-am.ru",
+        "mkb-broker.ru",
         "mkb.ru",
         "online.mkb.ru",
         "www.mkb.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.mkb.mobile",
+          "version": "3.151.1.0",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
       "name": "Райффайзенбанк",
       "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 0a3ddb02c826416f67dc0a277528f8503f7e53f71ff1d0b7230453a0a7111376",
       "asns": [
         {
           "asn": 31174,
@@ -446,14 +493,29 @@
         }
       ],
       "domains": [
+        "career.raiffeisen.ru",
+        "cdn-rf.raiffeisen.ru",
+        "fw.raiffeisen.ru",
+        "oapi.raiffeisen.ru",
         "online.raiffeisen.ru",
+        "r-chat.raiffeisen.ru",
+        "raif.ru",
         "raiffeisen.ru",
-        "www.raiffeisen.ru"
+        "www.raiffeisen.ru",
+        "www.rbo.raiffeisen.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.raiffeisennews",
+          "version": "6.74.137",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
       "name": "Банк Санкт-Петербург",
       "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 5ac1fb87c03402e889bf616c42f50790085d13ccb96b54b39ab6955dfd09d3e7",
       "asns": [
         {
           "asn": 24913,
@@ -463,13 +525,32 @@
       ],
       "domains": [
         "bspb.ru",
+        "cdn.bspb.ru",
         "i.bspb.ru",
+        "itest24.tz.bspb.ru",
+        "itest3.tz.bspb.ru",
+        "itest8.tz.bspb.ru",
+        "kas.bspb.ru",
+        "m.bspb.ru",
+        "m.dr.bspb.ru",
+        "promo.bspb.ru",
+        "pwa.bspb.ru",
+        "t.dr.bspb.ru",
+        "wis.bspb.ru",
         "www.bspb.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.bspb",
+          "version": "6.57.0",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
       "name": "Ак Барс Банк",
       "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 d6c983a562f99abaccb95ca77a4570e717036ee9146553ac70c6353289211d1a",
       "asns": [
         {
           "asn": 201757,
@@ -478,14 +559,32 @@
         }
       ],
       "domains": [
+        "acs.akbars.ru",
         "akbars.ru",
+        "api2.akbars.ru",
+        "apps.akbars.ru",
+        "bankok.akbars.ru",
+        "invest.akbars.ru",
+        "lkzfrontend-mortgageloanlkz.msp.akbars.ru",
+        "ngate.cbdc.akbars.ru",
         "online.akbars.ru",
+        "pwa.akbars.ru",
+        "testbankok.akbars.ru",
+        "unleash-proxy-abo.msp.akbars.ru",
         "www.akbars.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.akbars.mobile",
+          "version": "3.224.1",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
       "name": "Банк ДОМ.РФ",
       "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 7fce22f904a21b14856d2051f49af4743c3598b2b8a53a9854f292da1b663ef1",
       "asns": [
         {
           "asn": 60343,
@@ -495,13 +594,28 @@
       ],
       "domains": [
         "domrfbank.ru",
+        "feature1.domrfbank.ru",
+        "feature2.domrfbank.ru",
+        "my.domrfbank.ru",
+        "native.domrfbank.ru",
         "online.domrfbank.ru",
+        "pccardtest.domrfbank.ru",
+        "pcr.domrfbank.ru",
+        "stable.domrfbank.ru",
         "www.domrfbank.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.bank.domrf.v2",
+          "version": "5.12.0",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
       "name": "Банк Россия",
       "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 2ba8b17e5144dd25a73f8df6edfa58617655e5ca4be056a01a746555e902deb4",
       "asns": [
         {
           "asn": 50640,
@@ -526,7 +640,30 @@
       ],
       "domains": [
         "abr.ru",
+        "app.abr.ru",
+        "cashback10.abr.ru",
+        "cert.abr.ru",
+        "epd31.abr.ru",
+        "gaz-pay.abr.ru",
+        "i2-doc.abr.ru",
+        "i2.abr.ru",
+        "i2t-doc.abr.ru",
+        "i2t.abr.ru",
+        "ibank.abr.ru",
+        "invest.abr.ru",
+        "lk.abr.ru",
+        "online.abr.ru",
+        "pentest.abr.ru",
+        "pentestdoc.abr.ru",
+        "status.abr.ru",
         "www.abr.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.artsofte.russiafl",
+          "version": "2.51.1",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
@@ -537,44 +674,387 @@
         "absolutbank.ru",
         "app.unicredit.ru",
         "bankiros.ru",
-        "bcs-bank.ru",
-        "centrinvest.ru",
         "dbo-dengi.online",
         "expobank.ru",
-        "i.tochka.com",
         "lockobank.ru",
-        "modulbank.ru",
-        "mtsbank.ru",
-        "my.modulbank.ru",
         "my.pochtabank.ru",
         "novikom.ru",
-        "online.mtsbank.ru",
         "open.ru",
-        "otpbank.ru",
         "pochtabank.ru",
-        "rencredit.ru",
         "rncb.ru",
         "rosbank.ru",
         "smpbank.ru",
         "tkbbank.ru",
-        "tochka.com",
-        "ubrr.ru",
         "unicredit.ru",
-        "uralsib.ru",
         "www.absolutbank.ru",
-        "www.centrinvest.ru",
         "www.expobank.ru",
-        "www.mtsbank.ru",
         "www.novikom.ru",
         "www.open.ru",
-        "www.otpbank.ru",
         "www.pochtabank.ru",
         "www.rncb.ru",
         "www.smpbank.ru",
         "www.tkbbank.ru",
-        "www.ubrr.ru",
-        "www.uralsib.ru",
         "zenit.ru"
+      ]
+    },
+    {
+      "name": "Озон Банк",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 7c12db814d83fae089abd9df7c9ff52ed9be13ecacc53edf7441afb672415ea1",
+      "domains": [
+        "api.finance.ozon.ru",
+        "cdn1.ozone.ru",
+        "cdn2.ozone.ru",
+        "cdnvideo.v.ozone.ru",
+        "finance.ozon.ru",
+        "help-bank.ozon.ru",
+        "io-bank-mobile.ozone.ru",
+        "io-bank.ozone.ru",
+        "ir.ozone.ru",
+        "n.finance.ozon.ru",
+        "ozon.ru",
+        "pins.finance.ozon.ru",
+        "s.ozon.ru",
+        "st.ozone.ru",
+        "v.ozone.ru",
+        "xapi.ozon.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.ozon.fintech.finance",
+          "version": "19.49.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Яндекс Пэй",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 8849c1d648837648e3846578320547791a8b79f060aeddd0af92c8d91f566a9f",
+      "domains": [
+        "a.pay.yandex.ru",
+        "bank.yandex.ru",
+        "console.pay.yandex.ru",
+        "diehard.yandex.ru",
+        "midas.trust.yandex.net",
+        "mobpayment.yandex.net",
+        "pay.yandex.ru",
+        "wallet.yandex.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.yandex.bank",
+          "version": "0.253.2",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "МТС Банк",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 88f401c69abb612a77aec60eadf52c78051f8f9b7610314ecd7ed43026e0fa3d",
+      "domains": [
+        "api.a.mts.ru",
+        "api.mt.mts.ru",
+        "api.mtsdengi.ru",
+        "apm.mtsbank.ru",
+        "apm.mtsdengi.ru",
+        "cm.a.mts.ru",
+        "cms.developers.mts.ru",
+        "freecom-app.mts.ru",
+        "id.mts.ru",
+        "insurance.mts.ru",
+        "invest.mts.ru",
+        "job.mtsbank.ru",
+        "kruti.mts.ru",
+        "lapis.cashback.mts.ru",
+        "lapis.new-cashback.mts.ru",
+        "lk.mts.ru",
+        "login.mts.ru",
+        "m.mtsdengi.ru",
+        "moskva.mts.ru",
+        "mts.ru",
+        "mtsbank.ru",
+        "mtsdengi.ru",
+        "mtsmoney.mts.ru",
+        "mtsopros.mts.ru",
+        "online.mtsdengi.ru",
+        "pay.mts.ru",
+        "payment.mts.ru",
+        "pc.mts.ru",
+        "profile.mts.ru",
+        "pushsdk.mts.ru",
+        "sb.mts.ru",
+        "sso.mtsbank.ru",
+        "ssolog.mts.ru",
+        "static.mt.mts.ru",
+        "static.mts.ru",
+        "static.mtsbank.ru",
+        "static.mtsdengi.ru",
+        "static.ssl.mts.ru",
+        "staticpayment.ssl.mts.ru",
+        "support.mts.ru",
+        "tracing.obs.mts.ru",
+        "www.mtsbank.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.lewis.dbo",
+          "version": "3.61.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Уралсиб",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 223f1aab31eeaa9bb5410dc40155f98f6c64a72cedc154aaa301b08a5fa794f5",
+      "asns": [
+        {
+          "asn": 21252,
+          "name": "Банк Уралсиб",
+          "holder": "BANK URALSIB"
+        }
+      ],
+      "domains": [
+        "cdn.uralsib.ru",
+        "new.uralsib.ru",
+        "online.uralsib.ru",
+        "sirius.uralsib.ru",
+        "team.uralsib.ru",
+        "uralsib.ru",
+        "www.uralsib.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.bankuralsib.mb.android",
+          "version": "4.96",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "ОТП Банк",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 a7754ed641ef7bc03b2f68d657ff5c408d2f8f31389dc4562f5085e986139592",
+      "asns": [
+        {
+          "asn": 39688,
+          "name": "ОТП Банк",
+          "holder": "OTP BANK"
+        }
+      ],
+      "domains": [
+        "card.otpbank.ru",
+        "cash.otpbank.ru",
+        "chat.otpbank.ru",
+        "chattest.otpbank.ru",
+        "credit.otpbank.ru",
+        "dc.otpbank.ru",
+        "loan.otpbank.ru",
+        "online.otpbank.ru",
+        "otpbank.ru",
+        "qf.online.otpbank.ru",
+        "www.otpbank.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.otpbank.mobile",
+          "version": "2.23.0-gms",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Точка Банк",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 552bb6ab803a5c69e28cc09b4fb14210ce6706e64244b08cf11085093d3eeb67",
+      "domains": [
+        "ai.tochka.com",
+        "cardcheck.tochka.com",
+        "check.tochka.com",
+        "credits.tochka.com",
+        "docs.tochka.com",
+        "edu.tochka.com",
+        "franch.tochka.com",
+        "gpt.tochka.com",
+        "hr.tochka.com",
+        "i.tochka.com",
+        "id.tochka.com",
+        "lampa.tochka.com",
+        "market.tochka.com",
+        "okved.tochka.com",
+        "reklama.tochka.com",
+        "rel.tochka.com",
+        "service.tochka.com",
+        "shop.tochka.com",
+        "ssl.tochka.com",
+        "start.tochka.com",
+        "static.tochka.com",
+        "tochka.com",
+        "tochka.ru",
+        "www.tochka.com",
+        "zakupki.tochka.com"
+      ],
+      "apps": [
+        {
+          "package": "ru.zhuck.webapp",
+          "version": "5.23.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Ренессанс Банк",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 395ef6fc551c7c7e7060d9c2e58dbf8155320460135d383534a82cf4c482a6f3",
+      "asns": [
+        {
+          "asn": 34802,
+          "name": "Ренессанс Банк",
+          "holder": "Renaissance Credit"
+        }
+      ],
+      "domains": [
+        "astrom-gate2-pilot.rencredit.ru",
+        "ib.rencredit.ru",
+        "ibhotfix.rencredit.ru",
+        "ibpre.rencredit.ru",
+        "rencredit.ru",
+        "threads-ds-prod.rencredit.ru",
+        "threads-prod.rencredit.ru",
+        "www.rencredit.ru"
+      ],
+      "apps": [
+        {
+          "package": "cz.bsc.rc",
+          "version": "153.0.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "БКС Банк",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 2db83c3f250200885ff497cdaa130f7eeea44e864f772618f905ee6d092718eb",
+      "domains": [
+        "a.bcs.ru",
+        "api.bcs.ru",
+        "auth-ext.usvc.bcs.ru",
+        "bank.storage.bcs.ru",
+        "bcs-bank.ru",
+        "bcs.ru",
+        "bcsfs.usvc.bcs.ru",
+        "broker-reports-ext.usvc.bcs.ru",
+        "cdn.bcs.ru",
+        "ct.bcs.ru",
+        "ebs-mobile.bcs.ru",
+        "eftr-pp.bcs.ru",
+        "ent.bcs.ru",
+        "eumserver.bcs.ru",
+        "gwcpg.bcs.ru",
+        "inapps.storage.bcs.ru",
+        "lk.bcs-bank.ru",
+        "lk.bcs.ru",
+        "mybroker.storage.bcs.ru",
+        "online.bcs.ru",
+        "premier.storage.bcs.ru",
+        "s.bcs.ru",
+        "user-management.bcs.ru",
+        "va.bcs.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.bcs.bcsbank",
+          "version": "3.12.0.4404910",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "УБРиР",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 ab4adb92b40031474e5a0443f8df043f381ebd3acf4b95448a38c5cdd780986a",
+      "domains": [
+        "d.ubrr.ru",
+        "fnt-utest.ubrr.ru",
+        "i.ubrr.ru",
+        "ipoteka.ubrr.ru",
+        "reg.ubrr.ru",
+        "sales.ubrr.ru",
+        "slwbt.ubrr.ru",
+        "tdr.ubrr.ru",
+        "ubrr.ru",
+        "wp.ubrr.ru",
+        "www.ubrr.ru"
+      ],
+      "apps": [
+        {
+          "package": "cb.ibank",
+          "version": "5.62.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Центр-инвест",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 1383e8dec787d18fa06c17bb6b0cb093fd22bd8a82ed5c04de4bfcb08d7ee08c",
+      "asns": [
+        {
+          "asn": 208177,
+          "name": "Банк Центр-инвест",
+          "holder": "Center-invest"
+        }
+      ],
+      "domains": [
+        "acc.centrinvest.ru",
+        "centrinvest.ru",
+        "devmy.centrinvest.ru",
+        "devmyrc.centrinvest.ru",
+        "dgtu.centrinvest.ru",
+        "ivt.centrinvest.ru",
+        "my.centrinvest.ru",
+        "pentestmy.centrinvest.ru",
+        "qr.centrinvest.ru",
+        "ranepa.centrinvest.ru",
+        "rgups.centrinvest.ru",
+        "rinch.centrinvest.ru",
+        "rostgmu.centrinvest.ru",
+        "school.centrinvest.ru",
+        "sfedu.centrinvest.ru",
+        "site-api.centrinvest.ru",
+        "www.centrinvest.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.centrinvest.mobilebanking2018",
+          "version": "1.72.307.33979",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Модульбанк",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e59a874d738bac02921fb8355a7dc79a3e4e1076f1a20a185bf7d99bab543b5a",
+      "domains": [
+        "delo.modulbank.ru",
+        "externalmid-g.modulbank.ru",
+        "inapp.modulbank.ru",
+        "lpapi.modulbank.ru",
+        "modulbank.ru",
+        "my.modulbank.ru",
+        "pay.modulbank.ru",
+        "white.modulbank.ru",
+        "www.modulbank.ru"
+      ],
+      "apps": [
+        {
+          "package": "modulbank.ru.app",
+          "version": "6.39.0",
+          "auditedAt": "2026-12-24"
+        }
       ]
     }
   ]

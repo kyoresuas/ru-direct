@@ -290,6 +290,13 @@
       "name": "Золотое Яблоко",
       "tier": "standard",
       "notes": "Статический разбор APK из RuStore, SHA-256 31e792baa96a83709682cd4a023171e4021b0aaefb872543549a813238f8cc0f",
+      "asns": [
+        {
+          "asn": 210443,
+          "name": "Золотое Яблоко",
+          "holder": "GoldApple2"
+        }
+      ],
       "domains": [
         "api-m.goldapple.ru",
         "api-n.goldapple.ru",
@@ -369,6 +376,13 @@
       "name": "Ашан",
       "tier": "standard",
       "notes": "Статический разбор APK из RuStore, SHA-256 833fdbee794054692cd5d338a95cd7be3eecaccfcda26f201645aa6271524204",
+      "asns": [
+        {
+          "asn": 204696,
+          "name": "Ашан Россия",
+          "holder": "AUCHAN"
+        }
+      ],
       "domains": [
         "api.auchan.ru",
         "auchan.ru",
@@ -718,6 +732,552 @@
           "package": "ru.sokolov.android",
           "version": "10.3.0",
           "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Чижик",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 cd5017077034d59110645391cbc94116275bb9b3f6b9f2ed44a3820082812ff1",
+      "domains": [
+        "5ka-media.x5static.net",
+        "api.x5.ru",
+        "app.chizhik.club",
+        "apskfj2h5h250sufdjshfqlkhl.chizhik.club",
+        "chizhik-mobile.x5.ru",
+        "chizhik.club",
+        "eda.x5.ru",
+        "fivepost.x5.ru",
+        "gp.x5.ru",
+        "gw-cmdm.x5.ru",
+        "gw-fb5.x5.ru",
+        "gw-fl5.x5.ru",
+        "gw-tsx.x5.ru",
+        "id.x5.ru",
+        "observability.x5.ru",
+        "perekrestok-mobile.x5.ru",
+        "www.chizhik.club",
+        "x5m-cdn.x5static.net",
+        "x5m.x5.ru"
+      ],
+      "apps": [
+        {
+          "package": "club.chizhik",
+          "version": "2.5.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Дикси",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 c995b33a0acbf3aa76da054c0e04653e84d154d2ae59430eb0da1cbe6de79b5f",
+      "domains": [
+        "dixy.ru",
+        "www.dixy.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.ru.dixy",
+          "version": "4.20.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Азбука Вкуса",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 56056fb303e54d78298211cb88a2e268d0e80511967f3c25c2d226bc28e26db6",
+      "domains": [
+        "av.ru",
+        "grpc-services-api.av.ru",
+        "pay.av.ru",
+        "services-api.av.ru",
+        "www.av.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.av.vkusomania",
+          "version": "4.78.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Глобус",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 15a26a798d098cee11bdd1fc9d777e7ea35ca07751e8455135e3b7b7fe5d31fa",
+      "asns": [
+        {
+          "asn": 205324,
+          "name": "Гиперглобус",
+          "holder": "Hyperglobus"
+        }
+      ],
+      "domains": [
+        "b2b.globus.ru",
+        "chatservice.globus.ru",
+        "digitalone.globus.ru",
+        "globus.ru",
+        "image.globus.ru",
+        "my.globus.ru",
+        "online.globus.ru",
+        "partners.globus.ru",
+        "rabota.globus.ru",
+        "www.globus.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.globus.app",
+          "version": "6.21.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Мой SPAR",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 4a6f60555e6c452028b7cfc25c0ad8d5d161fff9f5c0dced31b3078b0d9421de",
+      "domains": [
+        "myspar.ru",
+        "s.myspar.ru",
+        "spar.ru",
+        "www.myspar.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.myspar",
+          "version": "2.1.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Бристоль",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 338255c07e32c5ddbf5572ceca2012adfdeca85385983933cfc1396bbc4add90",
+      "domains": [
+        "api.mobile.bristol.ru",
+        "bristol.ru",
+        "cms-admin.bristol.ru",
+        "s3.mobile.bristol.ru",
+        "www.bristol.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.bristol.bristol_app",
+          "version": "9.0.9",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "ВинЛаб",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 03fb09ed797285b7c8096a0c8e4c66f50fa1bddfc820b5e816ab8610426a66b9",
+      "domains": [
+        "b2b.winelab.ru",
+        "flags.winelab.ru",
+        "job.winelab.ru",
+        "newyear.winelab.ru",
+        "payments.winelab.ru",
+        "pvz-config.winelab.ru",
+        "webservice2.winelab.ru",
+        "winelab.ru",
+        "www.winelab.ru",
+        "zazhigaem.winelab.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.winelab",
+          "version": "5.35.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Верный",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 6925e29f53762f6549ce3c02d61ce06178149e0a069a89303aa62e0775943a6a",
+      "domains": [
+        "app.verno-dostavka.ru",
+        "verno-info.ru",
+        "www.verno-info.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.vcr.verniy_all",
+          "version": "1.5.5",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Планета Здоровья",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 155d56dba7d7e196fcd32c79242a657017a9f8a22d1b9d47f48797f498cfb9a6",
+      "domains": [
+        "api.planetazdorovo.ru",
+        "planetazdorovo.ru",
+        "www.planetazdorovo.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.aptekarsk.pz",
+          "version": "2.48.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Ригла",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 510ec01952f7d6f48c18f3197c4dfc847dc2b5e1e45852ad15d7767d99104d47",
+      "domains": [
+        "cdn.rigla.ru",
+        "portman.rigla.ru",
+        "pumon.rigla.ru",
+        "rigla.ru",
+        "slp.rigla.ru",
+        "www.rigla.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.rigla.client.android",
+          "version": "2.52.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Аптека 36.6",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 e0c4aebfd534ae26d1a69633f0bf6821d265d7d1a6b5706322a1d69d48799bfe",
+      "domains": [
+        "366.ru",
+        "app.366.ru",
+        "www.366.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.platfomni.apteka366",
+          "version": "3.18.0rs",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Столички",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 66ac39d4e582c8ba0646438f6777cd4e68d4a25072f4a5bf567206a4c3062be1",
+      "domains": [
+        "app.neo-pharm.ru",
+        "cdn.stolichki.ru",
+        "f.stolichki.ru",
+        "stolichki.ru",
+        "www.stolichki.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.neopharm.stolichki",
+          "version": "13.6.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Вита Экспресс",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 4d64564c76c2c39415afbb3c3773de15b3c3051346968ad70468515f409b346a",
+      "domains": [
+        "mobapp-api.vitaexpress.ru",
+        "static.vitaexpress.ru",
+        "vitaexpress.ru",
+        "www.vitaexpress.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.platfomni.vita",
+          "version": "3.9rs",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Фармленд",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 4f5ea3464602d588c1ac8583242a2cb1a9b3100cbd3fb52d5d7028a7fd66a7ae",
+      "domains": [
+        "api.farmlend.ru",
+        "check.farmlend.ru",
+        "farmlend.ru",
+        "www.farmlend.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.farmlend.android",
+          "version": "1.4.24",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Максидом",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 89c68766f257b63cf580e703227e2e7083d94cebaff323d0a5279665ab72d602",
+      "domains": [
+        "career.maxidom.ru",
+        "maxidom.ru",
+        "restapi.maxidom.ru",
+        "www.maxidom.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.maxidom.ecomm",
+          "version": "0.15.31",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "ОБИ",
+      "tier": "standard",
+      "domains": [
+        "domlenta.ru",
+        "obi.ru",
+        "www.domlenta.ru",
+        "www.obi.ru"
+      ]
+    },
+    {
+      "name": "Лабиринт",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 f46be04e2763c6dfe1732872c7218cc6f8d96550c91d7721cff7493ed1980a13",
+      "domains": [
+        "api.labirint.ru",
+        "app.labirint.ru",
+        "appclick.labirint.ru",
+        "css2.labirint.ru",
+        "img.labirint.ru",
+        "img1.labirint.ru",
+        "img2.labirint.ru",
+        "imo10.labirint.ru",
+        "js2.labirint.ru",
+        "labirint.ru",
+        "www.labirint.org",
+        "www.labirint.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.labirint.android",
+          "version": "3.9.3",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Буквоед",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 d85f1b5d2395d1917d4516944f3d2f14ffb4a7e9c82c29fb8e778afcb21b2c50",
+      "domains": [
+        "agr.bookvoed.ru",
+        "api.bookvoed.ru",
+        "bookvoed.ru",
+        "inshop.bookvoed.ru",
+        "rabota.bookvoed.ru",
+        "static.bookvoed.ru",
+        "web-agr.chitai-gorod.ru",
+        "web-gate.chitai-gorod.ru",
+        "www.bookvoed.ru",
+        "www.chitai-gorod.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.notissimus.bukvoed.android",
+          "version": "2.33.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Комус",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 4ac01fbfc01d26eefdf6e6732a39e1f6bd3927b3634951e9a586202aee26838b",
+      "domains": [
+        "komus.ru",
+        "media.komus.ru",
+        "www.komus.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.mobile.komus",
+          "version": "2.39.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Kari",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 4355074caa61aa0d2feae6edcc9fb01a0228f0eed5acddf35f89dade68bfb2a0",
+      "domains": [
+        "by.kari.com",
+        "card-collection.kari.com",
+        "cdn.api.kari.com",
+        "homyarik.kari.com",
+        "job.kari.com",
+        "kari.com",
+        "karidev.kari.com",
+        "kariwood.kari.com",
+        "kz.kari.com",
+        "link.kari.com",
+        "live.kari.com",
+        "promo.kari.com",
+        "tapgame.kari.com",
+        "www.kari.com"
+      ],
+      "apps": [
+        {
+          "package": "ru.kari.android",
+          "version": "1.62.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Gloria Jeans",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 645e2d93b627592209d34fc3598a12dd9a9aee7bc3a290385ebf797086f4bbed",
+      "domains": [
+        "customers-bff.gloria-jeans.ru",
+        "gloria-jeans.ru",
+        "growthbook.gloria-jeans.ru",
+        "storage-cdn9.gloria-jeans.ru",
+        "www.gloria-jeans.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.gloriajeans.mobile",
+          "version": "4.2.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "O'STIN",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 af202cf7f4b2dc2b382700c294661e73f356fb3a656cf3974a76704cc7c73c95",
+      "domains": [
+        "img.ostin.com",
+        "job.ostin.com",
+        "ostin.com",
+        "www.ostin.com"
+      ],
+      "apps": [
+        {
+          "package": "ru.ostin.android.app",
+          "version": "1.104.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Подружка",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 70f7260f011d2b81e1a03047e9b97d5fdd8d7bb02bc6f304fa9b176b3cda4587",
+      "domains": [
+        "global.podrygka.ru",
+        "podrygka.ru",
+        "sse.podrygka.ru",
+        "www.podrygka.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.podrygka.app",
+          "version": "5.6.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Улыбка радуги",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 dcdb5dd9ce06c454f17d449fdee0f7cafbe8a5965b54a85f862aab6162c9ff43",
+      "domains": [
+        "bff.r-ulybka.ru",
+        "poll.r-ulybka.ru",
+        "r-ulybka.ru",
+        "sso.r-ulybka.ru",
+        "static.r-ulybka.ru",
+        "www.r-ulybka.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.platfomni.rulybka",
+          "version": "2.39.7",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Зоозавр",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 334563333e9d5b86a39fb72b9a5f91a6e6c10d93d35d44867674374b407b145d",
+      "domains": [
+        "about.detmir.ru",
+        "api.detmir.ru",
+        "api.new1.zoozavr.ru",
+        "api.zoozavr.ru",
+        "app.detmir.ru",
+        "bf.detmir.ru",
+        "bonus.detmir.ru",
+        "detmir.ru",
+        "dolyame.detmir.ru",
+        "elk-rum.detmir.ru",
+        "feedback.detmir.ru",
+        "franchise.zoozavr.ru",
+        "gift.detmir.ru",
+        "growthbook-api.detmir.ru",
+        "info.zoozavr.ru",
+        "job.detmir.ru",
+        "jobs.detmir.ru",
+        "mokka.detmir.ru",
+        "new1.zoozavr.ru",
+        "promo.detmir.ru",
+        "telemetry.detmir.ru",
+        "unban.detmir.ru",
+        "unleash-edge.detmir.ru",
+        "ws.detmir.ru",
+        "www.detmir.ru",
+        "www.zoozavr.ru",
+        "zoozavr.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.detmir.dmbonus.zoo",
+          "version": "28.2.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "585*Золотой",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 208401a3c7bd5616e0da4b282e24360d23708ba888a374243017198837c36a63",
+      "domains": [
+        "585zolotoy.ru",
+        "api.585zolotoy.ru",
+        "news.585zolotoy.ru",
+        "onelink.585zolotoy.ru",
+        "rabota.585zolotoy.ru",
+        "www.585zolotoy.ru",
+        "zolotoy.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.zolotoy585.customer",
+          "version": "1.51.0",
+          "auditedAt": "2026-12-24"
         }
       ]
     }

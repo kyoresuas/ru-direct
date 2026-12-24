@@ -1,6 +1,6 @@
 {
   "title": "Книги, билеты и медиа",
-  "description": "Литрес, Кассир.ру, Афиша, Синема Парк, Пикабу и РБК",
+  "description": "Кассир.ру, Литрес, MyBook, КИОН Строки, МТС Live, Пикабу, 4PDA, DTF, vc.ru, РБК, РИА Новости, ТАСС, Коммерсантъ, Ведомости, Лента.ру и спорт",
   "services": [
     {
       "name": "Кассир.ру",
@@ -160,6 +160,368 @@
           "package": "ru.afisha.android",
           "version": "7.3.1",
           "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "4PDA",
+      "tier": "standard",
+      "domains": [
+        "4pda.to",
+        "www.4pda.to"
+      ]
+    },
+    {
+      "name": "DTF",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 25893625557d317ee4ee91d68a65f2730c0d20c2c1b9db9712516cc2ed865fdd",
+      "domains": [
+        "api.dtf.ru",
+        "booster.osnova.io",
+        "dtf.ru",
+        "leonardo.osnova.io",
+        "static.dtf.ru",
+        "upload.dtf.ru",
+        "ws-sio.dtf.ru",
+        "www.dtf.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.cmtt.dtf",
+          "version": "9.6.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "vc.ru",
+      "tier": "standard",
+      "domains": [
+        "ads.vc.ru",
+        "api.vc.ru",
+        "booster.osnova.io",
+        "edu.vc.ru",
+        "leonardo.osnova.io",
+        "static.vc.ru",
+        "upload.vc.ru",
+        "vc.ru",
+        "ws-sio.vc.ru",
+        "www.vc.ru"
+      ]
+    },
+    {
+      "name": "РИА Новости",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 02d1d5737aedcb8bf48c0cf6c9b720e840e08c0d46c7e739b2140f65c5515523",
+      "asns": [
+        {
+          "asn": 57352,
+          "name": "РИА Новости / Россия сегодня",
+          "holder": "Rossiya Segodnya"
+        }
+      ],
+      "domains": [
+        "apk.ria.ru",
+        "realty.ria.ru",
+        "ria.ru",
+        "rian.ru",
+        "www.ria.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.ria.ria",
+          "version": "1.10.11",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Коммерсантъ",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 fe83c0be56ab39b03117ffe6afff3e9621eda07b22816dc3d11b11d673f3b181",
+      "asns": [
+        {
+          "asn": 41619,
+          "name": "Коммерсантъ",
+          "holder": "Kommersant"
+        }
+      ],
+      "domains": [
+        "akademiya.kommersant.ru",
+        "bankruptcy.kommersant.ru",
+        "club.kommersant.ru",
+        "events.kommersant.ru",
+        "feeds.kommersant.ru",
+        "games.kommersant.ru",
+        "i.kommersant.ru",
+        "im2.kommersant.ru",
+        "kommersant.ru",
+        "mm2.kommersant.ru",
+        "photo.kommersant.ru",
+        "regatta.kommersant.ru",
+        "special.kommersant.ru",
+        "www.kommersant.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.nsadv.kommersant",
+          "version": "5.1.5",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Лента.ру",
+      "tier": "standard",
+      "domains": [
+        "agent.lenta.ru",
+        "api.lenta.ru",
+        "ed.lenta.ru",
+        "err.lenta.ru",
+        "erratum.lenta.ru",
+        "icdn.lenta.ru",
+        "lenta.ru",
+        "surge.lenta.ru",
+        "www.lenta.ru"
+      ]
+    },
+    {
+      "name": "ТАСС",
+      "tier": "standard",
+      "domains": [
+        "tass.ru",
+        "www.tass.ru"
+      ]
+    },
+    {
+      "name": "Ведомости",
+      "tier": "standard",
+      "domains": [
+        "vedomosti.ru",
+        "www.vedomosti.ru"
+      ]
+    },
+    {
+      "name": "Чемпионат",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 b5202b5b9dac9ecec888cf8f6eda1a5936279624924c5f5e4f3686137245f350",
+      "domains": [
+        "api.d1.championat.com",
+        "championat.com",
+        "comments.rambler.ru",
+        "factors.championat.com",
+        "img.championat.com",
+        "img.d1.championat.com",
+        "img.d16.championat.com",
+        "www.championat.com",
+        "www.d1.championat.com",
+        "www.d16.championat.com"
+      ],
+      "apps": [
+        {
+          "package": "ru.ideast.championat",
+          "version": "7.3.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Sports.ru",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 7cb0101270a2a4298f6c1e2198105a077e9f15bd328df7cdc09b3531f63a3988",
+      "domains": [
+        "careers.sports.ru",
+        "cyber.sports.ru",
+        "dumpster.cdn.sports.ru",
+        "m.sports.ru",
+        "photobooth.cdn.sports.ru",
+        "pictures.cdn.sports.ru",
+        "senoval-master.cdn.sports.ru",
+        "senoval.cdn.sports.ru",
+        "shop.sports.ru",
+        "sirena.sports.ru",
+        "specials.sports.ru",
+        "sports.ru",
+        "t.sports.ru",
+        "video.sports.ru",
+        "www.sports.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.sports",
+          "version": "7.0.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "MyBook",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 049f328f815d22f9b9ddf4a8b99d29ca0cfe6ac5d131690843a8be7e04616dcc",
+      "domains": [
+        "i1.mybook.io",
+        "i2.mybook.io",
+        "i3.mybook.io",
+        "infra01.mybook.tech",
+        "mybook.me",
+        "mybook.ru",
+        "www.litres.ru",
+        "www.mybook.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.mybook",
+          "version": "4.4.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "КИОН Строки",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 d6665415e9fa99ce21eeb8291df1cd8ef482045f0b33e72ba9960b4e93c6b050",
+      "domains": [
+        "cms.developers.mts.ru",
+        "identitystatic.mts.ru",
+        "kruti.mts.ru",
+        "lk.mts.ru",
+        "login.mts.ru",
+        "m-cm.a.mts.ru",
+        "moskva.mts.ru",
+        "mts.ru",
+        "pay.mts.ru",
+        "profile.mts.ru",
+        "pushsdk.mts.ru",
+        "ssolog.mts.ru",
+        "static.mts.ru",
+        "str-cnt-pub.stroki.mts.ru",
+        "stroki.mts.ru",
+        "support.mts.ru",
+        "tag.a.mts.ru",
+        "tracing.obs.mts.ru",
+        "widgets.ep.mts.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.mts.books.droid",
+          "version": "5.66.1",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "МТС Live",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 43216b96cf827cad37789f74216d11f5173dd831ee814c89f085510676d2a173",
+      "domains": [
+        "api.a.mts.ru",
+        "app.live.mts.ru",
+        "cashback.mts.ru",
+        "cloud.mts.ru",
+        "cm.a.mts.ru",
+        "cms.developers.mts.ru",
+        "fogplay.mts.ru",
+        "freecom-app.mts.ru",
+        "goodok.mts.ru",
+        "id.mts.ru",
+        "insurance.mts.ru",
+        "kruti.mts.ru",
+        "l.mts.ru",
+        "live.mts.ru",
+        "lk-b2b.mts.ru",
+        "lk.mts.ru",
+        "login.mts.ru",
+        "marketolog.mts.ru",
+        "moskva.mts.ru",
+        "mts.ru",
+        "new-cashback.mts.ru",
+        "pc.mts.ru",
+        "pctest.mts.ru",
+        "premium.mts.ru",
+        "priz.mts.ru",
+        "profile.mts.ru",
+        "pushsdk.mts.ru",
+        "remoteplay.mts.ru",
+        "shop.mts.ru",
+        "sputnik.mts.ru",
+        "ssolog.mts.ru",
+        "support.mts.ru",
+        "ticketland.ru",
+        "www.ticketland.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.mts.live.app",
+          "version": "0.50.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Author.Today",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 798f3084e67f3efb9c18692c75dbe117fa4e943c9896266ca933aaf745337166",
+      "domains": [
+        "api.author.today",
+        "author.today",
+        "career.author.today",
+        "cm.author.today",
+        "help.author.today",
+        "ideas.author.today",
+        "journal.author.today",
+        "www.author.today"
+      ],
+      "apps": [
+        {
+          "package": "app.author.today.authortoday",
+          "version": "1.9.009-rustore",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Литнет",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 da9beda949ba23897b6167e49cc429573dc264c414f455dac52864b5c7d91094",
+      "domains": [
+        "api-audio.litnet.com",
+        "api.litnet.com",
+        "audio.litnet.com",
+        "blog.litnet.com",
+        "bo.litnet.com",
+        "hub.litnet.com",
+        "id.litnet.com",
+        "idenv.litnet.com",
+        "ingress-storyteller-api.litnet.com",
+        "litnet.com",
+        "osc.litnet.com",
+        "publiccdn.litnet.com",
+        "sapi.litnet.com",
+        "storyteller-constructor.litnet.com",
+        "storyteller.litnet.com",
+        "superapi.litnet.com",
+        "testapi.litnet.com",
+        "testapi1.litnet.com",
+        "testapi3.litnet.com",
+        "testapi4.litnet.com",
+        "testapi5.litnet.com",
+        "testapi6.litnet.com",
+        "testapi7.litnet.com",
+        "testenv.litnet.com",
+        "testenv1.litnet.com",
+        "testenv2.litnet.com",
+        "testenv3.litnet.com",
+        "testenv4.litnet.com",
+        "testenv5.litnet.com",
+        "testenv6.litnet.com",
+        "testenv7.litnet.com",
+        "www.litnet.com"
+      ],
+      "apps": [
+        {
+          "package": "com.litnet",
+          "version": "v4.1.8-ru",
+          "auditedAt": "2026-12-24"
         }
       ]
     }

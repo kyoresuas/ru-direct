@@ -30,6 +30,19 @@ export const CUSTOM_WRITERS = {
   flclash: FormatId.CLASH_CLASSICAL,
   "surge-app": FormatId.SURGE,
   loon: FormatId.SURGE,
+  amneziawg: FormatId.WIREGUARD_INVERTED,
+  podkop: FormatId.SINGBOX_JSON,
+  v2raytun: FormatId.GEOIP,
+  v2box: FormatId.GEOIP,
+  nekoray: FormatId.SINGBOX_JSON,
+  exclave: FormatId.SINGBOX_JSON,
+  clashmi: FormatId.CLASH_CLASSICAL,
+  cmfa: FormatId.CLASH_CLASSICAL,
+  clashparty: FormatId.CLASH_CLASSICAL,
+  stash: FormatId.CLASH_CLASSICAL,
+  egern: FormatId.SURGE,
+  invisibleman: FormatId.GEOIP,
+  v2raya: FormatId.GEOIP,
 } as const;
 
 const HINTS: Partial<Record<FormatId, string>> = {

@@ -6,6 +6,13 @@
       "name": "Ингосстрах",
       "tier": "standard",
       "notes": "Статический разбор APK из RuStore, SHA-256 16683c2ed0489f9604c336a4a34e1dc475f87f5859f24aebaa0fd36366874802",
+      "asns": [
+        {
+          "asn": 15707,
+          "name": "Ингосстрах",
+          "holder": "INGOSSTRAKH"
+        }
+      ],
       "domains": [
         "cdn.ingos.ru",
         "ingomobile.ingos.ru",

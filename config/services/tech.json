@@ -1,6 +1,6 @@
 {
   "title": "Технологии и сервисы",
-  "description": "RuStore, Хабр, Saby и СБИС, Битрикс24, СКБ Контур, 1С, Банки.ру, Сравни.ру, Gismeteo и Мосэнергосбыт",
+  "description": "RuStore, Хабр, СБИС, Битрикс24, Контур и Толк, МТС Линк, SaluteJazz, eXpress, Пачка, TrueConf, 1С, GigaChat, МойСклад, amoCRM и Облако Mail.ru",
   "services": [
     {
       "name": "RuStore",
@@ -40,10 +40,16 @@
       "name": "Хабр",
       "tier": "standard",
       "domains": [
+        "account.habr.com",
         "assets.habr.com",
+        "business.habr.com",
         "career.habr.com",
+        "company.habr.com",
+        "embedd.srv.habr.com",
         "habr.com",
         "habrastorage.org",
+        "payment.habr.com",
+        "promo.habr.com",
         "qna.habr.com",
         "www.habr.com"
       ]
@@ -264,6 +270,417 @@
           "version": "1.42.2GMS",
           "auditedAt": "2026-12-23"
         }
+      ]
+    },
+    {
+      "name": "Облако Mail.ru",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 8586cd33658c73f45e311119d072d15ed5e16139a2f86c10cead07c1a56320a8",
+      "domains": [
+        "access.mail.ru",
+        "account.mail.ru",
+        "ad.mail.ru",
+        "af.mail.ru",
+        "alt-aj-https.mail.ru",
+        "alt-android-api.cloud.mail.ru",
+        "alt-android-billing-api.cloud.mail.ru",
+        "alt-auth.mail.ru",
+        "alt-cloud-api.e.mail.ru",
+        "alt-cloud-filin.mail.ru",
+        "alt-cloud.mail.ru",
+        "alt-cloud.radar.imgsmail.ru",
+        "alt-dispatcher.cloud.mail.ru",
+        "alt-huawei.cloud.mail.ru",
+        "alt-mublic.cloud.mail.ru",
+        "alt-nostalgia.cloud.mail.ru",
+        "alt-o2.mail.ru",
+        "alt-profile.cloud.mail.ru",
+        "alt-uploader.cloud.mail.ru",
+        "android-api.cloud.mail.ru",
+        "android-billing-api.cloud.mail.ru",
+        "auth.mail.ru",
+        "auto.mail.ru",
+        "blog.mail.ru",
+        "calendar.mail.ru",
+        "capsula.mail.ru",
+        "cert.mail.ru",
+        "clientapi.mail.ru",
+        "cloclo54.cloud.mail.ru",
+        "cloclo55.cloud.mail.ru",
+        "cloclo57.cloud.mail.ru",
+        "cloclo59.cloud.mail.ru",
+        "cloclo60.cloud.mail.ru",
+        "cloclo61.cloud.mail.ru",
+        "cloclo67.cloud.mail.ru",
+        "cloud-api.e.mail.ru",
+        "cloud.imgsmail.ru",
+        "cloud.mail.ru",
+        "com.mail.ru",
+        "combo.mail.ru",
+        "contacts.mail.ru",
+        "cspreport.mail.ru",
+        "deti.mail.ru",
+        "dispatcher.cloud.mail.ru",
+        "dobro.mail.ru",
+        "doc.mail.ru",
+        "dom.mail.ru",
+        "e.mail.ru",
+        "filin.mail.ru",
+        "go.mail.ru",
+        "health.mail.ru",
+        "help.mail.ru",
+        "hi-tech.mail.ru",
+        "home.imgsmail.ru",
+        "horo.mail.ru",
+        "img.imgsmail.ru",
+        "imgs2.imgsmail.ru",
+        "kino.mail.ru",
+        "lady.mail.ru",
+        "limg.imgsmail.ru",
+        "love.mail.ru",
+        "mail.ru",
+        "marusia.mail.ru",
+        "mcs.mail.ru",
+        "mget.cloud.mail.ru",
+        "money.mail.ru",
+        "my.mail.ru",
+        "news.mail.ru",
+        "notes.mail.ru",
+        "o2.mail.ru",
+        "openapi.cloud.mail.ru",
+        "otvet.mail.ru",
+        "pets.mail.ru",
+        "pogoda.mail.ru",
+        "portal.mail.ru",
+        "promocodes.hi-tech.mail.ru",
+        "pu.cloud.mail.ru",
+        "r.mail.ru",
+        "rs.mail.ru",
+        "security.mail.ru",
+        "swa.mail.ru",
+        "thumb.cloud.mail.ru",
+        "top-fwz1.mail.ru",
+        "touch.mail.ru",
+        "trk.mail.ru",
+        "tv.mail.ru",
+        "universal-link.mail.ru",
+        "uploader.cloud.mail.ru",
+        "vk.mail.ru",
+        "wallet.mail.ru",
+        "whatsnew.mail.ru",
+        "xray.mail.ru",
+        "zipview.mail.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.mail.cloud",
+          "version": "5.128.0.10090331",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Контур.Толк",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 106a1b6ec6ea2827cbc155e7dbcf3d036702c6220c321afec31efc175d107f51",
+      "domains": [
+        "api.kontur.ru",
+        "app.ktalk.ru",
+        "chat.ktalk.ru",
+        "codepush.kontur.ru",
+        "forms.kontur.ru",
+        "kontur.ru",
+        "support.kontur.ru",
+        "www.kontur.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.kontur.talk",
+          "version": "1.52.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "МТС Линк",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 b36cc6a5b09e6e4a55f6004f5f478497db93f5e4c0a7cf2017e3e805898d7d53",
+      "domains": [
+        "bugbounty.mts-link.ru",
+        "events-delivery-records.webinar.ru",
+        "events.webinar.ru",
+        "ftr-1.mts-link.ru",
+        "ftr-16.mts-link.ru",
+        "gw-chat.mts-link.ru",
+        "gw.mts-link.ru",
+        "help.mts-link.ru",
+        "help.webinar.ru",
+        "ioierash8xoxae.mts-link.ru",
+        "job.mts-link.ru",
+        "learn.mts-link.ru",
+        "mts-link.ru",
+        "mu.webinar.ru",
+        "my.mts-link.ru",
+        "prod-cdn-thumb-private-chat.mts-link.ru",
+        "prod-cdn-thumb-public-chat.mts-link.ru",
+        "prod-gw-chat.mts-link.ru",
+        "prod-storage-chat.mts-link.ru",
+        "rx.webinar.ru",
+        "sfu.mts-link.ru",
+        "webinar.ru",
+        "www.mts-link.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.webinar.mobile",
+          "version": "4.14.5-rustore",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "SaluteJazz",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 cad66b6579ff1715c79f94d3601fe4cd93c6401f727577cdc7f3e2de76d19637",
+      "domains": [
+        "backend.jazz.sber.ru",
+        "cdn.sberdevices.ru",
+        "clickbeat.sberdevices.ru",
+        "developers.sber.ru",
+        "dl.salutejazz.ru",
+        "jazz.sber.ru",
+        "metrics.prom.third-party-app.sberdevices.ru",
+        "salutejazz.ru",
+        "sberdevices.ru",
+        "vc-backend.sberdevices.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.salute.b2b.prod",
+          "version": "26.02.1.19106",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "eXpress",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 d382d33299d53341d4a0c6978edb3aed36194d4194225db835a4f158de1cc8d4",
+      "domains": [
+        "dl.express.ms",
+        "docs.express.ms",
+        "express.ms",
+        "www.express.ms"
+      ],
+      "apps": [
+        {
+          "package": "ru.unlimitedtech.express",
+          "version": "3.79.56",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Пачка",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 27a934336e96edeadd2c77c4e98104348a45ed9755d64d89e804dec895da2094",
+      "domains": [
+        "api-1.pachca.ru",
+        "api.any.pachca.com",
+        "api.pachca.com",
+        "app.pachca.com",
+        "mcp.pachca.com",
+        "pachca.com",
+        "status.pachca.com",
+        "wss.any.pachca.com",
+        "wss.bridge.pachca.com",
+        "wss.pachca.com",
+        "www.pachca.com"
+      ],
+      "apps": [
+        {
+          "package": "com.pachca.app",
+          "version": "2.76.1-3-g7e2f0507e9",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "TrueConf",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 19d6add8d66e363bd7a84603d3189a2be9cc263a2ba438d816f4a48585982d6c",
+      "domains": [
+        "ent.trueconf.com",
+        "trueconf.com",
+        "trueconf.me",
+        "trueconf.ru",
+        "www.trueconf.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.trueconf.videochat",
+          "version": "3.3.3.353",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Ростелеком Ключ",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 9322c653730969c95689aa0aca2b5979c27cd071f5c2f0d51253a59e5536cdde",
+      "domains": [
+        "api.ppa.rt.ru",
+        "b2c.passport.rt.ru",
+        "key-offer.rt.ru",
+        "key.rt.ru",
+        "metrics-flow.key.rt.ru",
+        "msk.rt.ru",
+        "omnichat.rt.ru",
+        "rt.ru",
+        "sso.key.rt.ru",
+        "vn.rt.ru",
+        "www.company.rt.ru",
+        "www.rt.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.rt.key",
+          "version": "2.44",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Салют (Умный дом Sber)",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 1267106b85a385309237db7d06577ea971ec292e8b91c1873972faa9ee8c66c3",
+      "domains": [
+        "activation.sber.ru",
+        "cdn-app.sberdevices.ru",
+        "cdn.sberdevices.ru",
+        "clickbeat.sberdevices.ru",
+        "companion.devices.sberbank.ru",
+        "developers.sber.ru",
+        "device.id.sber.ru",
+        "gateway.iot.sberdevices.ru",
+        "id.sber.ru",
+        "img.iot.sberdevices.ru",
+        "metrics.prom.third-party-app.sberdevices.ru",
+        "salute.sber.ru",
+        "sber.ru",
+        "sberdevices.ru",
+        "staros-api-md.devices.sberbank.ru",
+        "vps2ift.devicestest.sberbank.ru",
+        "ws.iot.sberdevices.ru",
+        "www.sberdevices.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.salute.smarthome.prod",
+          "version": "26.12.1.18453",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "GigaChat",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 de71f50a472e70a7931be20435b66ce74edfe32f7c78c924e1aef29ee36eab43",
+      "domains": [
+        "cdn-app.giga.chat",
+        "cdn-app.sberdevices.ru",
+        "clickbeat.sberdevices.ru",
+        "developers.sber.ru",
+        "giga.chat",
+        "greenfield.giga.chat",
+        "media.giga.chat",
+        "www.giga.chat",
+        "www.sberbank.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.sdkit.search.app",
+          "version": "1.44.0.25",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "МойСклад",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 f59a0ecb2e9c4704efb6d288ac8f41065ac4c3e29673e1c7be73e8e959e6995e",
+      "domains": [
+        "api.moysklad.ru",
+        "apps-api.moysklad.ru",
+        "bugbounty.moysklad.ru",
+        "cymric-api.moysklad.ru",
+        "edu.moysklad.ru",
+        "erp.moysklad.ru",
+        "moysklad.ru",
+        "online.moysklad.ru",
+        "partners.moysklad.ru",
+        "status.moysklad.ru",
+        "support.moysklad.ru",
+        "www.moysklad.ru",
+        "zeus-cdn.moysklad.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.lognex.moysklad.mobile",
+          "version": "3.144",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "amoCRM",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 0a406655fb63ce39c564ef2b19985a8adb98bef8ffd44e1ca31e421e8ff4b86d",
+      "domains": [
+        "amma.amocrm.ru",
+        "amocrm.ru",
+        "gso.amocrm.ru",
+        "jsperf-mobile.amocrm.com",
+        "mobilestorycdn.amocrm.com",
+        "new.amocrm.ru",
+        "www.amocrm.com",
+        "www.amocrm.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.amocrm.amocrmv2",
+          "version": "16.15.2(587)",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Tilda",
+      "tier": "standard",
+      "domains": [
+        "blog.tilda.cc",
+        "company.tilda.cc",
+        "experts.tilda.cc",
+        "geo.tildacdn.com",
+        "help-ru.tilda.cc",
+        "neo.tildacdn.com",
+        "tilda.cc",
+        "tilda.ru",
+        "video.tilda.cc",
+        "video.tilda.ru",
+        "webinars.tilda.ru",
+        "ws.tildacdn.com",
+        "www.tilda.cc",
+        "zero.tilda.cc"
+      ]
+    },
+    {
+      "name": "GitFlic",
+      "tier": "standard",
+      "domains": [
+        "docs.gitflic.ru",
+        "gitflic.ru",
+        "www.gitflic.ru"
       ]
     }
   ]

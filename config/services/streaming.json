@@ -1,6 +1,6 @@
 {
   "title": "Стриминги и ТВ",
-  "description": "Иви, Okko, Wink, KION, START, PREMIER, Амедиатека, Смотрим, Звук, Триколор, Матч ТВ и радио",
+  "description": "Иви, Okko, Wink, KION, START, PREMIER, VK Видео, VK Музыка, Амедиатека, Триколор, Смотрим, Матч ТВ и Звук",
   "services": [
     {
       "name": "Иви",
@@ -360,6 +360,54 @@
           "package": "com.zvooq.openplay",
           "version": "4.123.0rs",
           "auditedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "VK Видео",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 416f154ebe7fcc26f185e7696ea85ae95880f391f8b2653bf94306d7769864e3",
+      "domains": [
+        "api.vk.com",
+        "api.vk.ru",
+        "apisdk.live.vkvideo.ru",
+        "id.vk.com",
+        "id.vk.ru",
+        "live.vkvideo.ru",
+        "m.vkvideo.ru",
+        "music.vk.ru",
+        "static.vk.ru",
+        "video-tv-cast-relay.vk.ru",
+        "vk.com",
+        "vk.ru",
+        "vkvideo.ru",
+        "www.vkvideo.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.vk.vkvideo",
+          "version": "2.3",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "VK Музыка",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 9cb8fc1857340e53148a454a0785f65c9bcdf2a5351eb067e2c6fae21f88d868",
+      "domains": [
+        "api.vk.com",
+        "api.vk.ru",
+        "id.vk.com",
+        "id.vk.ru",
+        "vk.com",
+        "vk.ru"
+      ],
+      "apps": [
+        {
+          "package": "com.uma.musicvk",
+          "version": "8.56",
+          "auditedAt": "2026-12-24"
         }
       ]
     }

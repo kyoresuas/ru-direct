@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>91</strong> сервис в <strong>15</strong> категориях · <strong>25</strong> клиентов и платформ · <strong>27</strong> форматов
+  <strong>305</strong> сервисов в <strong>20</strong> категориях · <strong>38</strong> клиентов и платформ · <strong>27</strong> форматов
 </p>
 
 <p align="center">
@@ -79,10 +79,10 @@ Standard и Full отличаются только набором IP-подсе�
 | --- | --- |
 | AmneziaVPN | `<уровень>.amnezia.json` (IPv4), `<уровень>.amnezia-domains.json` (IPv4 и домены) |
 | AmneziaWG, WireGuard | `<уровень>.wireguard.txt`, `<уровень>.wireguard-inverted.txt` |
-| sing-box, Hiddify, NekoBox, Karing, Throne, Podkop | `<уровень>.singbox.srs`, `<уровень>.singbox.json` |
-| Xray, v2rayN, v2rayNG, Happ, Streisand | `geoip.dat`, `geosite.dat`, `<уровень>.v2rayn.json`, `<уровень>.happ.json` |
-| Clash, Mihomo, Clash Verge Rev, FlClash | `<уровень>.mihomo.mrs`, `<уровень>.mihomo.yaml`, `<уровень>.clash.yaml` |
-| Shadowrocket, Surge, Loon | `<уровень>.surge.list` |
+| sing-box, Hiddify, NekoBox, NekoRay, Exclave, Karing, Throne, Podkop | `<уровень>.singbox.srs`, `<уровень>.singbox.json` |
+| Xray, v2rayN, v2rayNG, v2RayTun, V2Box, Happ, Streisand, Invisible Man XRay, v2rayA, XKeen | `geoip.dat`, `geosite.dat`, `<уровень>.v2rayn.json`, `<уровень>.happ.json` |
+| Clash, Mihomo, Clash Verge Rev, Clash Mi, Clash Meta (CMFA), Clash Party, FlClash, Stash | `<уровень>.mihomo.mrs`, `<уровень>.mihomo.yaml`, `<уровень>.clash.yaml` |
+| Shadowrocket, Surge, Loon, Egern | `<уровень>.surge.list` |
 | Quantumult X | `<уровень>.quantumultx.list` |
 | MikroTik | `<уровень>.mikrotik.rsc`, `<уровень>.mikrotik-ipv6.rsc` |
 | Keenetic | `<уровень>.keenetic.bat`, `<уровень>.keenetic-cli.txt` |

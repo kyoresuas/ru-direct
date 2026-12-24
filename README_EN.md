@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>91</strong> services in <strong>15</strong> categories · <strong>25</strong> clients and platforms · <strong>27</strong> formats
+  <strong>305</strong> services in <strong>20</strong> categories · <strong>38</strong> clients and platforms · <strong>27</strong> formats
 </p>
 
 <p align="center">
@@ -79,10 +79,10 @@ Replace `<tier>` with `ru-lite`, `ru-standard` or `ru-full`.
 | --- | --- |
 | AmneziaVPN | `<tier>.amnezia.json` (IPv4), `<tier>.amnezia-domains.json` (IPv4 and domains) |
 | AmneziaWG, WireGuard | `<tier>.wireguard.txt`, `<tier>.wireguard-inverted.txt` |
-| sing-box, Hiddify, NekoBox, Karing, Throne, Podkop | `<tier>.singbox.srs`, `<tier>.singbox.json` |
-| Xray, v2rayN, v2rayNG, Happ, Streisand | `geoip.dat`, `geosite.dat`, `<tier>.v2rayn.json`, `<tier>.happ.json` |
-| Clash, Mihomo, Clash Verge Rev, FlClash | `<tier>.mihomo.mrs`, `<tier>.mihomo.yaml`, `<tier>.clash.yaml` |
-| Shadowrocket, Surge, Loon | `<tier>.surge.list` |
+| sing-box, Hiddify, NekoBox, NekoRay, Exclave, Karing, Throne, Podkop | `<tier>.singbox.srs`, `<tier>.singbox.json` |
+| Xray, v2rayN, v2rayNG, v2RayTun, V2Box, Happ, Streisand, Invisible Man XRay, v2rayA, XKeen | `geoip.dat`, `geosite.dat`, `<tier>.v2rayn.json`, `<tier>.happ.json` |
+| Clash, Mihomo, Clash Verge Rev, Clash Mi, Clash Meta (CMFA), Clash Party, FlClash, Stash | `<tier>.mihomo.mrs`, `<tier>.mihomo.yaml`, `<tier>.clash.yaml` |
+| Shadowrocket, Surge, Loon, Egern | `<tier>.surge.list` |
 | Quantumult X | `<tier>.quantumultx.list` |
 | MikroTik | `<tier>.mikrotik.rsc`, `<tier>.mikrotik-ipv6.rsc` |
 | Keenetic | `<tier>.keenetic.bat`, `<tier>.keenetic-cli.txt` |

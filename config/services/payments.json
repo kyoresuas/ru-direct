@@ -1,6 +1,6 @@
 {
   "title": "Платёжные системы",
-  "description": "Мир, СБП, ЮMoney, QR-платежи: оплата и переводы без VPN",
+  "description": "Мир, СБП, СБПэй, ЮMoney, ЮKassa и QR-платежи",
   "services": [
     {
       "name": "Мир и СБП",
@@ -54,6 +54,7 @@
     {
       "name": "ЮMoney и ЮKassa",
       "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 bbae8953812c1e9942720cd51ef71036a3ddaf24513f16f461103ff5cd64f9da",
       "asns": [
         {
           "asn": 43247,
@@ -66,12 +67,22 @@
         "certs.yoomoney.ru",
         "fl.yoomoney.ru",
         "git.yoomoney.ru",
+        "jobs.yoomoney.ru",
+        "promo.yookassa.ru",
+        "promo.yoomoney.ru",
         "sdk.yookassa.ru",
         "static.yoomoney.ru",
         "www.yookassa.ru",
         "www.yoomoney.ru",
         "yookassa.ru",
         "yoomoney.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.yoo.money",
+          "version": "11.50.2",
+          "auditedAt": "2026-12-24"
+        }
       ]
     },
     {
@@ -83,6 +94,22 @@
         "platiqr.ru",
         "safepayonline.ru",
         "www.platiqr.ru"
+      ]
+    },
+    {
+      "name": "СБПэй",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 ca84b07f70c602d88d93aa915b884fb38c3e2aaf2e6ce661f591d298a9d3427a",
+      "domains": [
+        "sbp.nspk.ru",
+        "www.nspk.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.nspk.sbpay",
+          "version": "2.1.20",
+          "auditedAt": "2026-12-24"
+        }
       ]
     }
   ]

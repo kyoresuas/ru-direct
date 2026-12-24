@@ -1,6 +1,6 @@
 {
   "title": "Госуслуги и госорганы",
-  "description": "Госуслуги, ЕСИА, Госключ, ФНС, ведомства, региональные порталы и Почта России",
+  "description": "Госуслуги, Госключ, Госуслуги Дом и Авто, ФНС, Честный ЗНАК, ведомства, региональные порталы и Почта России",
   "services": [
     {
       "name": "Госуслуги и Госключ",
@@ -211,6 +211,110 @@
           "package": "com.octopod.russianpost.client.android",
           "version": "26.10.0",
           "auditedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Госуслуги Дом",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 57c28918029bb7da026f74643f1268b9a0d13fc022620b2e00d3a3ea4d8be63e",
+      "domains": [
+        "cdn.dom.gosuslugi.ru",
+        "dom.gosuslugi.ru",
+        "esia.gosuslugi.ru",
+        "kb.dom.gosuslugi.ru",
+        "link.dom.gosuslugi.ru",
+        "lk.gosuslugi.ru",
+        "m.dom.gosuslugi.ru",
+        "map.gosuslugi.ru",
+        "my.dom.gosuslugi.ru",
+        "portal.dom.gosuslugi.ru",
+        "sreda.dom.gosuslugi.ru",
+        "www.gosuslugi.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.sigma.gisgkh",
+          "version": "5.1.0",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Госуслуги Авто",
+      "tier": "lite",
+      "notes": "Статический разбор APK из RuStore, SHA-256 4aa4f835b949797bfa81cb57b8f6e8b640f1e3beb04398614a0019e5e7b2428d",
+      "domains": [
+        "auto.gosuslugi.ru",
+        "bot.gosuslugi.ru",
+        "culture.gosuslugi.ru",
+        "elections.gosuslugi.ru",
+        "eln.gosuslugi.ru",
+        "esia.gosuslugi.ru",
+        "gosuslugi.ru",
+        "gu-st.ru",
+        "lk.gosuslugi.ru",
+        "map.gosuslugi.ru",
+        "oplata.gosuslugi.ru",
+        "pay.gosuslugi.ru",
+        "payment.gosuslugi.ru",
+        "www.gosuslugi.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.gosuslugi.auto",
+          "version": "12.0.2.1121-hmsgms",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Госуслуги Культура",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 a3f23922127bb278580d0cabe3ec73dcff43bd5cd65920b182d714556a53c15c",
+      "domains": [
+        "culture.gosuslugi.ru",
+        "esia.gosuslugi.ru",
+        "gu-st.ru",
+        "lk.gosuslugi.ru",
+        "map.gosuslugi.ru",
+        "partners.gosuslugi.ru",
+        "pushka.gosuslugi.ru",
+        "www.culture.ru",
+        "www.gosuslugi.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.gosuslugi.culture",
+          "version": "2.34.1.2024-unirustore",
+          "auditedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "name": "Честный ЗНАК",
+      "tier": "standard",
+      "notes": "Статический разбор APK из RuStore, SHA-256 c137ad9cd0516d710014d6de37348f982ecf0afada0544a7ba43e72fb56df14d",
+      "asns": [
+        {
+          "asn": 56565,
+          "name": "Оператор-ЦРПТ",
+          "holder": "Operator-CRPT"
+        }
+      ],
+      "domains": [
+        "crpt.ru",
+        "mob.crpt.ru",
+        "mobile.api.crpt.ru",
+        "mwp.crpt.ru",
+        "mwp.crptech.ru",
+        "www.crpt.ru"
+      ],
+      "apps": [
+        {
+          "package": "ru.crptech.mark",
+          "version": "4.81.0",
+          "auditedAt": "2026-12-24"
         }
       ]
     }
